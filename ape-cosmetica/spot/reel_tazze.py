@@ -60,8 +60,15 @@ HEAD_C, HEAD_G = header(False), header(True)
 CW, CH = 780, 1040; CX, CY = (W - CW) // 2, 280; RAD = 34
 SH, SHP = shadow(CW, CH, RAD); MASK = rmask(CW, CH, RAD)
 TXT_Y = CY + CH + 40
+# inquadratura stretta (x0, y0, x1, y1 in proporzione 3:4): la tazza è più grande e si tagliano via il bordo
+# rovinato della mensola e il ripiano sotto; resta solo il piano chiaro su cui è posata.
+TAGLI = {"magenta-scaffale.jpg": (160, 287, 1310, 1820), "ottanio-scaffale.jpg": (175, 303, 1275, 1770),
+         "arancione-scaffale.jpg": (205, 77, 1385, 1650), "ottanio-filtro.jpg": (150, 0, 1462, 1750),
+         "magenta-dall-alto.jpg": (205, 243, 1455, 1910), "ottanio-dall-alto.jpg": (100, 393, 1200, 1860)}
+
 def foto(n):
     im = ImageEnhance.Brightness(ImageOps.exif_transpose(Image.open(FD + n)).convert("RGB")).enhance(1.05)
+    if n in TAGLI: im = ImageEnhance.Color(im.crop(TAGLI[n])).enhance(1.08)
     r = CW / CH; w, h = im.size
     if w / h > r: nw = int(h * r); im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
     else: nh = int(w / r); im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))

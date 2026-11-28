@@ -10,9 +10,9 @@ import sys, subprocess, json, wave, tempfile, os
 import numpy as np
 
 SR = 44100
-# stile: "natale" (predefinito), "allegro" (più veloce e brillante), "dolce" (lento, senza sonagli)
+# stile: "natale" (predefinito), "allegro" (più veloce e brillante), "dolce" (lento, senza sonagli), "festa" (natalizio con sonagli in evidenza)
 STILE = os.environ.get("MUSICA_STILE", "natale")
-BPM = {"natale": 96, "allegro": 118, "dolce": 76}.get(STILE, 96)
+BPM = {"natale": 96, "allegro": 118, "dolce": 76, "festa": 104}.get(STILE, 96)
 BEAT = 60 / BPM
 rng = np.random.default_rng(7)
 
@@ -149,6 +149,7 @@ def componi(durata):
         sig = bell(hz(m), 2.5); add(Lb, sig, tf + k * 0.09, 0.13); add(Rb, sig, tf + k * 0.09, 0.13)
 
     if STILE == "dolce": bells_sl = bells_sl * 0.0
+    if STILE == "festa": bells_sl = bells_sl * 1.7   # sonagli da slitta più presenti
     if STILE == "allegro": bassm = bassm * 1.25
     L = Lb + padm * 0.9 + bassm + bells_sl * 0.55
     R = Rb + padm * 0.9 + bassm + bells_sl * 0.4

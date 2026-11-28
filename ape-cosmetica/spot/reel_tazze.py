@@ -14,9 +14,9 @@ FD = os.path.join(BASE, "foto", "2026-11-tazze-neavita") + os.sep
 OUT = sys.argv[1] if len(sys.argv) > 1 else "reel_tazze.mp4"
 PREZZO = "26,00 €"
 SCENE = [  # foto, etichetta, titolo, sottotitolo
-    ("magenta-scaffale.jpg", "RITUALI BOTANICI", "Magenta", "anemone blu, lavanda e fiori di tiglio"),
-    ("ottanio-scaffale.jpg", "RITUALI BOTANICI", "Ottanio", "orchidee, margherite e tulipano"),
-    ("arancione-scaffale.jpg", "RITUALI BOTANICI", "Arancione", "cosmea, ibisco e fiori di mimosa"),
+    ("magenta-fiori.jpg", "RITUALI BOTANICI", "Magenta", "anemone blu, lavanda e fiori di tiglio"),
+    ("ottanio-fiori.jpg", "RITUALI BOTANICI", "Ottanio", "orchidee, margherite e tulipano"),
+    ("arancione-fiori.jpg", "RITUALI BOTANICI", "Arancione", "cosmea, ibisco e fiori di mimosa"),
     ("ottanio-filtro.jpg", "DENTRO LA TAZZA", "Filtro in acciaio", "e coperchio in ceramica: per tisane sfuse e in foglia"),
 ]
 
@@ -64,7 +64,10 @@ TXT_Y = CY + CH + 40
 # rovinato della mensola e il ripiano sotto; resta solo il piano chiaro su cui è posata.
 TAGLI = {"magenta-scaffale.jpg": (160, 287, 1310, 1820), "ottanio-scaffale.jpg": (175, 303, 1275, 1770),
          "arancione-scaffale.jpg": (205, 77, 1385, 1650), "ottanio-filtro.jpg": (150, 0, 1462, 1750),
-         "magenta-dall-alto.jpg": (205, 243, 1455, 1910), "ottanio-dall-alto.jpg": (100, 393, 1200, 1860)}
+         "magenta-dall-alto.jpg": (205, 243, 1455, 1910), "ottanio-dall-alto.jpg": (100, 393, 1200, 1860),
+         # foto del 28/11 con le tazze posate sul cartoncino a fiori
+         "magenta-fiori.jpg": (94, 250, 1418, 2016), "ottanio-fiori.jpg": (94, 250, 1418, 2016),
+         "arancione-fiori.jpg": (94, 250, 1418, 2016)}
 
 def foto(n):
     im = ImageEnhance.Brightness(ImageOps.exif_transpose(Image.open(FD + n)).convert("RGB")).enhance(1.05)
@@ -81,7 +84,7 @@ def card(fr, img, x=CX, y=CY, w=CW, h=CH):
     ImageDraw.Draw(fr).rounded_rectangle((x, y, x + w, y + h), RAD, outline=WHITE, width=8)
 
 IMGS = [foto(s[0]) for s in SCENE]
-DUO = [foto("magenta-dall-alto.jpg"), foto("ottanio-dall-alto.jpg"), foto("arancione-scaffale.jpg")]
+DUO = [foto("magenta-fiori.jpg"), foto("ottanio-fiori.jpg"), foto("arancione-fiori.jpg")]
 
 def testo(lab, tit, sub):
     L = Image.new("RGBA", (W, 300), (0, 0, 0, 0)); d = ImageDraw.Draw(L)

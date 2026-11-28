@@ -16,6 +16,7 @@ PREZZO = "26,00 €"
 SCENE = [  # foto, etichetta, titolo, sottotitolo
     ("magenta-scaffale.jpg", "RITUALI BOTANICI", "Magenta", "anemone blu, lavanda e fiori di tiglio"),
     ("ottanio-scaffale.jpg", "RITUALI BOTANICI", "Ottanio", "orchidee, margherite e tulipano"),
+    ("arancione-scaffale.jpg", "RITUALI BOTANICI", "Arancione", "cosmea, ibisco e fiori di mimosa"),
     ("ottanio-filtro.jpg", "DENTRO LA TAZZA", "Filtro in acciaio", "e coperchio in ceramica: per tisane sfuse e in foglia"),
 ]
 
@@ -73,7 +74,7 @@ def card(fr, img, x=CX, y=CY, w=CW, h=CH):
     ImageDraw.Draw(fr).rounded_rectangle((x, y, x + w, y + h), RAD, outline=WHITE, width=8)
 
 IMGS = [foto(s[0]) for s in SCENE]
-DUO = [foto("magenta-dall-alto.jpg"), foto("ottanio-dall-alto.jpg")]
+DUO = [foto("magenta-dall-alto.jpg"), foto("ottanio-dall-alto.jpg"), foto("arancione-scaffale.jpg")]
 
 def testo(lab, tit, sub):
     L = Image.new("RGBA", (W, 300), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
@@ -83,12 +84,12 @@ TXT = [testo(*s[1:]) for s in SCENE]
 
 def render_intro(t, dur):   # scritte visibili dal primo fotogramma (copertina automatica)
     fr = BG_G.copy(); fr.alpha_composite(HEAD_G)
-    w2, h2 = 380, 507; k = clamp(t / dur)
+    w2, h2 = 300, 400; k = clamp(t / dur)
     for i, im in enumerate(DUO):
-        x = 120 + i * 460; y = 300 + (30 if i else 0)
+        x = 60 + i * 330; y = 330 + (40 if i == 1 else 0)
         card(fr, zoom(im, k).resize((w2, h2), Image.BILINEAR), x, y, w2, h2)
     L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
-    ctext(d, 940, "Un'idea regalo", ds(110), LIGHT + (255,))
+    ctext(d, 900, "Un'idea regalo", ds(110), LIGHT + (255,))
     ctext(d, 1090, "La tazza giusta", pf(900, 100), WHITE + (255,))
     ctext(d, 1210, "per le tue tisane", pf(900, 100), YELLOW + (255,))
     ctext(d, 1380, "tisaniere Neavita con filtro e coperchio", it(500, 40), CREAM + (255,))
@@ -102,8 +103,8 @@ def render_scena(i, t, dur):
 
 def render_prezzo(t, dur):
     fr = BG_G.copy(); fr.alpha_composite(HEAD_G); k = clamp(t / dur)
-    w2, h2 = 380, 507
-    for i, im in enumerate(DUO): card(fr, zoom(im, 1 - k).resize((w2, h2), Image.BILINEAR), 120 + i * 460, 300, w2, h2)
+    w2, h2 = 300, 400
+    for i, im in enumerate(DUO): card(fr, zoom(im, 1 - k).resize((w2, h2), Image.BILINEAR), 60 + i * 330, 330, w2, h2)
     L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
     a = [ease((t - 0.2 - j * 0.3) / 0.5) for j in range(3)]
     ctext(d, 900 + (1 - a[0]) * 30, "Neavita · Rituali Botanici", it(700, 34), A(LIGHT, a[0]))

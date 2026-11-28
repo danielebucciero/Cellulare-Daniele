@@ -24,11 +24,12 @@ Pubblicare come Reel su Instagram attivando "Condividi su Facebook".
 | ven 27/11 | 8:30 | Storia: "Oggi è il Black Friday" (ricondividere il Reel del 20) | istruzioni inviate il 27/11, pubblicazione da confermare |
 | sab 28/11 | 8:30 | Storia: "Ultimo giorno!" (`2026-black-friday/Storia_Ultimo_Giorno_Black_Friday.jpg`) | immagine inviata il 28/11, pubblicazione da confermare |
 | sab 28/11 | 19:00 | **Inizia a pensare ai regali**: apre la serie "Un'idea regalo al giorno" (deciso il 23/11) | inviato il 28/11 alle 19, pubblicazione da confermare |
-| dom 29/11 | 19:00 | Angolo tisane | da pubblicare |
-| lun 30/11 | 19:00 | Confezione Nettare di Dattero (spostata dal 25/11: senza sconto, 57,50 €) | da pubblicare |
-| mar 01/12 | 19:00 | Come nasce una confezione regalo (tisaniera, infuso, miele) | da pubblicare |
-| mer 02/12 | 19:00 | Regali che scaldano (spostato dal 26/11: senza sconto) | da pubblicare |
-| gio 03/12 | 19:00 | **Reel tazze Neavita** Rituali Botanici magenta, ottanio e arancione, 26,00 € (senza sconto) | da pubblicare |
+| dom 29/11 – lun 30/11 | — | [DA CONFERMARE] eventuale proroga degli sconti fino a lunedì 30 | da decidere |
+| mar 01/12 | 19:00 | **Inizio serie di Natale** – Angolo tisane | da pubblicare |
+| mer 02/12 | 19:00 | Confezione Nettare di Dattero (57,50 €, senza sconto) | da pubblicare |
+| gio 03/12 | 19:00 | Come nasce una confezione regalo (tisaniera, infuso, miele) | da pubblicare |
+| ven 04/12 | 19:00 | Regali che scaldano | da pubblicare |
+| sab 05/12 | 19:00 | Tazze Neavita Rituali Botanici (26,00 €) | da pubblicare |
 
 ---
 
@@ -137,7 +138,7 @@ Si generano con `python3 spot/reel_prodotto.py karite|bacche|aloe <uscita.mp4>`.
 > 📍 Viale Aldo Moro 215 e Corso Umberto 153 – Olbia
 > #Olbia #ErboristeriaOlbia #BlackFriday #AloeAttiva #NaturUnique #ConfezioniRegalo #RegaliDiNatale
 
-## gio 03/12 – Tazze Neavita (serie "Un'idea regalo al giorno")
+## sab 05/12 – Tazze Neavita (serie "Un'idea regalo al giorno")
 - Video: `2026-12-tazze-neavita/Tazze_Neavita_DEFINITIVO.mp4` (musica allegra). Copertina: `Tazze_Neavita_COPERTINA.jpg`.
 - Si genera con `python3 spot/reel_tazze.py <uscita.mp4>`; foto in `spot/foto/2026-11-tazze-neavita/`.
 
@@ -147,3 +148,5 @@ Si generano con `python3 spot/reel_prodotto.py karite|bacche|aloe <uscita.mp4>`.
 > Abbinala alla tua tisana preferita: la confezione te la prepariamo noi 🎁
 > 📍 Viale Aldo Moro 215 e Corso Umberto 153 – Olbia
 > #Olbia #ErboristeriaOlbia #Neavita #Tisane #IdeeRegalo #RegaliDiNatale #Natale2026
+
+- 28/11: il titolare sposta l'inizio della serie di Natale al 1° dicembre; forse proroga gli sconti fino a lunedì 30/11.

@@ -10,9 +10,9 @@ import sys, subprocess, json, wave, tempfile, os
 import numpy as np
 
 SR = 44100
-# stile: "natale" (predefinito), "allegro" (più veloce e brillante), "dolce" (lento, senza sonagli), "festa" (natalizio con sonagli in evidenza)
+# stile: "natale" (predefinito), "allegro" (più veloce e brillante), "dolce" (lento, senza sonagli), "festa" (natalizio con sonagli in evidenza), "carillon" (altra melodia, tipo carillon)
 STILE = os.environ.get("MUSICA_STILE", "natale")
-BPM = {"natale": 96, "allegro": 118, "dolce": 76, "festa": 104}.get(STILE, 96)
+BPM = {"natale": 96, "allegro": 118, "dolce": 76, "festa": 104, "carillon": 100}.get(STILE, 96)
 BEAT = 60 / BPM
 rng = np.random.default_rng(7)
 
@@ -98,6 +98,17 @@ if STILE == "allegro":
         [(79, .5), (83, .5), (86, .5), (88, .5), (85, .5), (88, .5), (90, 1)],
         [(86, 4)],
     ]
+if STILE == "carillon":   # seconda melodia originale, scendente come un carillon
+    MELODY = [
+        [(86, .5), (85, .5), (83, .5), (81, .5), (83, 1), (86, 1)],
+        [(88, .5), (86, .5), (83, .5), (81, .5), (78, 2)],
+        [(79, .5), (81, .5), (83, 1), (86, 1), (83, 1)],
+        [(85, .5), (86, .5), (88, 1), (85, 2)],
+        [(90, 1), (88, .5), (86, .5), (85, 1), (86, 1)],
+        [(83, .5), (86, .5), (90, 1), (88, 2)],
+        [(91, .5), (90, .5), (88, 1), (86, .5), (85, .5), (88, 1)],
+        [(86, 4)],
+    ]
 def componi(durata):
     n = int((durata + 0.5) * SR)
     Lb, Rb = np.zeros(n), np.zeros(n)     # campanelle + arpa (stereo)
@@ -149,7 +160,8 @@ def componi(durata):
         sig = bell(hz(m), 2.5); add(Lb, sig, tf + k * 0.09, 0.13); add(Rb, sig, tf + k * 0.09, 0.13)
 
     if STILE == "dolce": bells_sl = bells_sl * 0.0
-    if STILE == "festa": bells_sl = bells_sl * 1.7   # sonagli da slitta più presenti
+    if STILE == "festa": bells_sl = bells_sl * 1.7
+    if STILE == "carillon": bells_sl = bells_sl * 1.3   # sonagli da slitta più presenti
     if STILE == "allegro": bassm = bassm * 1.25
     L = Lb + padm * 0.9 + bassm + bells_sl * 0.55
     R = Rb + padm * 0.9 + bassm + bells_sl * 0.4

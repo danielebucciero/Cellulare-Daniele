@@ -28,6 +28,7 @@ Pubblicare come Reel su Instagram attivando "Condividi su Facebook".
 | lun 30/11 | 19:00 | Confezione Nettare di Dattero (spostata dal 25/11: senza sconto, 57,50 €) | da pubblicare |
 | mar 01/12 | 19:00 | Come nasce una confezione regalo (tisaniera, infuso, miele) | da pubblicare |
 | mer 02/12 | 19:00 | Regali che scaldano (spostato dal 26/11: senza sconto) | da pubblicare |
+| gio 03/12 | 19:00 | **Reel tazze Neavita** Rituali Botanici magenta e ottanio, 26,00 € (senza sconto) | da pubblicare |
 
 ---
 
@@ -135,3 +136,14 @@ Si generano con `python3 spot/reel_prodotto.py karite|bacche|aloe <uscita.mp4>`.
 > ⏳ Solo fino a sabato 28 novembre, fino a esaurimento scorte
 > 📍 Viale Aldo Moro 215 e Corso Umberto 153 – Olbia
 > #Olbia #ErboristeriaOlbia #BlackFriday #AloeAttiva #NaturUnique #ConfezioniRegalo #RegaliDiNatale
+
+## gio 03/12 – Tazze Neavita (serie "Un'idea regalo al giorno")
+- Video: `2026-12-tazze-neavita/Tazze_Neavita_DEFINITIVO.mp4` (musica allegra). Copertina: `Tazze_Neavita_COPERTINA.jpg`.
+- Si genera con `python3 spot/reel_tazze.py <uscita.mp4>`; foto in `spot/foto/2026-11-tazze-neavita/`.
+
+> ☕ Un'idea regalo: la tazza giusta per le tue tisane
+> Le tisaniere Neavita Rituali Botanici, con filtro in acciaio e coperchio in ceramica, nella loro scatola regalo: 26,00 €.
+> Magenta con anemone e lavanda, oppure ottanio con orchidee e margherite… e in negozio trovi tante altre fantasie.
+> Abbinala alla tua tisana preferita: la confezione te la prepariamo noi 🎁
+> 📍 Viale Aldo Moro 215 e Corso Umberto 153 – Olbia
+> #Olbia #ErboristeriaOlbia #Neavita #Tisane #IdeeRegalo #RegaliDiNatale #Natale2026

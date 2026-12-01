@@ -25,7 +25,7 @@ Pubblicare come Reel su Instagram attivando "Condividi su Facebook".
 | sab 28/11 | 8:30 | Storia: "Ultimo giorno!" (`2026-black-friday/Storia_Ultimo_Giorno_Black_Friday.jpg`) | immagine inviata il 28/11, pubblicazione da confermare |
 | sab 28/11 | 19:00 | **Inizia a pensare ai regali**: apre la serie "Un'idea regalo al giorno" (deciso il 23/11) | inviato il 28/11 alle 19, pubblicazione da confermare |
 | dom 29/11 – lun 30/11 | — | [DA CONFERMARE] eventuale proroga degli sconti fino a lunedì 30 | da decidere |
-| mar 01/12 | 19:00 | **Inizio serie di Natale** – Angolo tisane | da pubblicare |
+| mar 01/12 | 19:00 | **Inizio serie di Natale** – Angolo tisane | inviato il 01/12 alle 19, pubblicazione da confermare |
 | mer 02/12 | 19:00 | Confezione Nettare di Dattero (57,50 €, senza sconto) | da pubblicare |
 | gio 03/12 | 19:00 | Come nasce una confezione regalo (tisaniera, infuso, miele) | da pubblicare |
 | ven 04/12 | 19:00 | Regali che scaldano | da pubblicare |

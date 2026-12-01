@@ -66,3 +66,5 @@ nastro di raso colorato, paglietta colorata, etichetta tonda "Erboristeria Ape C
 - `python3 spot/musica_natale.py --monta <video.mp4> <video_con_musica.mp4>` crea la musica della durata
   giusta e la monta nel video.
 - In alternativa la musica si aggiunge da Instagram. In quel caso usare il video senza audio, per non sovrapporre due tracce.
+
+- Dal 1/12/2026 tutti i Reel della serie di Natale usano la musica `MUSICA_STILE=festa` (campanelle e sonagli), scelta dal titolare.

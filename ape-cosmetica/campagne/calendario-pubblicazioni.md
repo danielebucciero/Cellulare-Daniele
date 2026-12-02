@@ -27,7 +27,7 @@ Pubblicare come Reel su Instagram attivando "Condividi su Facebook".
 | dom 29/11 – lun 30/11 | — | [DA CONFERMARE] eventuale proroga degli sconti fino a lunedì 30 | da decidere |
 | mar 01/12 | 19:00 | **Inizio serie di Natale** – Angolo tisane | inviato il 01/12 alle 19, pubblicazione da confermare |
 | mer 02/12 | oggi | **Tazze Neavita** Rituali Botanici (26,00 €) – anticipato su richiesta del titolare | inviato il 02/12, pubblicazione da confermare |
-| gio 03/12 | 19:00 | Come nasce una confezione regalo (tisaniera, infuso, miele) | da pubblicare |
+| gio 03/12 | 19:00 | **Versione CORTA** (9 secondi) di "Come nasce una confezione regalo": prima prova del nuovo formato | da pubblicare |
 | ven 04/12 | 19:00 | Regali che scaldano | da pubblicare |
 | sab 05/12 | 19:00 | Confezione Nettare di Dattero (57,50 €, senza sconto) – spostata dal 02/12 | da pubblicare |
 
@@ -150,3 +150,15 @@ Si generano con `python3 spot/reel_prodotto.py karite|bacche|aloe <uscita.mp4>`.
 > #Olbia #ErboristeriaOlbia #Neavita #Tisane #IdeeRegalo #RegaliDiNatale #Natale2026
 
 - 28/11: il titolare sposta l'inizio della serie di Natale al 1° dicembre; forse proroga gli sconti fino a lunedì 30/11.
+
+## gio 03/12 – Confezione tisane, versione corta (nuovo formato dopo l'analisi del 02/12)
+- Video: `2026-12-confezione-tisane-corto/Confezione_Tisane_Corto_DEFINITIVO.mp4`; copertina `Confezione_Tisane_Corto_COPERTINA.jpg`.
+- Si genera con `python3 spot/reel_corto.py confezione-tisane <uscita.mp4>`: foto a tutto schermo e testo grande già nel primo
+  fotogramma ("Un regalo che scalda · 23,50 €"), poi tazza, tisana e miele in tagli rapidi, "e noi la confezioniamo!",
+  e un finale di 2 secondi.
+
+> Un regalo che scalda ☕ Scegli la tazza, la tisana e il miele: la confezione la prepariamo noi 🎁
+> Questa è da 23,50 €, ma in negozio ne trovi tante altre, oppure la componi tu.
+> Tu cosa ci metteresti dentro? Scrivicelo nei commenti 👇
+> 📍 Viale Aldo Moro 215 e Corso Umberto 153 – Olbia
+> #Olbia #ErboristeriaOlbia #Tisane #IdeeRegalo #RegaliDiNatale #Natale2026

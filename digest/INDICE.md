@@ -1,6 +1,7 @@
 # Indice dei digest
 
 <!-- Le nuove righe vanno aggiunte in cima, sotto questo commento -->
+- [2026-12-02](2026/2026-12-02.md) — 3 novità: D.Lgs. 208/2026 piattaforme in vigore da oggi; indicazioni CdL su SIISL; termini bonus mamme da verificare
 - [2026-12-01](2026/2026-12-01.md) — 5 novità: SIISL operativo da oggi; CCNL Pelli e ombrelli minimi da dicembre; CCNL Materiali da costruzione; Osservatorio ATECO; concorso INL
 - [2026-11-30](2026/2026-11-30.md) — 6 novità: SIISL da domani (rinvio solo proposto); Cassazione 28892 rifiuto di firmare; INPS circ. 118 coop agricole; INPS msg 3922/3923/3927; privacy email ex dipendenti
 - [2026-11-27](2026/2026-11-27.md) — 4 novità: nota INL–Regioni 2629/2026 sul preposto; perequazione pensioni 2027 in GU; INPS msg 3900 ricongiunzione; INPS circ. 117/2026

@@ -27,8 +27,8 @@ Pubblicare come Reel su Instagram attivando "Condividi su Facebook".
 | dom 29/11 – lun 30/11 | — | [DA CONFERMARE] eventuale proroga degli sconti fino a lunedì 30 | da decidere |
 | mar 01/12 | 19:00 | **Inizio serie di Natale** – Angolo tisane | inviato il 01/12 alle 19, pubblicazione da confermare |
 | mer 02/12 | oggi | **Tazze Neavita** Rituali Botanici (26,00 €) – anticipato su richiesta del titolare | inviato il 02/12, pubblicazione da confermare |
-| gio 03/12 | 19:00 | **Versione CORTA** (9 secondi) di "Come nasce una confezione regalo": prima prova del nuovo formato | da pubblicare |
-| ven 04/12 | 19:00 | **Reel tazze da video** (Neavita, 26,00 € tutte le tisaniere) | da pubblicare |
+| gio 03/12 | oggi | **Reel tazze da video** (Neavita, 26,00 € tutte le tisaniere): anticipato dal titolare | inviato il 03/12, pubblicazione da confermare |
+| ven 04/12 | — | libero: la versione corta della confezione tisane è stata scartata dal titolare (foto poco chiara) | da decidere |
 | sab 05/12 | 19:00 | Confezione Nettare di Dattero (57,50 €, senza sconto) – spostata dal 02/12 | da pubblicare |
 | dom 06/12 | 19:00 | Regali che scaldano (spostato dal 04/12) | da pubblicare |
 

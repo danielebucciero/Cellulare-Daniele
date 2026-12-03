@@ -11,13 +11,13 @@ from reel_corto import W, H, FPS, SHADE, header, pf, it, end_frame, ease, GREEN,
 
 # spezzoni: (file, inizio s, durata s, testo grande, testo piccolo)
 REEL = {
-    "tazze-video": [   # 04/12: inizio senza dita; tolto il cucchiaino dopo il versamento
+    "tazze-video": [   # 04/12: nessuna mano o dito visibile; tolto il cucchiaino dopo il versamento
         ("IMG_7033.mov", 0.0, 2.3, "Il regalo per chi ama le tisane", "tisaniere Neavita · 26,00 €"),
         ("IMG_7033.mov", 6.0, 1.6, "Il regalo per chi ama le tisane", "tisaniere Neavita · 26,00 €"),
-        ("IMG_7032.mov", 7.4, 2.0, "Filtro in acciaio…", ""),
+        ("IMG_7032.mov", 3.4, 2.0, "Filtro in acciaio…", ""),
         ("IMG_7037.mov", 9.6, 1.6, "…la tua tisana preferita…", ""),
-        ("IMG_7037.mov", 12.4, 1.1, "…la tua tisana preferita…", ""),
-        ("IMG_7038.mov", 6.6, 2.2, "…e il coperchio!", ""),
+        ("IMG_7038.mov", 3.2, 1.3, "…la tua tisana preferita…", ""),
+        ("IMG_7038.mov", 9.0, 1.4, "…e il coperchio!", ""),
         ("IMG_7042.mov", 0.3, 2.0, "Tanti colori e fantasie", ""),
         ("IMG_7041.mov", 1.0, 2.4, "Anche in confezione regalo", "la prepariamo noi"),
     ],

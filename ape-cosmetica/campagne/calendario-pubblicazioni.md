@@ -162,3 +162,21 @@ Si generano con `python3 spot/reel_prodotto.py karite|bacche|aloe <uscita.mp4>`.
 > Tu cosa ci metteresti dentro? Scrivicelo nei commenti 👇
 > 📍 Viale Aldo Moro 215 e Corso Umberto 153 – Olbia
 > #Olbia #ErboristeriaOlbia #Tisane #IdeeRegalo #RegaliDiNatale #Natale2026
+
+## Reel tazze da VIDEO veri (girato dal titolare il 03/12)
+- Video: `2026-12-tazze-video/Tazze_Video_DEFINITIVO.mp4` (15 secondi, musica "festa"); copertina `Tazze_Video_COPERTINA.jpg`.
+- Si genera con `python3 spot/reel_video.py tazze-video <cartella con i video IMG_70xx.mov> <uscita.mp4>`.
+  I video originali non sono nel repository, perché troppo pesanti.
+- Spezzoni:
+  1. magenta, il coperchio si apre: "Il regalo per chi ama le tisane – tisaniere Neavita 26,00 €";
+  2. filtro in acciaio;
+  3. la tisana col cucchiaino;
+  4. il coperchio;
+  5. l'espositore: "Tanti colori e fantasie";
+  6. la confezione rossa: "Anche in confezione regalo – la prepariamo noi".
+
+> Il regalo per chi ama le tisane ☕ Le tisaniere Neavita con filtro in acciaio e coperchio: 26,00 €.
+> Ne abbiamo in tanti colori e fantasie, e se vuoi te la confezioniamo con la tisana che preferisci 🎁
+> Qual è il tuo colore preferito? 👇
+> 📍 Viale Aldo Moro 215 e Corso Umberto 153 – Olbia
+> #Olbia #ErboristeriaOlbia #Neavita #Tisane #IdeeRegalo #RegaliDiNatale #Natale2026

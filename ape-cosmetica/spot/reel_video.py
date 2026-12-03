@@ -1,0 +1,66 @@
+"""Reel da VIDEO veri girati in negozio: spezzoni brevi, testo grande, finale con indirizzi (stile reel_corto.py).
+
+Uso:  python3 reel_video.py <nome> <cartella_video> <uscita.mp4>   (Pillow + ffmpeg). Salva anche la copertina.
+Musica: MUSICA_STILE=festa python3 musica_natale.py --monta <video> <video_con_musica>.
+"""
+import os, subprocess, sys
+import numpy as np
+from PIL import Image, ImageDraw
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from reel_corto import W, H, FPS, SHADE, header, pf, it, end_frame, ease, GREEN, YELLOW, WHITE, FINE
+
+# spezzoni: (file, inizio s, durata s, testo grande, testo piccolo)
+REEL = {
+    "tazze-video": [
+        ("IMG_7033.mov", 2.6, 2.6, "Il regalo per chi ama le tisane", "tisaniere Neavita · 26,00 €"),
+        ("IMG_7032.mov", 7.4, 2.0, "Filtro in acciaio…", ""),
+        ("IMG_7037.mov", 10.0, 2.8, "…la tua tisana preferita…", ""),
+        ("IMG_7038.mov", 6.6, 2.2, "…e il coperchio!", ""),
+        ("IMG_7042.mov", 0.3, 2.0, "Tanti colori e fantasie", ""),
+        ("IMG_7041.mov", 1.0, 2.4, "Anche in confezione regalo", "la prepariamo noi"),
+    ],
+}
+
+def testo(fr, big, small):
+    d = ImageDraw.Draw(fr); header(d)
+    size = 100
+    while d.textlength(big, font=pf(900, size)) > 980 and size > 56: size -= 4
+    d.text((W // 2 + 3, H - 640 + 3), big, font=pf(900, size), fill=(0, 0, 0, 150), anchor="mm")
+    d.text((W // 2, H - 640), big, font=pf(900, size), fill=WHITE, anchor="mm")
+    if small:
+        f = it(700, 46); w = d.textlength(small, font=f) + 80
+        d.rounded_rectangle((W / 2 - w / 2, H - 540, W / 2 + w / 2, H - 450), 45, fill=YELLOW)
+        d.text((W // 2, H - 495), small, font=f, fill=GREEN, anchor="mm")
+
+def spezzone(path, ss, dur):
+    cmd = ["ffmpeg", "-v", "error", "-ss", str(ss), "-t", str(dur), "-i", path, "-an",
+           "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},eq=brightness=0.03:saturation=1.08",
+           "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
+    raw = subprocess.run(cmd, capture_output=True, check=True).stdout
+    n = len(raw) // (W * H * 3)
+    return [Image.frombuffer("RGB", (W, H), raw[i * W * H * 3:(i + 1) * W * H * 3]) for i in range(n)]
+
+def main(nome, cartella, out):
+    ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
+                           "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out],
+                          stdin=subprocess.PIPE)
+    prev = None; first = True; XF = 6
+    for f, ss, du, big, small in REEL[nome]:
+        frames = spezzone(os.path.join(cartella, f), ss, du)
+        out_frames = []
+        for im in frames:
+            fr = im.convert("RGBA"); fr.alpha_composite(SHADE); testo(fr, big, small); out_frames.append(fr.convert("RGB"))
+        if first: out_frames[0].save(out.replace(".mp4", "_copertina.jpg"), quality=92); first = False
+        if prev is not None:   # breve dissolvenza tra spezzoni
+            for k in range(XF):
+                out_frames[k] = Image.blend(prev[len(prev) - XF + k], out_frames[k], (k + 1) / (XF + 1))
+            for im in prev[:-XF]: ff.stdin.write(im.tobytes())
+        prev = out_frames
+    endf = [end_frame(i / FPS) for i in range(int(FINE * FPS))]
+    for k in range(XF): endf[k] = Image.blend(prev[len(prev) - XF + k], endf[k], (k + 1) / (XF + 1))
+    for im in prev[:-XF] + endf: ff.stdin.write(im.tobytes())
+    ff.stdin.close(); ff.wait()
+    print("ok", out)
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2], sys.argv[3])

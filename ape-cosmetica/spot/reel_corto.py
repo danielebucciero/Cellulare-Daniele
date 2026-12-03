@@ -21,6 +21,20 @@ REEL = {
         (F("2026-11-confezione-tisane", "miele-millefiori.jpg"), "…il miele", "", 1.3, 0.45),
         (F("2026-11-confezione-tisane", "confezione-finita.jpg"), "e noi la confezioniamo!", "pronta da regalare", 2.0, 0.55),
     ],
+    "dattero": [   # 05/12, prezzo pieno (niente sconti dopo il Black Friday)
+        (F("2026-11-confezione-dattero", "confezione-finita.jpg"), "Un regalo profumato", "L'Erbolario · 57,50 €", 2.2, 0.5),
+        (F("2026-11-confezione-dattero", "bagnoschiuma.jpg"), "Bagnoschiuma…", "", 1.3, 0.5),
+        (F("2026-11-confezione-dattero", "crema-corpo.jpg"), "…crema corpo…", "", 1.3, 0.5),
+        (F("2026-11-confezione-dattero", "profumo.jpg"), "…e profumo", "Nettare di Dattero", 1.4, 0.5),
+        (F("2026-11-confezione-dattero", "confezione-finita.jpg"), "Pronta da regalare", "la confezioniamo noi", 2.0, 0.5),
+    ],
+    "regali-tisane": [   # 06/12, prezzo pieno
+        (F("2026-11-regali-tisane", "scatola-chiusa.jpg"), "Regali che scaldano", "tazze, tisane e miele", 2.2, (0, 0, 1512, 1850)),
+        (F("2026-11-regali-tisane", "scaffale-teiere.jpg"), "Scegli la tazza…", "", 1.3, 0.5),
+        (F("2026-11-regali-tisane", "infusi-frutta.jpg"), "…la tisana…", "", 1.3, 0.6),
+        (F("2026-11-regali-tisane", "scatola-tazza-tisana.jpg"), "…e la confezioniamo noi", "", 1.5, 0.5),
+        (F("2026-11-regali-tisane", "confezione-22.jpg"), "Un'altra idea", "tazza, miele e tè · 23,50 €", 2.0, 0.5),
+    ],
 }
 FINE = 2.2   # finale con indirizzi
 
@@ -33,6 +47,7 @@ def ease(t): t = clamp(t); return 1 - (1 - t) ** 3
 
 def full(path, focus):
     im = ImageEnhance.Color(ImageEnhance.Brightness(ImageOps.exif_transpose(Image.open(path)).convert("RGB")).enhance(1.06)).enhance(1.08)
+    if isinstance(focus, tuple): im = im.crop(focus); focus = 0.5   # ritaglio esplicito (x0, y0, x1, y1)
     w, h = im.size; r = W / H
     if w / h > r: nw = int(h * r); im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
     else:

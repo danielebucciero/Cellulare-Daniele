@@ -29,8 +29,8 @@ Pubblicare come Reel su Instagram attivando "Condividi su Facebook".
 | mer 02/12 | oggi | **Tazze Neavita** Rituali Botanici (26,00 €) – anticipato su richiesta del titolare | inviato il 02/12, pubblicazione da confermare |
 | gio 03/12 | oggi | **Reel tazze da video** (Neavita, 26,00 € tutte le tisaniere): anticipato dal titolare | inviato il 03/12, pubblicazione da confermare |
 | ven 04/12 | — | libero: la versione corta della confezione tisane è stata scartata dal titolare (foto poco chiara) | da decidere |
-| sab 05/12 | 19:00 | Confezione Nettare di Dattero (57,50 €, senza sconto) – spostata dal 02/12 | da pubblicare |
-| dom 06/12 | 19:00 | Regali che scaldano (spostato dal 04/12) | da pubblicare |
+| sab 05/12 | 19:00 | Confezione Nettare di Dattero, **versione a tutto schermo** (9 secondi, 57,50 €) | da pubblicare |
+| dom 06/12 | 19:00 | Regali che scaldano, **versione a tutto schermo** (10 secondi) | da pubblicare |
 
 ---
 
@@ -181,3 +181,16 @@ Si generano con `python3 spot/reel_prodotto.py karite|bacche|aloe <uscita.mp4>`.
 > Qual è il tuo colore preferito? 👇
 > 📍 Viale Aldo Moro 215 e Corso Umberto 153 – Olbia
 > #Olbia #ErboristeriaOlbia #Neavita #Tisane #IdeeRegalo #RegaliDiNatale #Natale2026
+
+## Versioni a tutto schermo (03/12): niente riquadri, perché Facebook penalizza i "video con bordi"
+- **sab 05/12 – Dattero:** `2026-12-dattero-corto/Dattero_Corto_DEFINITIVO.mp4` (+ `_COPERTINA.jpg`)
+> Un regalo profumato 🌴 Bagnoschiuma, crema corpo e profumo Nettare di Dattero L'Erbolario, nella confezione preparata da noi: 57,50 €.
+> Ti piacciono le fragranze calde o fresche? 👇
+> 📍 Viale Aldo Moro 215 e Corso Umberto 153 – Olbia
+> #Olbia #ErboristeriaOlbia #LErbolario #IdeeRegalo #RegaliDiNatale
+- **dom 06/12 – Regali che scaldano:** `2026-12-regali-tisane-corto/Regali_Tisane_Corto_DEFINITIVO.mp4` (+ `_COPERTINA.jpg`)
+> Regali che scaldano ☕ Scegli la tazza e la tisana: la confezione la prepariamo noi. Questa con tazza, miele e tè è da 23,50 €.
+> Tazza a fiori o tazza natalizia? 👇
+> 📍 Viale Aldo Moro 215 e Corso Umberto 153 – Olbia
+> #Olbia #ErboristeriaOlbia #Tisane #IdeeRegalo #RegaliDiNatale
+- Dopo ogni pubblicazione: condividere il Reel nella Storia e in 1–2 gruppi Facebook di Olbia.

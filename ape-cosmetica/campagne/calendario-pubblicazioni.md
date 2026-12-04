@@ -194,3 +194,17 @@ Si generano con `python3 spot/reel_prodotto.py karite|bacche|aloe <uscita.mp4>`.
 > 📍 Viale Aldo Moro 215 e Corso Umberto 153 – Olbia
 > #Olbia #ErboristeriaOlbia #Tisane #IdeeRegalo #RegaliDiNatale
 - Dopo ogni pubblicazione: condividere il Reel nella Storia e in 1–2 gruppi Facebook di Olbia.
+
+## Reel "It's Christmas Time" – confezione Neavita (video del 04/12, senza mani)
+- Video: `2026-12-confezione-natale/Confezione_Natale_DEFINITIVO.mp4` (11 secondi, a tutto schermo, musica "festa"); copertina `Confezione_Natale_COPERTINA.jpg`.
+- Scene:
+  1. scaffale Neavita: "Scegli tazza e tisana…";
+  2. scatola aperta con paglia, poi tisana e tazza dentro: "…le mettiamo nella scatola…";
+  3. la scatola che si chiude, poi chiusa: "It's Christmas Time! – la confezione la prepariamo noi";
+  4. busta Nasoterapia con l'etichetta del negozio: "Pronta da regalare".
+- [DA CONFERMARE] Prezzo della confezione e data di pubblicazione.
+
+> It's Christmas Time 🎄 Scegli la tazza e la tisana dai nostri scaffali: la confezione regalo la prepariamo noi, al momento 🎁
+> Quale tazza sceglieresti? 👇
+> 📍 Viale Aldo Moro 215 e Corso Umberto 153 – Olbia
+> #Olbia #ErboristeriaOlbia #Neavita #IdeeRegalo #RegaliDiNatale #Natale2026

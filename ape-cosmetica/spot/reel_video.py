@@ -45,7 +45,7 @@ def testo(fr, big, small):
 
 SCELTA = dict(foto="2026-12-confezione-natale/scaffale-neavita.jpg", vista=(1180, 0, 760),
               scelte=[((1300, 205, 1545, 495), "Scegli la tisana…", (255, 140, 190)),
-                      ((1575, 235, 1790, 495), "…e la tazza", (255, 210, 120))])
+                      ((1545, 755, 1775, 985), "…e la tazza", (255, 210, 120))])
 def scelta_frames(dur):
     """Zoom sullo scaffale, poi si illuminano (con un "tocco") prima la tisana e poi la tazza."""
     base = os.path.dirname(os.path.abspath(__file__))

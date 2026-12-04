@@ -199,7 +199,7 @@ Si generano con `python3 spot/reel_prodotto.py karite|bacche|aloe <uscita.mp4>`.
 - Video: `2026-12-confezione-natale/Confezione_Natale_DEFINITIVO.mp4` (circa 13 secondi, a tutto schermo, musica "festa"); copertina `Confezione_Natale_COPERTINA.jpg`.
 - Scene:
   1. scaffale Neavita con zoom: si illumina con un "tocco" la latta Stella d'Inverno ("Scegli la tisana…"), poi la tazza
-     rossa ("…e la tazza"), cioè gli stessi prodotti che entrano nella scatola nel video;
+     rossa ("…e la tazza" magenta con anemone), cioè gli stessi prodotti che entrano nella scatola nel video;
   3. scatola aperta con paglia, poi tisana e tazza dentro: "…noi prepariamo la confezione";
   3. la scatola che si chiude, poi chiusa: "It's Christmas Time! – la confezione la prepariamo noi";
   4. busta Nasoterapia con l'etichetta del negozio: "Pronta da regalare".

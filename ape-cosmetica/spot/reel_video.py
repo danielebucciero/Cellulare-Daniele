@@ -32,12 +32,13 @@ REEL = {
     ],
 }
 
-def testo(fr, big, small):
+def testo(fr, big, small, yb=None):
     d = ImageDraw.Draw(fr); header(d)
     size = 100
     while d.textlength(big, font=pf(900, size)) > 980 and size > 56: size -= 4
-    d.text((W // 2 + 3, H - 640 + 3), big, font=pf(900, size), fill=(0, 0, 0, 150), anchor="mm")
-    d.text((W // 2, H - 640), big, font=pf(900, size), fill=WHITE, anchor="mm")
+    yb = H - 640 if yb is None else yb
+    d.text((W // 2 + 3, yb + 3), big, font=pf(900, size), fill=(0, 0, 0, 150), anchor="mm")
+    d.text((W // 2, yb), big, font=pf(900, size), fill=WHITE, anchor="mm")
     if small:
         f = it(700, 46); w = d.textlength(small, font=f) + 80
         d.rounded_rectangle((W / 2 - w / 2, H - 540, W / 2 + w / 2, H - 450), 45, fill=YELLOW)
@@ -85,8 +86,9 @@ def scelta_frames(dur):
                 R = rr + 130 * w; d.ellipse((fx - R, fy - R, fx + R, fy + R), outline=(255, 255, 255, int(230 * (1 - w))), width=7)
             fr.alpha_composite(L)
         fr.alpha_composite(SHADE)
-        if t >= 1.0: testo(fr, testo_s, "")
-        else: testo(fr, "Scegli dal nostro scaffale…", "")
+        # testo in basso, sotto i ripiani, così non copre la tazza
+        if t >= 1.0: testo(fr, testo_s, "", yb=H - 330)
+        else: testo(fr, "Scegli dal nostro scaffale…", "", yb=H - 330)
         out.append(fr.convert("RGB"))
     return out
 

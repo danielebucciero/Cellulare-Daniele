@@ -1,6 +1,7 @@
 # Indice dei digest
 
 <!-- Le nuove righe vanno aggiunte in cima, sotto questo commento -->
+- [2026-12-04](2026/2026-12-04.md) — 4 novità: risposta AE 235/E/2026 5% sugli arretrati; Linee guida IA del Ministero; INPS circ. 119 salari agricoli; conferma SIISL
 - [2026-12-03](2026/2026-12-03.md) — 3 novità: Manovra, 1.700 emendamenti inammissibili; incentivi DL Lavoro e stabilizzazioni entro il 31/12; CCNL Studi professionali ultima tranche a dicembre
 - [2026-12-02](2026/2026-12-02.md) — 3 novità: D.Lgs. 208/2026 piattaforme in vigore da oggi; indicazioni CdL su SIISL; termini bonus mamme da verificare
 - [2026-12-01](2026/2026-12-01.md) — 5 novità: SIISL operativo da oggi; CCNL Pelli e ombrelli minimi da dicembre; CCNL Materiali da costruzione; Osservatorio ATECO; concorso INL

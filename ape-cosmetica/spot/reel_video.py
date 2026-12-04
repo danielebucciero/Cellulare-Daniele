@@ -22,10 +22,11 @@ REEL = {
         ("IMG_7041.mov", 1.0, 2.4, "Anche in confezione regalo", "la prepariamo noi"),
     ],
     "confezione-natale": [   # 04/12: video IMG_7080 senza mani + foto; prezzo da confermare
-        ("FOTO:2026-12-confezione-natale/scaffale-neavita.jpg", 0, 2.2, "Scegli tazza e tisana…", "tra tante fantasie Neavita"),
-        ("IMG_7080.mov", 2.0, 1.6, "…le mettiamo nella scatola…", ""),
-        ("IMG_7080.mov", 8.5, 1.0, "…le mettiamo nella scatola…", ""),
-        ("IMG_7080.mov", 12.0, 0.9, "…le mettiamo nella scatola…", ""),
+        ("FOTO:2026-12-confezione-natale/scaffale-neavita.jpg", 0, 2.0, "Scegli la tazza…", "tra tante fantasie Neavita"),
+        ("FOTO:2026-12-confezione-natale/scaffale-tisane.jpg|0,560,1500,1560", 0, 1.8, "…e l'infuso che preferisci…", "infusi di frutta · 100 g 6,00 €"),
+        ("IMG_7080.mov", 2.0, 1.6, "…noi prepariamo la confezione", ""),
+        ("IMG_7080.mov", 8.5, 1.0, "…noi prepariamo la confezione", ""),
+        ("IMG_7080.mov", 12.0, 0.9, "…noi prepariamo la confezione", ""),
         ("IMG_7080.mov", 13.5, 1.1, "…si chiude…", ""),
         ("IMG_7080.mov", 15.0, 1.6, "It's Christmas Time!", "la confezione la prepariamo noi"),
         ("FOTO:2026-12-confezione-natale/busta-nasoterapia.jpg", 0, 2.0, "Pronta da regalare", "ti aspettiamo in negozio"),
@@ -46,7 +47,9 @@ def testo(fr, big, small):
 def spezzone(path, ss, dur):
     if "FOTO:" in path:   # foto ferma a tutto schermo con zoom lento
         from reel_corto import full
-        img = full(os.path.join(os.path.dirname(os.path.abspath(__file__)), "foto", path.split("FOTO:")[1]), 0.5)
+        rel = path.split("FOTO:")[1]; box = 0.5
+        if "|" in rel: rel, b = rel.split("|"); box = tuple(int(v) for v in b.split(","))
+        img = full(os.path.join(os.path.dirname(os.path.abspath(__file__)), "foto", rel), box)
         iw, ih = img.size; out = []
         for i in range(int(dur * FPS)):
             z = 1.1 - 0.1 * i / (dur * FPS); cw, ch = W * 1.1 / z, H * 1.1 / z

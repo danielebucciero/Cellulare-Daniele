@@ -5,7 +5,7 @@ Musica: MUSICA_STILE=festa python3 musica_natale.py --monta <video> <video_con_m
 """
 import os, subprocess, sys
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageOps
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from reel_corto import W, H, FPS, SHADE, header, pf, it, end_frame, ease, GREEN, YELLOW, WHITE, FINE
 
@@ -22,8 +22,7 @@ REEL = {
         ("IMG_7041.mov", 1.0, 2.4, "Anche in confezione regalo", "la prepariamo noi"),
     ],
     "confezione-natale": [   # 04/12: video IMG_7080 senza mani + foto; prezzo da confermare
-        ("FOTO:2026-12-confezione-natale/scaffale-neavita.jpg", 0, 2.0, "Scegli la tazza…", "tra tante fantasie Neavita"),
-        ("FOTO:2026-12-confezione-natale/scaffale-tisane.jpg|0,560,1500,1560", 0, 1.8, "…e l'infuso che preferisci…", "infusi di frutta · 100 g 6,00 €"),
+        ("SCELTA", 0, 3.8, "", ""),   # scelta sullo scaffale: si illuminano la tisana e poi la tazza
         ("IMG_7080.mov", 2.0, 1.6, "…noi prepariamo la confezione", ""),
         ("IMG_7080.mov", 8.5, 1.0, "…noi prepariamo la confezione", ""),
         ("IMG_7080.mov", 12.0, 0.9, "…noi prepariamo la confezione", ""),
@@ -44,7 +43,55 @@ def testo(fr, big, small):
         d.rounded_rectangle((W / 2 - w / 2, H - 540, W / 2 + w / 2, H - 450), 45, fill=YELLOW)
         d.text((W // 2, H - 495), small, font=f, fill=GREEN, anchor="mm")
 
+SCELTA = dict(foto="2026-12-confezione-natale/scaffale-neavita.jpg", vista=(1180, 0, 760),
+              scelte=[((1300, 205, 1545, 495), "Scegli la tisana…", (255, 140, 190)),
+                      ((1575, 235, 1790, 495), "…e la tazza", (255, 210, 120))])
+def scelta_frames(dur):
+    """Zoom sullo scaffale, poi si illuminano (con un "tocco") prima la tisana e poi la tazza."""
+    base = os.path.dirname(os.path.abspath(__file__))
+    src = ImageOps.exif_transpose(Image.open(os.path.join(base, "foto", SCELTA["foto"]))).convert("RGB")
+    from PIL import ImageEnhance
+    src = ImageEnhance.Color(ImageEnhance.Brightness(src).enhance(1.35)).enhance(1.1)   # la foto dello scaffale è scura
+    sw, sh = src.size; r = H / W
+    fw = sh * W / H; full_v = (min(sw - fw, max(0, 1500 - fw / 2)), 0, fw)   # inquadratura iniziale: scaffale intero in verticale
+    out = []
+    n = int(dur * FPS)
+    for k in range(n):
+        t = k / FPS
+        z = ease(min(1.0, t / 1.0))
+        vx, vy, vw = [a + (b - a) * z for a, b in zip(full_v, SCELTA["vista"])]
+        vh = vw * r
+        if vy + vh > sh: vy = max(0, sh - vh)
+        fr = src.crop((int(vx), int(vy), int(vx + vw), int(vy + vh))).resize((W, H), Image.BILINEAR).convert("RGBA")
+        sc = W / vw
+        idx = 0 if t < 2.3 else 1
+        t0 = 1.0 if idx == 0 else 2.3
+        (x0, y0, x1, y1), testo_s, col = SCELTA["scelte"][idx]
+        g = ease((t - t0) / 0.3)
+        if t >= 1.0 and g > 0:
+            rx0, ry0, rx1, ry1 = (x0 - vx) * sc, (y0 - vy) * sc, (x1 - vx) * sc, (y1 - vy) * sc
+            dim = Image.new("RGBA", (W, H), (15, 15, 15, int(105 * g)))
+            hole = Image.new("L", (W, H), 0); ImageDraw.Draw(hole).rounded_rectangle((rx0, ry0, rx1, ry1), 24, fill=255)
+            dim.putalpha(Image.composite(Image.new("L", (W, H), 0), dim.getchannel("A"), hole))
+            fr.alpha_composite(dim)
+            L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+            for wd, al in ((22, 70), (12, 140), (6, 255)):
+                d.rounded_rectangle((rx0 - wd, ry0 - wd, rx1 + wd, ry1 + wd), 24 + wd, outline=col + (int(al * g),), width=6)
+            p = ease((t - t0 - 0.1) / 0.35); cx, cy = (rx0 + rx1) / 2, (ry0 + ry1) / 2
+            fx, fy = W / 2 + (cx - W / 2) * p, H * 0.9 + (cy - H * 0.9) * p; rr = 40
+            d.ellipse((fx - rr, fy - rr, fx + rr, fy + rr), fill=(255, 255, 255, 150), outline=(255, 255, 255, 240), width=6)
+            w = (t - t0 - 0.45) / 0.5
+            if 0 < w < 1:
+                R = rr + 130 * w; d.ellipse((fx - R, fy - R, fx + R, fy + R), outline=(255, 255, 255, int(230 * (1 - w))), width=7)
+            fr.alpha_composite(L)
+        fr.alpha_composite(SHADE)
+        if t >= 1.0: testo(fr, testo_s, "")
+        else: testo(fr, "Scegli dal nostro scaffale…", "")
+        out.append(fr.convert("RGB"))
+    return out
+
 def spezzone(path, ss, dur):
+    if os.path.basename(path) == "SCELTA": return scelta_frames(dur)
     if "FOTO:" in path:   # foto ferma a tutto schermo con zoom lento
         from reel_corto import full
         rel = path.split("FOTO:")[1]; box = 0.5

@@ -29,7 +29,7 @@ Pubblicare come Reel su Instagram attivando "Condividi su Facebook".
 | mer 02/12 | oggi | **Tazze Neavita** Rituali Botanici (26,00 €) – anticipato su richiesta del titolare | inviato il 02/12, pubblicazione da confermare |
 | gio 03/12 | oggi | **Reel tazze da video** (Neavita, 26,00 € tutte le tisaniere): anticipato dal titolare | inviato il 03/12, pubblicazione da confermare |
 | ven 04/12 | — | libero: la versione corta della confezione tisane è stata scartata dal titolare (foto poco chiara) | da decidere |
-| sab 05/12 | 19:00 | Confezione Nettare di Dattero, **versione a tutto schermo** (9 secondi, 57,50 €) | da pubblicare |
+| sab 05/12 | 19:00 | Confezione Nettare di Dattero, **versione a tutto schermo** (9 secondi, 57,50 €) | inviato il 05/12 alle 19, pubblicazione da confermare |
 | dom 06/12 | 19:00 | Regali che scaldano, **versione a tutto schermo** (10 secondi) | da pubblicare |
 
 ---

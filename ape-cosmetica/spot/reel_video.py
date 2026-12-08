@@ -8,6 +8,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageOps
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from reel_corto import W, H, FPS, SHADE, header, pf, it, end_frame, ease, GREEN, YELLOW, WHITE, FINE
+from reel_corto import SHADE_CHIARO, end_frame_chiaro, GREEN2
 
 # spezzoni: (file, inizio s, durata s, testo grande, testo piccolo)
 REEL = {
@@ -30,7 +31,34 @@ REEL = {
         ("IMG_7080.mov", 15.0, 1.6, "It's Christmas Time!", "la confezione la prepariamo noi"),
         ("FOTO:2026-12-confezione-natale/busta-nasoterapia.jpg", 0, 2.0, "Pronta da regalare", "ti aspettiamo in negozio"),
     ],
+    "dattero-natale": [   # 09/12: stile chiaro bianco e verde; video IMG_7119 (scrub) e IMG_7122 (profumo), senza mani
+        ("FOTO:2026-12-dattero-natale/scatola-aperta.jpg", 0, 2.3, "Un Natale al Dattero", "L'Erbolario · Nettare di Dattero"),
+        ("IMG_7119.mov", 0.6, 2.1, "Scrub per il corpo…", ""),
+        ("IMG_7122.mov", 1.6, 2.1, "…e il suo profumo", ""),
+        ("FOTO:2026-12-dattero-natale/scaffale.jpg", 0, 1.8, "Scegli dallo scaffale…", ""),
+        ("FOTO:2026-12-dattero-natale/scatola-chiusa.jpg", 0, 2.2, "…la confezioniamo noi", "pronta da regalare"),
+    ],
 }
+CHIARO = {"dattero-natale"}   # Reel in stile chiaro (bianco e verde)
+
+def testo_chiaro(fr, big, small):
+    """Scheda bianca in basso con scritte verdi; intestazione verde in alto."""
+    d = ImageDraw.Draw(fr)
+    d.text((W // 2, 70), "Erboristeria Ape Cosmetica · Olbia", font=it(700, 34), fill=GREEN, anchor="ma")
+    if not big: return
+    size = 92
+    while d.textlength(big, font=pf(900, size)) > 900 and size > 56: size -= 4
+    bw = d.textlength(big, font=pf(900, size)) + 120
+    if small: bw = max(bw, d.textlength(small, font=it(700, 44)) + 160)
+    y0, y1 = H - 720, (H - 430 if small else H - 540)
+    L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(L)
+    g.rounded_rectangle((W / 2 - bw / 2, y0, W / 2 + bw / 2, y1), 50, fill=(255, 255, 255, 232), outline=GREEN2 + (255,), width=5)
+    fr.alpha_composite(L)
+    d.text((W // 2, y0 + 92), big, font=pf(900, size), fill=GREEN, anchor="mm")
+    if small:
+        f = it(700, 44); w = d.textlength(small, font=f) + 70
+        d.rounded_rectangle((W / 2 - w / 2, y0 + 170, W / 2 + w / 2, y0 + 250), 40, fill=GREEN2)
+        d.text((W // 2, y0 + 210), small, font=f, fill=WHITE, anchor="mm")
 
 def testo(fr, big, small, yb=None):
     d = ImageDraw.Draw(fr); header(d)
@@ -115,19 +143,22 @@ def main(nome, cartella, out):
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                            "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out],
                           stdin=subprocess.PIPE)
-    prev = None; first = True; XF = 6
+    prev = None; first = True; XF = 6; chiaro = nome in CHIARO
     for f, ss, du, big, small in REEL[nome]:
         frames = spezzone(os.path.join(cartella, f), ss, du)
         out_frames = []
         for im in frames:
-            fr = im.convert("RGBA"); fr.alpha_composite(SHADE); testo(fr, big, small); out_frames.append(fr.convert("RGB"))
+            fr = im.convert("RGBA")
+            if chiaro: fr.alpha_composite(SHADE_CHIARO); testo_chiaro(fr, big, small)
+            else: fr.alpha_composite(SHADE); testo(fr, big, small)
+            out_frames.append(fr.convert("RGB"))
         if first: out_frames[0].save(out.replace(".mp4", "_copertina.jpg"), quality=92); first = False
         if prev is not None:   # breve dissolvenza tra spezzoni
             for k in range(XF):
                 out_frames[k] = Image.blend(prev[len(prev) - XF + k], out_frames[k], (k + 1) / (XF + 1))
             for im in prev[:-XF]: ff.stdin.write(im.tobytes())
         prev = out_frames
-    endf = [end_frame(i / FPS) for i in range(int(FINE * FPS))]
+    endf = [(end_frame_chiaro if chiaro else end_frame)(i / FPS) for i in range(int(FINE * FPS))]
     for k in range(XF): endf[k] = Image.blend(prev[len(prev) - XF + k], endf[k], (k + 1) / (XF + 1))
     for im in prev[:-XF] + endf: ff.stdin.write(im.tobytes())
     ff.stdin.close(); ff.wait()

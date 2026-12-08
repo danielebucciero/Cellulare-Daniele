@@ -97,6 +97,35 @@ def end_frame(t):
     d.text((W // 2, 1145), "Olbia", font=it(700, 44), fill=YELLOW, anchor="ma")
     return fr
 
+# stile CHIARO (bianco e verde), chiesto dal titolare l'08/12/2026
+WHITE_BG, GREEN2, MINT = (252, 252, 248), (62, 104, 74), (226, 240, 226)
+def shade_chiaro():
+    """Velo bianco leggero in alto (dietro l'intestazione) e in basso (dietro la scheda dei testi)."""
+    g = Image.new("L", (1, H))
+    for y in range(H):
+        a = 0
+        if y < 260: a = int(200 * (1 - y / 260))
+        if y > H - 820: a = max(a, int(120 * (y - (H - 820)) / 820))
+        g.putpixel((0, y), a)
+    return Image.merge("RGBA", [Image.new("L", (W, H), 255)] * 3 + [g.resize((W, H))])
+SHADE_CHIARO = shade_chiaro()
+
+def end_frame_chiaro(t):
+    fr = Image.new("RGB", (W, H), WHITE_BG); d = ImageDraw.Draw(fr)
+    for j, y in enumerate(range(-64, H + 64, 64)):
+        off = 32 if j % 2 else 0
+        for x in range(-64, W + 64, 64): d.ellipse((x + off - 6, y - 6, x + off + 6, y + 6), fill=MINT)
+    d.rounded_rectangle((90, 260, W - 90, 1260), 60, fill=WHITE, outline=GREEN2, width=6)
+    box = Image.new("RGB", (330, 330), WHITE); box.paste(_lg, (15, 15))
+    fr.paste(box, ((W - 330) // 2, 300))
+    d.text((W // 2, 680), "Ti aspettiamo!", font=ds(120), fill=GREEN2, anchor="ma")
+    d.text((W // 2, 880), "Viale Aldo Moro 215", font=pf(700, 66), fill=GREEN, anchor="ma")
+    d.text((W // 2, 965), "Corso Umberto 153", font=pf(700, 66), fill=GREEN, anchor="ma")
+    f = it(700, 44); w = d.textlength("Olbia", font=f) + 100
+    d.rounded_rectangle((W / 2 - w / 2, 1075, W / 2 + w / 2, 1155), 40, fill=GREEN2)
+    d.text((W // 2, 1115), "Olbia", font=f, fill=WHITE, anchor="mm")
+    return fr
+
 def main(nome, out):
     scenes = [(full(p, fo), b, s, du) for p, b, s, du, fo in REEL[nome]]
     XF = 0.2

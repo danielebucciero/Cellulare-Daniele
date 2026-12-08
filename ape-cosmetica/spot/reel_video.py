@@ -32,16 +32,17 @@ REEL = {
         ("FOTO:2026-12-confezione-natale/busta-nasoterapia.jpg", 0, 2.0, "Pronta da regalare", "ti aspettiamo in negozio"),
     ],
     "dattero-natale": [   # 09/12: stile chiaro bianco e verde; video IMG_7119 (scrub) e IMG_7122 (profumo), senza mani
-        ("FOTO:2026-12-dattero-natale/scatola-aperta.jpg", 0, 2.3, "Un Natale al Dattero", "L'Erbolario · Nettare di Dattero"),
-        ("IMG_7119.mov", 0.6, 2.1, "Scrub per il corpo…", ""),
-        ("IMG_7122.mov", 1.6, 2.1, "…e il suo profumo", ""),
-        ("FOTO:2026-12-dattero-natale/scaffale.jpg", 0, 1.8, "Scegli dallo scaffale…", ""),
+        # 6° campo "alto": scheda in alto, per non coprire le scritte "Dattero" sui prodotti (richiesta dell'08/12)
+        ("FOTO:2026-12-dattero-natale/scatola-aperta.jpg", 0, 2.3, "Un Natale al Dattero", "L'Erbolario · Nettare di Dattero", "alto"),
+        ("IMG_7119.mov", 0.6, 2.1, "Scrub per il corpo…", "", "alto"),
+        ("IMG_7122.mov", 1.6, 2.1, "…e il suo profumo", "", "alto"),
+        ("FOTO:2026-12-dattero-natale/scaffale.jpg|150,265,1450,2576", 0, 1.8, "Scegli dallo scaffale…", "", "alto"),
         ("FOTO:2026-12-dattero-natale/scatola-chiusa.jpg", 0, 2.2, "…la confezioniamo noi", "pronta da regalare"),
     ],
 }
 CHIARO = {"dattero-natale"}   # Reel in stile chiaro (bianco e verde)
 
-def testo_chiaro(fr, big, small):
+def testo_chiaro(fr, big, small, pos="basso"):
     """Scheda bianca in basso con scritte verdi; intestazione verde in alto."""
     d = ImageDraw.Draw(fr)
     d.text((W // 2, 70), "Erboristeria Ape Cosmetica · Olbia", font=it(700, 34), fill=GREEN, anchor="ma")
@@ -50,7 +51,9 @@ def testo_chiaro(fr, big, small):
     while d.textlength(big, font=pf(900, size)) > 900 and size > 56: size -= 4
     bw = d.textlength(big, font=pf(900, size)) + 120
     if small: bw = max(bw, d.textlength(small, font=it(700, 44)) + 160)
-    y0, y1 = H - 720, (H - 430 if small else H - 540)
+    hh = 290 if small else 180
+    y0 = 150 if pos == "alto" else H - 720
+    y1 = y0 + hh
     L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(L)
     g.rounded_rectangle((W / 2 - bw / 2, y0, W / 2 + bw / 2, y1), 50, fill=(255, 255, 255, 232), outline=GREEN2 + (255,), width=5)
     fr.alpha_composite(L)
@@ -144,12 +147,13 @@ def main(nome, cartella, out):
                            "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out],
                           stdin=subprocess.PIPE)
     prev = None; first = True; XF = 6; chiaro = nome in CHIARO
-    for f, ss, du, big, small in REEL[nome]:
+    for f, ss, du, big, small, *opz in REEL[nome]:
+        pos = opz[0] if opz else "basso"
         frames = spezzone(os.path.join(cartella, f), ss, du)
         out_frames = []
         for im in frames:
             fr = im.convert("RGBA")
-            if chiaro: fr.alpha_composite(SHADE_CHIARO); testo_chiaro(fr, big, small)
+            if chiaro: fr.alpha_composite(SHADE_CHIARO); testo_chiaro(fr, big, small, pos)
             else: fr.alpha_composite(SHADE); testo(fr, big, small)
             out_frames.append(fr.convert("RGB"))
         if first: out_frames[0].save(out.replace(".mp4", "_copertina.jpg"), quality=92); first = False

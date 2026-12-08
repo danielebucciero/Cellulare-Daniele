@@ -214,7 +214,7 @@ Si generano con `python3 spot/reel_prodotto.py karite|bacche|aloe <uscita.mp4>`.
 
 ## Nettare di Dattero in stile chiaro (09/12)
 
-File: `2026-12-dattero-natale/Dattero_Natale_DEFINITIVO.mp4` (+ `_COPERTINA.jpg`). Scheda bianca con scritte verdi e finale
+File: `2026-12-dattero-natale/Dattero_Natale_DEFINITIVO.mp4` (+ `_COPERTINA.jpg`). Scheda bianca con scritte verdi (in alto, per non coprire le scritte "Dattero" sui prodotti) e finale
 chiaro, come chiesto dal titolare. Musica `festa`. Nessun prezzo: quello della confezione è da confermare.
 
 Testo: Un Natale al profumo di Dattero 🌴 Scrub per il corpo, profumo, bagnoschiuma e sapone L'Erbolario:

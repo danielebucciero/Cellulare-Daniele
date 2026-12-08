@@ -33,9 +33,10 @@ REEL = {
     ],
     "dattero-natale": [   # 09/12: stile chiaro bianco e verde; video IMG_7119 (scrub) e IMG_7122 (profumo), senza mani
         # 6° campo "alto": scheda in alto, per non coprire le scritte "Dattero" sui prodotti (richiesta dell'08/12)
+        # apertura.jpg = confezione aperta intera (da più lontano) sulla carta a fiori del coperchio, senza bordi
         # idea del titolare: si scelgono i prodotti dallo scaffale e noi prepariamo il regalo
-        ("FOTO:2026-12-dattero-natale/scatola-aperta.jpg", 0, 2.0, "Il tuo regalo al Dattero", "lo scegli tu, lo confezioniamo noi", "alto"),
-        ("SCELTA2:dattero", 0, 4.1, "", "", "alto"),
+        ("FOTO:2026-12-dattero-natale/apertura.jpg", 0, 2.2, "Il tuo regalo al Dattero", "lo scegli tu, lo confezioniamo noi", "alto"),
+        ("SCELTA2:dattero", 0, 3.6, "", "", "alto"),
         ("IMG_7122.mov", 1.6, 1.7, "Nettare di Dattero", "", "alto"),
         ("FOTO:2026-12-dattero-natale/scatola-aperta.jpg|0,300,2516,2576", 0, 1.9, "…e noi lo confezioniamo", "", "alto"),
         ("FOTO:2026-12-dattero-natale/scatola-chiusa.jpg", 0, 2.0, "Pronto da regalare!", "ti aspettiamo in negozio"),
@@ -143,9 +144,9 @@ def zoom_frames(rel, vista, dur, t_zoom=1.6):
 SCELTE = {
     "dattero": dict(foto="2026-12-dattero-natale/scaffale.jpg", vista=(330, 798, 1000), t_zoom=1.0,
                     intro="Scegli dallo scaffale…",
+                    # solo i prodotti che sono davvero nella confezione: bagnoschiuma e profumo
                     scelte=[(1.0, (405, 1630, 500, 1975), "il bagnoschiuma…"),
-                            (2.0, (673, 1680, 768, 1980), "…la crema…"),
-                            (3.0, (1150, 1810, 1280, 2000), "…e il profumo")]),
+                            (2.2, (1150, 1810, 1280, 2000), "…e il profumo")]),
 }
 def scelta2_frames(key, dur):
     from PIL import ImageEnhance

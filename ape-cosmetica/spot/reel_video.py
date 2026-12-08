@@ -33,13 +33,13 @@ REEL = {
     ],
     "dattero-natale": [   # 09/12: stile chiaro bianco e verde; video IMG_7119 (scrub) e IMG_7122 (profumo), senza mani
         # 6° campo "alto": scheda in alto, per non coprire le scritte "Dattero" sui prodotti (richiesta dell'08/12)
-        # apertura.jpg = confezione aperta intera (da più lontano) sulla carta a fiori del coperchio, senza bordi
+        # apertura, confezione-vicina, chiusa-lontano: fatte con componi_scatole.py; apertura.jpg = confezione aperta intera (da più lontano) sulla carta a fiori del coperchio, senza bordi
         # idea del titolare: si scelgono i prodotti dallo scaffale e noi prepariamo il regalo
         ("FOTO:2026-12-dattero-natale/apertura.jpg", 0, 2.2, "Il tuo regalo al Dattero", "lo scegli tu, lo confezioniamo noi", "alto"),
         ("SCELTA2:dattero", 0, 3.6, "", "", "alto"),
         ("IMG_7122.mov", 1.6, 1.7, "Nettare di Dattero", "", "alto"),
-        ("FOTO:2026-12-dattero-natale/scatola-aperta.jpg|0,300,2516,2576", 0, 1.9, "…e noi lo confezioniamo", "", "alto"),
-        ("FOTO:2026-12-dattero-natale/scatola-chiusa.jpg", 0, 2.0, "Pronto da regalare!", "ti aspettiamo in negozio"),
+        ("FOTO:2026-12-dattero-natale/confezione-vicina.jpg", 0, 1.9, "…e noi lo confezioniamo", "", "alto"),
+        ("FOTO:2026-12-dattero-natale/chiusa-lontano.jpg", 0, 2.0, "Pronto da regalare!", "ti aspettiamo in negozio", "alto"),
     ],
 }
 CHIARO = {"dattero-natale"}   # Reel in stile chiaro (bianco e verde)

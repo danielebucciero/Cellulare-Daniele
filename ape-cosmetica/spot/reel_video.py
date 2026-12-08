@@ -33,10 +33,11 @@ REEL = {
     ],
     "dattero-natale": [   # 09/12: stile chiaro bianco e verde; video IMG_7119 (scrub) e IMG_7122 (profumo), senza mani
         # 6° campo "alto": scheda in alto, per non coprire le scritte "Dattero" sui prodotti (richiesta dell'08/12)
-        ("FOTO:2026-12-dattero-natale/scatola-aperta.jpg", 0, 2.3, "Un Natale al Dattero", "L'Erbolario · Nettare di Dattero", "alto"),
-        ("IMG_7119.mov", 0.6, 2.1, "Scrub per il corpo…", "", "alto"),
+        # ordine voluto dal titolare: confezione → zoom sul tris dello scaffale → profumo → confezione → scatola chiusa
+        ("FOTO:2026-12-dattero-natale/scatola-aperta.jpg", 0, 2.2, "Un Natale al Dattero", "L'Erbolario · Nettare di Dattero", "alto"),
+        ("ZOOM:2026-12-dattero-natale/scaffale.jpg|150,1200,760", 0, 2.7, "Bagno, crema e scrub…", "", "alto"),
         ("IMG_7122.mov", 1.6, 2.1, "…e il suo profumo", "", "alto"),
-        ("FOTO:2026-12-dattero-natale/scaffale.jpg|150,265,1450,2576", 0, 1.8, "Scegli dallo scaffale…", "", "alto"),
+        ("FOTO:2026-12-dattero-natale/scatola-aperta.jpg|0,300,2516,2576", 0, 1.9, "Scegli i tuoi preferiti…", "", "alto"),
         ("FOTO:2026-12-dattero-natale/scatola-chiusa.jpg", 0, 2.2, "…la confezioniamo noi", "pronta da regalare"),
     ],
 }
@@ -123,7 +124,25 @@ def scelta_frames(dur):
         out.append(fr.convert("RGB"))
     return out
 
+def zoom_frames(rel, vista, dur, t_zoom=1.6):
+    """Parte dallo scaffale intero e zooma sulla vista (x, y, larghezza) in t_zoom secondi."""
+    from PIL import ImageEnhance
+    base = os.path.dirname(os.path.abspath(__file__))
+    src = ImageOps.exif_transpose(Image.open(os.path.join(base, "foto", rel))).convert("RGB")
+    src = ImageEnhance.Color(ImageEnhance.Brightness(src).enhance(1.08)).enhance(1.08)
+    sw, sh = src.size; r = H / W
+    fw = sh * W / H; v0 = ((sw - fw) / 2, 0, fw)
+    out = []
+    for k in range(int(dur * FPS)):
+        z = ease(min(1.0, (k / FPS) / t_zoom))
+        vx, vy, vw = [a + (b - a) * z for a, b in zip(v0, vista)]
+        out.append(src.crop((int(vx), int(vy), int(vx + vw), int(vy + vw * r))).resize((W, H), Image.BILINEAR))
+    return out
+
 def spezzone(path, ss, dur):
+    if "ZOOM:" in path:
+        rel, v = path.split("ZOOM:")[1].split("|")
+        return zoom_frames(rel, tuple(int(a) for a in v.split(",")), dur)
     if os.path.basename(path) == "SCELTA": return scelta_frames(dur)
     if "FOTO:" in path:   # foto ferma a tutto schermo con zoom lento
         from reel_corto import full

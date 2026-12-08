@@ -100,12 +100,11 @@ def end_frame(t):
 # stile CHIARO (bianco e verde), chiesto dal titolare l'08/12/2026
 WHITE_BG, GREEN2, MINT = (252, 252, 248), (62, 104, 74), (226, 240, 226)
 def shade_chiaro():
-    """Velo bianco leggero in alto (dietro l'intestazione) e in basso (dietro la scheda dei testi)."""
+    """Velo bianco leggero solo in alto, dietro l'intestazione (in basso niente velo: l'08/12 risultava troppo chiaro)."""
     g = Image.new("L", (1, H))
     for y in range(H):
         a = 0
         if y < 260: a = int(200 * (1 - y / 260))
-        if y > H - 820: a = max(a, int(120 * (y - (H - 820)) / 820))
         g.putpixel((0, y), a)
     return Image.merge("RGBA", [Image.new("L", (W, H), 255)] * 3 + [g.resize((W, H))])
 SHADE_CHIARO = shade_chiaro()

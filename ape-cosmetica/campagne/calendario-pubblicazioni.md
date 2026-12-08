@@ -31,7 +31,7 @@ Pubblicare come Reel su Instagram attivando "Condividi su Facebook".
 | ven 04/12 | — | libero: la versione corta della confezione tisane è stata scartata dal titolare (foto poco chiara) | da decidere |
 | sab 05/12 | 19:00 | Confezione Nettare di Dattero, **versione a tutto schermo** (9 secondi, 57,50 €) | inviato il 05/12 alle 19, pubblicazione da confermare |
 | dom 06/12 | 19:00 | Regali che scaldano, **versione a tutto schermo** (10 secondi) | inviato il 06/12 alle 19, pubblicazione da confermare |
-| mar 09/12 | 19:00 | Nettare di Dattero – confezione L'Erbolario, **stile chiaro bianco e verde** (12,3 s: confezione, zoom sul tris dello scaffale, profumo, confezione, scatola chiusa) | inviato l'08/12, da pubblicare il 09/12 |
+| mar 09/12 | 19:00 | Nettare di Dattero – confezione L'Erbolario, **stile chiaro bianco e verde** (12,9 s: confezione, scelta dallo scaffale di bagnoschiuma, crema e profumo, profumo, confezione, scatola chiusa) | inviato l'08/12, da pubblicare il 09/12 |
 
 ---
 

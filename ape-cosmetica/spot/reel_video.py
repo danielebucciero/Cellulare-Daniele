@@ -33,12 +33,12 @@ REEL = {
     ],
     "dattero-natale": [   # 09/12: stile chiaro bianco e verde; video IMG_7119 (scrub) e IMG_7122 (profumo), senza mani
         # 6° campo "alto": scheda in alto, per non coprire le scritte "Dattero" sui prodotti (richiesta dell'08/12)
-        # ordine voluto dal titolare: confezione → zoom sul tris dello scaffale → profumo → confezione → scatola chiusa
-        ("FOTO:2026-12-dattero-natale/scatola-aperta.jpg", 0, 2.2, "Un Natale al Dattero", "L'Erbolario · Nettare di Dattero", "alto"),
-        ("ZOOM:2026-12-dattero-natale/scaffale.jpg|150,1200,760", 0, 2.7, "Bagno, crema e scrub…", "", "alto"),
-        ("IMG_7122.mov", 1.6, 2.1, "…e il suo profumo", "", "alto"),
-        ("FOTO:2026-12-dattero-natale/scatola-aperta.jpg|0,300,2516,2576", 0, 1.9, "Scegli i tuoi preferiti…", "", "alto"),
-        ("FOTO:2026-12-dattero-natale/scatola-chiusa.jpg", 0, 2.2, "…la confezioniamo noi", "pronta da regalare"),
+        # idea del titolare: si scelgono i prodotti dallo scaffale e noi prepariamo il regalo
+        ("FOTO:2026-12-dattero-natale/scatola-aperta.jpg", 0, 2.0, "Il tuo regalo al Dattero", "lo scegli tu, lo confezioniamo noi", "alto"),
+        ("SCELTA2:dattero", 0, 4.1, "", "", "alto"),
+        ("IMG_7122.mov", 1.6, 1.7, "Nettare di Dattero", "", "alto"),
+        ("FOTO:2026-12-dattero-natale/scatola-aperta.jpg|0,300,2516,2576", 0, 1.9, "…e noi lo confezioniamo", "", "alto"),
+        ("FOTO:2026-12-dattero-natale/scatola-chiusa.jpg", 0, 2.0, "Pronto da regalare!", "ti aspettiamo in negozio"),
     ],
 }
 CHIARO = {"dattero-natale"}   # Reel in stile chiaro (bianco e verde)
@@ -139,7 +139,56 @@ def zoom_frames(rel, vista, dur, t_zoom=1.6):
         out.append(src.crop((int(vx), int(vy), int(vx + vw), int(vy + vw * r))).resize((W, H), Image.BILINEAR))
     return out
 
+# scelta dallo scaffale con più prodotti che si illuminano uno dopo l'altro (restano accesi)
+SCELTE = {
+    "dattero": dict(foto="2026-12-dattero-natale/scaffale.jpg", vista=(330, 798, 1000), t_zoom=1.0,
+                    intro="Scegli dallo scaffale…",
+                    scelte=[(1.0, (405, 1630, 500, 1975), "il bagnoschiuma…"),
+                            (2.0, (673, 1680, 768, 1980), "…la crema…"),
+                            (3.0, (1150, 1810, 1280, 2000), "…e il profumo")]),
+}
+def scelta2_frames(key, dur):
+    from PIL import ImageEnhance
+    c = SCELTE[key]; base = os.path.dirname(os.path.abspath(__file__))
+    src = ImageOps.exif_transpose(Image.open(os.path.join(base, "foto", c["foto"]))).convert("RGB")
+    src = ImageEnhance.Color(ImageEnhance.Brightness(src).enhance(1.08)).enhance(1.08)
+    sw, sh = src.size; r = H / W
+    fw = sh * W / H; v0 = ((sw - fw) / 2, 0, fw)
+    out = []
+    for k in range(int(dur * FPS)):
+        t = k / FPS; z = ease(min(1.0, t / c["t_zoom"]))
+        vx, vy, vw = [a + (b - a) * z for a, b in zip(v0, c["vista"])]
+        fr = src.crop((int(vx), int(vy), int(vx + vw), int(vy + vw * r))).resize((W, H), Image.BILINEAR).convert("RGBA")
+        sc = W / vw
+        attive = [(t0, b, tx) for t0, b, tx in c["scelte"] if t >= t0]
+        if attive:
+            g0 = ease((t - attive[0][0]) / 0.3)
+            dim = Image.new("RGBA", (W, H), (15, 15, 15, int(95 * g0)))
+            hole = Image.new("L", (W, H), 0); hd = ImageDraw.Draw(hole)
+            L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+            for i, (t0, (x0, y0, x1, y1), _) in enumerate(attive):
+                g = ease((t - t0) / 0.3)
+                rx0, ry0, rx1, ry1 = (x0 - vx) * sc - 10, (y0 - vy) * sc - 10, (x1 - vx) * sc + 10, (y1 - vy) * sc + 10
+                hd.rounded_rectangle((rx0, ry0, rx1, ry1), 22, fill=int(255 * g))
+                for wd, al in ((20, 70), (11, 140), (5, 255)):
+                    d.rounded_rectangle((rx0 - wd, ry0 - wd, rx1 + wd, ry1 + wd), 22 + wd, outline=(255, 255, 255, int(al * g)), width=6)
+                if i == len(attive) - 1:   # "tocco" sull'ultimo prodotto scelto
+                    p = ease((t - t0 - 0.05) / 0.3); cx, cy = (rx0 + rx1) / 2, (ry0 + ry1) / 2
+                    fx, fy = W / 2 + (cx - W / 2) * p, H * 0.92 + (cy - H * 0.92) * p; rr = 38
+                    if t - t0 < 0.8:
+                        d.ellipse((fx - rr, fy - rr, fx + rr, fy + rr), fill=(255, 255, 255, 150), outline=(255, 255, 255, 240), width=6)
+                    w = (t - t0 - 0.35) / 0.5
+                    if 0 < w < 1:
+                        R = rr + 120 * w; d.ellipse((fx - R, fy - R, fx + R, fy + R), outline=(255, 255, 255, int(230 * (1 - w))), width=7)
+            dim.putalpha(Image.composite(Image.new("L", (W, H), 0), dim.getchannel("A"), hole))
+            fr.alpha_composite(dim); fr.alpha_composite(L)
+        fr.alpha_composite(SHADE_CHIARO)
+        testo_chiaro(fr, attive[-1][2] if attive else c["intro"], "", "alto")
+        out.append(fr.convert("RGB"))
+    return out
+
 def spezzone(path, ss, dur):
+    if "SCELTA2:" in path: return scelta2_frames(path.split("SCELTA2:")[1], dur)
     if "ZOOM:" in path:
         rel, v = path.split("ZOOM:")[1].split("|")
         return zoom_frames(rel, tuple(int(a) for a in v.split(",")), dur)
@@ -172,7 +221,8 @@ def main(nome, cartella, out):
         out_frames = []
         for im in frames:
             fr = im.convert("RGBA")
-            if chiaro: fr.alpha_composite(SHADE_CHIARO); testo_chiaro(fr, big, small, pos)
+            if chiaro:
+                if "SCELTA2:" not in f: fr.alpha_composite(SHADE_CHIARO); testo_chiaro(fr, big, small, pos)
             else: fr.alpha_composite(SHADE); testo(fr, big, small)
             out_frames.append(fr.convert("RGB"))
         if first: out_frames[0].save(out.replace(".mp4", "_copertina.jpg"), quality=92); first = False

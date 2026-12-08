@@ -1,0 +1,28 @@
+# Reel e post pronti (il più recente in alto)
+
+Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
+
+## Da pubblicare
+
+**mar 9/12 · Reel Nettare di Dattero (stile chiaro)**
+[Video](campagne/2026-12-dattero-natale/Dattero_Natale_DEFINITIVO.mp4) · [Copertina](campagne/2026-12-dattero-natale/Dattero_Natale_COPERTINA.jpg)
+> Un Natale al profumo di Dattero 🌴 Bagnoschiuma, profumo e sapone L'Erbolario: scegli i tuoi preferiti dallo scaffale e la confezione regalo la prepariamo noi. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Tu quale profumo regaleresti? 🎁
+> #olbia #erboristeria #lerbolario #nettarediDattero #regalidinatale
+
+**data da decidere · Reel "It's Christmas Time" (confezione Neavita)**
+[Video](campagne/2026-12-confezione-natale/Confezione_Natale_DEFINITIVO.mp4) · [Copertina](campagne/2026-12-confezione-natale/Confezione_Natale_COPERTINA.jpg)
+> It's Christmas Time 🎄 Scegli la tazza e la tisana dai nostri scaffali: la confezione regalo la prepariamo noi, al momento 🎁
+> Quale tazza sceglieresti? 👇
+> 📍 Viale Aldo Moro 215 e Corso Umberto 153 – Olbia
+> #Olbia #ErboristeriaOlbia #Neavita #IdeeRegalo #RegaliDiNatale #Natale2026
+
+## Già inviati
+
+- 6/12 · Post domeniche in Corso Umberto: [Post](campagne/2026-12-domeniche/Post_Domeniche_Corso_Umberto.jpg) · [Storia](campagne/2026-12-domeniche/Storia_Domeniche_Corso_Umberto.jpg)
+- 6/12 · Reel Regali che scaldano: [Video](campagne/2026-12-regali-tisane-corto/Regali_Tisane_Corto_DEFINITIVO.mp4)
+- 5/12 · Reel Dattero corto: [Video](campagne/2026-12-dattero-corto/Dattero_Corto_DEFINITIVO.mp4)
+- 3/12 · Reel tazze da video: [Video](campagne/2026-12-tazze-video/Tazze_Video_DEFINITIVO.mp4)
+- 2/12 · Reel Tazze Neavita: [Video](campagne/2026-12-tazze-neavita/Tazze_Neavita_DEFINITIVO.mp4)
+- Black Friday (20–28/11): cartella [2026-black-friday](campagne/2026-black-friday/)
+
+I testi dei Reel già inviati sono in [calendario-pubblicazioni.md](campagne/calendario-pubblicazioni.md).

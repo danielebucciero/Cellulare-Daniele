@@ -4,6 +4,11 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
+**mer 10/12 · Reel confezione Giglio (23,90 €)**
+[Video](campagne/2026-12-giglio/Giglio_DEFINITIVO.mp4) · [Copertina](campagne/2026-12-giglio/Giglio_COPERTINA.jpg)
+> Un regalo al profumo di Giglio 🤍 Crema mani e sapone profumato L'Erbolario: li scegli dallo scaffale e la confezione la prepariamo noi. Questa è da 23,90 €. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. A chi la regaleresti? 🎁
+> #olbia #erboristeria #lerbolario #giglio #regalidinatale
+
 **mar 9/12 · Reel Nettare di Dattero (stile chiaro)**
 [Video](campagne/2026-12-dattero-natale/Dattero_Natale_DEFINITIVO.mp4) · [Copertina](campagne/2026-12-dattero-natale/Dattero_Natale_COPERTINA.jpg)
 > Un Natale al profumo di Dattero 🌴 Bagnoschiuma, profumo e sapone L'Erbolario: scegli i tuoi preferiti dallo scaffale e la confezione regalo la prepariamo noi. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Tu quale profumo regaleresti? 🎁

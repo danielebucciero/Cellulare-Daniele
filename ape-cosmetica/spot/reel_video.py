@@ -41,8 +41,14 @@ REEL = {
         ("FOTO:2026-12-dattero-natale/confezione-vicina.jpg", 0, 1.9, "…e noi lo confezioniamo", "", "alto"),
         ("FOTO:2026-12-dattero-natale/chiusa-lontano.jpg", 0, 2.0, "Pronto da regalare!", "ti aspettiamo in negozio", "alto"),
     ],
+    "giglio": [   # 10/12: stessa idea del Dattero; nella confezione: crema mani 75 ml + sapone profumato (cartellino G02/26, 23,90 €)
+        ("FOTO:2026-12-giglio/apertura.jpg", 0, 2.2, "Il tuo regalo al Giglio", "lo scegli tu, lo confezioniamo noi", "alto"),
+        ("SCELTA2:giglio", 0, 4.0, "", "", "alto"),
+        ("FOTO:2026-12-giglio/confezione-vicina.jpg", 0, 1.9, "…e noi lo confezioniamo", "", "alto"),
+        ("FOTO:2026-12-giglio/chiusa-lontano.jpg", 0, 2.2, "Pronto da regalare!", "confezione Giglio · 23,90 €", "alto"),
+    ],
 }
-CHIARO = {"dattero-natale"}   # Reel in stile chiaro (bianco e verde)
+CHIARO = {"dattero-natale", "giglio"}   # Reel in stile chiaro (bianco e verde)
 
 def testo_chiaro(fr, big, small, pos="basso"):
     """Scheda bianca in basso con scritte verdi; intestazione verde in alto."""
@@ -147,7 +153,21 @@ SCELTE = {
                     # solo i prodotti che sono davvero nella confezione: bagnoschiuma e profumo
                     scelte=[(1.0, (405, 1630, 500, 1975), "il bagnoschiuma…"),
                             (2.2, (1150, 1810, 1280, 2000), "…e il profumo")]),
+    # "viste": la telecamera va dalla scaffalatura intera al sapone (a sinistra) e poi scorre fino alla crema mani (a destra)
+    "giglio": dict(foto="2026-12-dattero-natale/scaffale.jpg", vista=(0, 555, 760), t_zoom=1.0,
+                   viste=[(1.0, (0, 555, 760)), (2.0, (0, 555, 760)), (2.7, (1352, 555, 760))],
+                   intro="Scegli dallo scaffale…",
+                   scelte=[(1.0, (175, 1250, 385, 1460), "il sapone…"),
+                           (2.75, (1630, 1240, 1765, 1480), "…e la crema mani")]),
 }
+def camera(c, v0, t):
+    if "viste" not in c:
+        z = ease(min(1.0, t / c["t_zoom"])); return [a + (b - a) * z for a, b in zip(v0, c["vista"])]
+    pts = [(0.0, v0)] + c["viste"]
+    for (ta, va), (tb, vb) in zip(pts, pts[1:]):
+        if t < tb:
+            z = ease((t - ta) / (tb - ta)); return [a + (b - a) * z for a, b in zip(va, vb)]
+    return list(pts[-1][1])
 def scelta2_frames(key, dur):
     from PIL import ImageEnhance
     c = SCELTE[key]; base = os.path.dirname(os.path.abspath(__file__))
@@ -157,8 +177,8 @@ def scelta2_frames(key, dur):
     fw = sh * W / H; v0 = ((sw - fw) / 2, 0, fw)
     out = []
     for k in range(int(dur * FPS)):
-        t = k / FPS; z = ease(min(1.0, t / c["t_zoom"]))
-        vx, vy, vw = [a + (b - a) * z for a, b in zip(v0, c["vista"])]
+        t = k / FPS
+        vx, vy, vw = camera(c, v0, t)
         fr = src.crop((int(vx), int(vy), int(vx + vw), int(vy + vw * r))).resize((W, H), Image.BILINEAR).convert("RGBA")
         sc = W / vw
         attive = [(t0, b, tx) for t0, b, tx in c["scelte"] if t >= t0]

@@ -1,6 +1,7 @@
 # Indice dei digest
 
 <!-- Le nuove righe vanno aggiunte in cima, sotto questo commento -->
+- [2026-12-09](2026/2026-12-09.md) — 0 novità: promemoria su durata delle agevolazioni 2026 e scadenze (solidarietà 10/12, F24 16/12)
 - [2026-12-08](2026/2026-12-08.md) — 3 novità: 5% anche sugli arretrati di anni precedenti pagati nel 2026; 15% sulle maggiorazioni per i festivi; CCNL Sanità pubblica
 - [2026-12-07](2026/2026-12-07.md) — 4 novità: CCNL Studi professionali 2027–2029 (+201 euro); Cassazione SU 30630 regolarizzazione contributiva; Cassazione 30787 rinuncia reintegra e NASpI; Libretto Famiglia accrediti dicembre
 - [2026-12-04](2026/2026-12-04.md) — 4 novità: risposta AE 235/E/2026 5% sugli arretrati; Linee guida IA del Ministero; INPS circ. 119 salari agricoli; conferma SIISL

@@ -47,8 +47,14 @@ REEL = {
         ("FOTO:2026-12-giglio/confezione-vicina.jpg", 0, 1.9, "…e noi lo confezioniamo", "", "alto"),
         ("FOTO:2026-12-giglio/chiusa-lontano.jpg", 0, 2.2, "Pronto da regalare!", "confezione Giglio · 23,90 €", "alto"),
     ],
+    "nasoterapia": [   # 11/12: diffusore Palo Santo (video IMG_7134, senza mani) + lampade ed essenze Nasoterapia; prezzi non indicati
+        ("IMG_7134.mov", 0.0, 2.2, "Profuma la casa a Natale", "Nasoterapia · Laboratorio della Natura", "alto"),
+        ("IMG_7134.mov", 3.0, 2.1, "Diffusore ed essenza Palo Santo", "nella sua scatola regalo", "alto"),
+        ("SCELTA2:nasoterapia", 0, 3.7, "", "", "alto"),
+        ("IMG_7134.mov", 1.2, 1.8, "Un regalo che profuma", "ti aspettiamo in negozio", "alto"),
+    ],
 }
-CHIARO = {"dattero-natale", "giglio"}   # Reel in stile chiaro (bianco e verde)
+CHIARO = {"dattero-natale", "giglio", "nasoterapia"}   # Reel in stile chiaro (bianco e verde)
 
 def testo_chiaro(fr, big, small, pos="basso"):
     """Scheda bianca in basso con scritte verdi; intestazione verde in alto."""
@@ -159,6 +165,13 @@ SCELTE = {
                    intro="Scegli dallo scaffale…",
                    scelte=[(1.0, (175, 1250, 385, 1460), "il sapone…"),
                            (2.75, (1630, 1240, 1765, 1480), "…e la crema mani")]),
+    # foto orizzontale: la telecamera scorre da sinistra a destra lungo lo scaffale delle lampade
+    "nasoterapia": dict(foto="2026-12-nasoterapia/lampade-essenze.jpg", vista=(0, 0, 860), t_zoom=1.0,
+                        viste=[(0.05, (0, 0, 860)), (1.1, (0, 0, 860)), (1.5, (645, 0, 860)), (2.5, (645, 0, 860)), (3.0, (1482, 0, 860))],
+                        intro="Scegli lampada ed essenza…",
+                        scelte=[(1.5, (969, 921, 1175, 1360), "Iris e bacche di vaniglia…"),
+                                (2.0, (1243, 225, 1411, 554), "…Oud e rosa di Damasco…"),
+                                (3.0, (1579, 973, 1817, 1430), "…Mirra e caramello salato")]),
 }
 def camera(c, v0, t):
     if "viste" not in c:

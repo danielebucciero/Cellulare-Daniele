@@ -4,12 +4,12 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
-**gio 11/12 · Reel Nasoterapia (profumi per la casa)**
+**mer 10/12 (oggi) · Reel Nasoterapia, regalo per la casa**
 [Video](campagne/2026-12-nasoterapia/Nasoterapia_DEFINITIVO.mp4) · [Copertina](campagne/2026-12-nasoterapia/Nasoterapia_COPERTINA.jpg)
-> Profuma la casa a Natale ✨ Diffusori, lampade ed essenze aromatiche Nasoterapia: Palo Santo, Iris e bacche di vaniglia, Oud e rosa di Damasco, Mirra e caramello salato… e tante altre. Vieni a sentirle in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Qual è il tuo profumo di casa? 🎁
+> Un regalo per la casa ✨ Diffusori, lampade ed essenze aromatiche Nasoterapia: Palo Santo, Iris e bacche di vaniglia, Oud e rosa di Damasco, Mirra e caramello salato… e tante altre. Vieni a sentirle in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Qual è il tuo profumo di casa? 🎁
 > #olbia #erboristeria #nasoterapia #profumipercasa #regalidinatale
 
-**mer 10/12 · Reel confezione Giglio (23,90 €)**
+**gio 11/12 · Reel confezione Giglio (23,90 €)**
 [Video](campagne/2026-12-giglio/Giglio_DEFINITIVO.mp4) · [Copertina](campagne/2026-12-giglio/Giglio_COPERTINA.jpg)
 > Un regalo al profumo di Giglio 🤍 Crema mani e sapone profumato L'Erbolario: li scegli dallo scaffale e la confezione la prepariamo noi. Questa è da 23,90 €. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. A chi la regaleresti? 🎁
 > #olbia #erboristeria #lerbolario #giglio #regalidinatale

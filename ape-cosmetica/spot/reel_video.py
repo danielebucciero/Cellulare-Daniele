@@ -48,7 +48,7 @@ REEL = {
         ("FOTO:2026-12-giglio/chiusa-lontano.jpg", 0, 2.2, "Pronto da regalare!", "confezione Giglio · 23,90 €", "alto"),
     ],
     "nasoterapia": [   # 11/12: diffusore Palo Santo (video IMG_7134, senza mani) + lampade ed essenze Nasoterapia; prezzi non indicati
-        ("IMG_7134.mov", 0.0, 2.2, "Profuma la casa a Natale", "Nasoterapia · Laboratorio della Natura", "alto"),
+        ("IMG_7134.mov", 0.0, 2.2, "Un regalo per la casa", "profumi Nasoterapia", "alto"),
         ("IMG_7134.mov", 3.0, 2.1, "Diffusore ed essenza Palo Santo", "nella sua scatola regalo", "alto"),
         ("SCELTA2:nasoterapia", 0, 3.7, "", "", "alto"),
         ("IMG_7134.mov", 1.2, 1.8, "Un regalo che profuma", "ti aspettiamo in negozio", "alto"),

@@ -1,6 +1,7 @@
 # Indice dei digest
 
 <!-- Le nuove righe vanno aggiunte in cima, sotto questo commento -->
+- [2026-12-11](2026/2026-12-11.md) — 2 novità: INPS circ. 120/2026 figurativi maternità/paternità fuori rapporto; INPS msg 4111/2026 assegno di invalidità e lavoro
 - [2026-12-10](2026/2026-12-10.md) — 2 novità: CCNL Studi professionali parte normativa (maternità al 100%, comporto); INPS circ. 120/2026
 - [2026-12-09](2026/2026-12-09.md) — 0 novità: promemoria su durata delle agevolazioni 2026 e scadenze (solidarietà 10/12, F24 16/12)
 - [2026-12-08](2026/2026-12-08.md) — 3 novità: 5% anche sugli arretrati di anni precedenti pagati nel 2026; 15% sulle maggiorazioni per i festivi; CCNL Sanità pubblica

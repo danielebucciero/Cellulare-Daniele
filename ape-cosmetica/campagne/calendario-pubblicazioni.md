@@ -35,12 +35,13 @@ Pubblicare come Reel su Instagram attivando "Condividi su Facebook".
 | gio 11/12 | 19:00 | Confezione **Giglio** (crema mani + sapone, 23,90 €), stile chiaro, scelta dallo scaffale (11,7 s) | inviato il 09/12, spostato all'11/12 |
 | mer 10/12 | 19:00 | **Nasoterapia** (regalo per la casa, anticipato dal titolare): diffusore Palo Santo (video) + lampade ed essenze scelte dallo scaffale, stile chiaro (11,2 s), senza prezzi | inviato il 10/12, da pubblicare oggi |
 | sab 12/12 | 19:00 | **Idee regalo sotto l'albero**: montaggio di 10 video (set L'Erbolario, Neavita, tazza e tè, miele e tisane), stile chiaro (13,3 s) | inviato il 12/12 |
-| dom 13/12 | 19:00 | Reel **neavita-te** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
-| lun 14/12 | 19:00 | Reel **tazza-te** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
-| mar 15/12 | 19:00 | Reel **giglio-set** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
-| mer 16/12 | 19:00 | Reel **dattero-box** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
-| gio 17/12 | 19:00 | Reel **crema-mani** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
-| ven 18/12 | 19:00 | Reel **miele-tisane** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| dom 13/12 | 19:00 | Reel **wilden-teas** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| lun 14/12 | 19:00 | Reel **tisana-collection** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| mar 15/12 | 19:00 | Reel **tazza-te** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| mer 16/12 | 19:00 | Reel **giglio-set** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| gio 17/12 | 19:00 | Reel **dattero-box** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| ven 18/12 | 19:00 | Reel **crema-mani** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| sab 19/12 | 19:00 | Reel **miele-tisane** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
 
 ---
 

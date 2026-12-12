@@ -66,10 +66,13 @@ REEL = {
         ("IMG_7145.mov", 0.5, 1.4, "…e tante altre in negozio!", "", "alto"),
     ],
     # settimana 13–18/12: un Reel al giorno dai video IMG_7140–7151 (tratti senza dita); prezzi solo se letti sul cartellino
-    "neavita-te": [
-        ("FOTO:2026-12-settimana/wilden-teas-chiusa.png", 0, 2.0, "Tè e tisane Neavita", "Wilden Teas, nella latta regalo", "alto"),   # latta chiusa in apertura (fotogramma senza dita)
-        ("IMG_7140.mov", 3.7, 2.2, "Tè e tisane Neavita", "Wilden Teas, nella latta regalo", "alto"),
-        ("IMG_7141.mov", 3.5, 3.3, "Tisana Collection", "20 tisane e infusi bio", "alto"),
+    "wilden-teas": [   # 13/12: latta Wilden Teas (chiusa e poi aperta)
+        ("FOTO:2026-12-settimana/wilden-teas-chiusa.png", 0, 2.4, "Wilden Teas Neavita", "infusi e tisane bio nella latta regalo", "alto"),
+        ("IMG_7140.mov", 3.7, 2.2, "Aprila e scegli…", "", "alto"),
+    ],
+    "tisana-collection": [   # 14/12: Tisana Collection Neavita (tratti senza dita)
+        ("IMG_7141.mov", 0.0, 0.9, "Tisana Collection Neavita", "20 tisane e infusi bio", "alto"),
+        ("IMG_7141.mov", 3.5, 3.4, "Tisana Collection Neavita", "20 tisane e infusi bio", "alto"),
     ],
     "tazza-te": [
         ("IMG_7144.mov", 0.0, 2.7, "Tazza e tè da regalare", "nella scatola Tea & Tales", "alto"),
@@ -95,7 +98,7 @@ REEL = {
 # correzioni video per singolo Reel (luminosità/nitidezza), aggiunte ai filtri di base
 FILTRI = {"tazza-te": "eq=brightness=0.08:contrast=1.12:saturation=1.10:gamma=1.12,unsharp=7:7:1.6:5:5:0.0"}
 EXTRA_VF = ""
-CHIARO = {"dattero-natale", "giglio", "nasoterapia", "idee-regalo", "neavita-te", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
+CHIARO = {"dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
 
 def testo_chiaro(fr, big, small, pos="basso"):
     """Scheda bianca in basso con scritte verdi; intestazione verde in alto."""

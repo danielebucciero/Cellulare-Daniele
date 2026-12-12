@@ -67,12 +67,12 @@ REEL = {
     ],
     # settimana 13–18/12: un Reel al giorno dai video IMG_7140–7151 (tratti senza dita); prezzi solo se letti sul cartellino
     "wilden-teas": [   # 13/12: latta Wilden Teas (chiusa e poi aperta)
-        ("FOTO:2026-12-settimana/wilden-teas-chiusa-scura.png", 0, 2.4, "Wilden Teas Neavita", "infusi e tisane bio nella latta regalo", "alto"),
-        ("IMG_7140.mov", 3.7, 2.2, "Aprila e scegli…", "", "alto"),
+        ("FOTO:2026-12-settimana/wilden-teas-chiusa-scura.png", 0, 2.4, "Wilden Teas Neavita", "infusi e tisane bio nella latta regalo"),
+        ("IMG_7140.mov", 3.7, 2.2, "Aprila e scegli…", ""),
     ],
     "tisana-collection": [   # 14/12: Tisana Collection Neavita (tratti senza dita)
-        ("IMG_7141.mov", 0.0, 0.9, "Tisana Collection Neavita", "20 tisane e infusi bio", "alto"),
-        ("IMG_7141.mov", 3.5, 3.4, "Tisana Collection Neavita", "20 tisane e infusi bio", "alto"),
+        ("IMG_7141.mov", 0.0, 0.9, "Tisana Collection Neavita", "20 tisane e infusi bio"),
+        ("IMG_7141.mov", 3.5, 3.4, "Tisana Collection Neavita", "20 tisane e infusi bio"),
     ],
     "tazza-te": [
         ("IMG_7144.mov", 0.0, 2.7, "Tazza e tè da regalare", "nella scatola Tea & Tales", "alto"),

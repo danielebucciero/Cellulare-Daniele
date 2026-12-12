@@ -73,7 +73,7 @@ REEL = {
     ],
     "tazza-te": [
         ("IMG_7144.mov", 0.0, 2.7, "Tazza e tè da regalare", "nella scatola Tea & Tales", "alto"),
-        ("IMG_7142.mov", 3.6, 3.4, "Bosco Incantato", "Neavita", "alto"),
+        ("IMG_7142.mov", 3.6, 2.6, "Bosco Incantato", "Neavita", "alto"),
     ],
     "giglio-set": [
         ("IMG_7147.mov", 0.0, 1.8, "Giglio Beauty Set Purezza", "crema corpo, doccia scrub e pochette", "alto"),
@@ -92,6 +92,9 @@ REEL = {
         ("IMG_7146.mov", 0.0, 2.1, "Tisana, miele e caramelle", "preparate da noi in negozio", "alto"),
     ],
 }
+# correzioni video per singolo Reel (luminosità/nitidezza), aggiunte ai filtri di base
+FILTRI = {"tazza-te": "eq=brightness=0.08:contrast=1.12:saturation=1.10:gamma=1.12,unsharp=7:7:1.6:5:5:0.0"}
+EXTRA_VF = ""
 CHIARO = {"dattero-natale", "giglio", "nasoterapia", "idee-regalo", "neavita-te", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
 
 def testo_chiaro(fr, big, small, pos="basso"):
@@ -276,13 +279,14 @@ def spezzone(path, ss, dur):
             out.append(img.crop((int((iw - cw) / 2), int((ih - ch) / 2), int((iw + cw) / 2), int((ih + ch) / 2))).resize((W, H), Image.BILINEAR))
         return out
     cmd = ["ffmpeg", "-v", "error", "-ss", str(ss), "-t", str(dur), "-i", path, "-an",
-           "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},eq=brightness=0.03:saturation=1.08",
+           "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},eq=brightness=0.03:saturation=1.08" + ("," + EXTRA_VF if EXTRA_VF else ""),
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
     raw = subprocess.run(cmd, capture_output=True, check=True).stdout
     n = len(raw) // (W * H * 3)
     return [Image.frombuffer("RGB", (W, H), raw[i * W * H * 3:(i + 1) * W * H * 3]) for i in range(n)]
 
 def main(nome, cartella, out):
+    global EXTRA_VF; EXTRA_VF = FILTRI.get(nome, "")
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                            "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out],
                           stdin=subprocess.PIPE)

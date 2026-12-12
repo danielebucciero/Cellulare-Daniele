@@ -65,8 +65,33 @@ REEL = {
         ("IMG_7146.mov", 0.2, 1.3, "Confezioni con miele e tisane", "", "alto"),
         ("IMG_7145.mov", 0.5, 1.4, "…e tante altre in negozio!", "", "alto"),
     ],
+    # settimana 13–18/12: un Reel al giorno dai video IMG_7140–7151 (tratti senza dita); prezzi solo se letti sul cartellino
+    "neavita-te": [
+        ("IMG_7140.mov", 3.7, 2.2, "Tè e tisane Neavita", "Wilden Teas, nella latta regalo", "alto"),
+        ("IMG_7141.mov", 3.5, 3.3, "Tisana Collection", "20 tisane e infusi bio", "alto"),
+    ],
+    "tazza-te": [
+        ("IMG_7144.mov", 0.0, 2.7, "Tazza e tè da regalare", "nella scatola Tea & Tales", "alto"),
+        ("IMG_7142.mov", 3.6, 3.4, "Bosco Incantato", "Neavita", "alto"),
+    ],
+    "giglio-set": [
+        ("IMG_7147.mov", 0.0, 1.8, "Giglio Beauty Set Purezza", "crema corpo, doccia scrub e pochette", "alto"),
+        ("IMG_7148.mov", 0.0, 3.1, "Giglio Beauty Set Candore", "L'Erbolario", "alto"),
+    ],
+    "dattero-box": [
+        ("IMG_7149.mov", 0.0, 3.5, "Beauty Box Foglie di Palma", "Nettare di Dattero · L'Erbolario", "alto"),
+        ("IMG_7150.mov", 1.5, 2.7, "Beauty Box Oasi nel Deserto", "profumo e crema corpo", "alto"),
+    ],
+    "crema-mani": [
+        ("IMG_7151.mov", 0.0, 3.0, "Crema mani e stick labbra", "L'Erbolario · 19,80 €", "alto"),
+        ("IMG_7151.mov", 3.0, 3.3, "Un pensiero che coccola", "la confezione è già pronta", "alto"),
+    ],
+    "miele-tisane": [
+        ("IMG_7145.mov", 0.0, 2.7, "Confezioni golose", "infusi, miele di Sardegna e caramelle", "alto"),
+        ("IMG_7146.mov", 0.0, 2.1, "Tisana, miele e caramelle", "preparate da noi in negozio", "alto"),
+    ],
 }
-CHIARO = {"dattero-natale", "giglio", "nasoterapia", "idee-regalo"}   # Reel in stile chiaro (bianco e verde)
+CHIARO = {"dattero-natale", "giglio", "nasoterapia", "idee-regalo", "neavita-te", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
 
 def testo_chiaro(fr, big, small, pos="basso"):
     """Scheda bianca in basso con scritte verdi; intestazione verde in alto."""

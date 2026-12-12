@@ -4,6 +4,36 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
+**dom 13/12 · neavita-te**
+[Video](campagne/2026-12-settimana-13-18/13-12_neavita-te.mp4) · [Copertina](campagne/2026-12-settimana-13-18/13-12_neavita-te_copertina.jpg)
+> Tè e tisane Neavita 🍵 Wilden Teas nella latta regalo e la Tisana Collection con 20 tisane e infusi bio. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Oggi siamo aperti in Corso Umberto! Quale assaggeresti? 🎁
+> #olbia #erboristeria #neavita #tisane #regalidinatale
+
+**lun 14/12 · tazza-te**
+[Video](campagne/2026-12-settimana-13-18/14-12_tazza-te.mp4) · [Copertina](campagne/2026-12-settimana-13-18/14-12_tazza-te_copertina.jpg)
+> Tazza e tè da regalare ☕ La scatola Tea & Tales Neavita con la latta Bosco Incantato. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Tè o tisana? 🎁
+> #olbia #erboristeria #neavita #te #regalidinatale
+
+**mar 15/12 · giglio-set**
+[Video](campagne/2026-12-settimana-13-18/15-12_giglio-set.mp4) · [Copertina](campagne/2026-12-settimana-13-18/15-12_giglio-set_copertina.jpg)
+> Il profumo del Giglio 🤍 Beauty Set Purezza e Candore L'Erbolario, pronti da mettere sotto l'albero. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Purezza o Candore? 🎁
+> #olbia #erboristeria #lerbolario #giglio #regalidinatale
+
+**mer 16/12 · dattero-box**
+[Video](campagne/2026-12-settimana-13-18/16-12_dattero-box.mp4) · [Copertina](campagne/2026-12-settimana-13-18/16-12_dattero-box_copertina.jpg)
+> Nettare di Dattero 🌴 Beauty Box Foglie di Palma e Oasi nel Deserto L'Erbolario, nelle loro scatole da regalo. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Quale preferisci? 🎁
+> #olbia #erboristeria #lerbolario #nettarediDattero #regalidinatale
+
+**gio 17/12 · crema-mani**
+[Video](campagne/2026-12-settimana-13-18/17-12_crema-mani.mp4) · [Copertina](campagne/2026-12-settimana-13-18/17-12_crema-mani_copertina.jpg)
+> Un pensiero che coccola 🫒 Crema mani e unghie con olio d'oliva e stick labbra al karité L'Erbolario: 19,80 €, già in confezione. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. A chi lo regaleresti? 🎁
+> #olbia #erboristeria #lerbolario #cremamani #regalidinatale
+
+**ven 18/12 · miele-tisane**
+[Video](campagne/2026-12-settimana-13-18/18-12_miele-tisane.mp4) · [Copertina](campagne/2026-12-settimana-13-18/18-12_miele-tisane_copertina.jpg)
+> Confezioni golose 🍯 Infusi, miele di Sardegna e caramelle nelle confezioni regalo preparate da noi. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Dolce o salato? 🎁
+> #olbia #erboristeria #mieledisardegna #tisane #regalidinatale
+
 **sab 12/12 · Reel Idee regalo sotto l'albero**
 [Video](campagne/2026-12-idee-regalo/Idee_Regalo_DEFINITIVO.mp4) · [Copertina](campagne/2026-12-idee-regalo/Idee_Regalo_COPERTINA.jpg)
 > Idee regalo sotto l'albero 🎄 Set di bellezza L'Erbolario, tè e tisane Neavita, tazze da regalare, confezioni con miele e tisane… e tante altre in negozio. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Domani siamo aperti in Corso Umberto! Quale sceglieresti? 🎁

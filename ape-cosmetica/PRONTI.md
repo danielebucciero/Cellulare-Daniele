@@ -31,7 +31,7 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 **ven 18/12 · miele-tisane**
 [Video](campagne/2026-12-settimana-13-18/18-12_miele-tisane.mp4) · [Copertina](campagne/2026-12-settimana-13-18/18-12_miele-tisane_copertina.jpg)
-> Confezioni golose 🍯 Infusi, miele di Sardegna e caramelle nelle confezioni regalo preparate da noi. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Dolce o salato? 🎁
+> Confezioni golose 🍯 Infusi, miele di Sardegna e caramelle nelle confezioni regalo preparate da noi. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Miele o tisana? 🎁
 > #olbia #erboristeria #mieledisardegna #tisane #regalidinatale
 
 **sab 12/12 · Reel Idee regalo sotto l'albero**

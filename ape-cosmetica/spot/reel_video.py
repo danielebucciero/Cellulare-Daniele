@@ -76,7 +76,7 @@ REEL = {
     ],
     "tazza-te": [
         ("IMG_7144.mov", 0.0, 2.7, "Tazza e tè da regalare", "nella scatola Tea & Tales", "alto"),
-        ("IMG_7142.mov", 3.6, 2.6, "Bosco Incantato", "Neavita", "alto"),
+        ("SCELTA2:tea-tales", 0, 3.8, "", "", "alto"),   # foto nitida del 12/12 al posto del primo piano sfocato
     ],
     "giglio-set": [
         ("IMG_7147.mov", 0.0, 1.8, "Giglio Beauty Set Purezza", "crema corpo, doccia scrub e pochette", "alto"),
@@ -217,6 +217,11 @@ SCELTE = {
                                 (2.0, (1243, 225, 1411, 554), "…Oud e rosa di Damasco…"),
                                 (3.0, (1579, 973, 1817, 1430), "…Mirra e caramello salato")]),
 }
+SCELTE["tea-tales"] = dict(foto="2026-12-settimana/tea-tales.jpg", vista=(380, 685, 950), t_zoom=1.0,
+                           viste=[(0.9, (380, 685, 950)), (1.9, (380, 685, 950)), (2.6, (1110, 655, 1000))],
+                           intro="Tazza e tè da regalare",
+                           scelte=[(0.9, (537, 1363, 1088, 1966), "La latta Bosco Incantato…"),
+                                   (2.6, (1180, 1390, 2006, 1980), "…e la tazza illustrata")])
 def camera(c, v0, t):
     if "viste" not in c:
         z = ease(min(1.0, t / c["t_zoom"])); return [a + (b - a) * z for a, b in zip(v0, c["vista"])]

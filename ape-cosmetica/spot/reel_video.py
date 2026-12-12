@@ -53,8 +53,20 @@ REEL = {
         ("SCELTA2:nasoterapia", 0, 3.7, "", "", "alto"),
         ("IMG_7134.mov", 1.2, 1.8, "Un regalo che profuma", "ti aspettiamo in negozio", "alto"),
     ],
+    "idee-regalo": [   # 12/12: montaggio veloce dei video IMG_7140–7151, solo i tratti senza dita; unico prezzo dal cartellino: 19,80 €
+        ("IMG_7151.mov", 1.0, 1.6, "Idee regalo sotto l'albero", "crema mani + stick labbra · 19,80 €", "alto"),
+        ("IMG_7149.mov", 0.5, 1.2, "Set di bellezza L'Erbolario", "", "alto"),
+        ("IMG_7147.mov", 0.2, 1.2, "Set di bellezza L'Erbolario", "", "alto"),
+        ("IMG_7148.mov", 0.8, 1.2, "Set di bellezza L'Erbolario", "", "alto"),
+        ("IMG_7140.mov", 3.8, 1.4, "Tè e tisane Neavita", "", "alto"),
+        ("IMG_7141.mov", 3.6, 1.3, "Tè e tisane Neavita", "", "alto"),
+        ("IMG_7144.mov", 0.3, 1.3, "Tazza e tè da regalare", "", "alto"),
+        ("IMG_7142.mov", 4.6, 1.2, "Tazza e tè da regalare", "", "alto"),
+        ("IMG_7146.mov", 0.2, 1.3, "Confezioni con miele e tisane", "", "alto"),
+        ("IMG_7145.mov", 0.5, 1.4, "…e tante altre in negozio!", "", "alto"),
+    ],
 }
-CHIARO = {"dattero-natale", "giglio", "nasoterapia"}   # Reel in stile chiaro (bianco e verde)
+CHIARO = {"dattero-natale", "giglio", "nasoterapia", "idee-regalo"}   # Reel in stile chiaro (bianco e verde)
 
 def testo_chiaro(fr, big, small, pos="basso"):
     """Scheda bianca in basso con scritte verdi; intestazione verde in alto."""

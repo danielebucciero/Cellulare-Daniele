@@ -4,7 +4,12 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
-**mer 10/12 (oggi) · Reel Nasoterapia, regalo per la casa**
+**sab 12/12 · Reel Idee regalo sotto l'albero**
+[Video](campagne/2026-12-idee-regalo/Idee_Regalo_DEFINITIVO.mp4) · [Copertina](campagne/2026-12-idee-regalo/Idee_Regalo_COPERTINA.jpg)
+> Idee regalo sotto l'albero 🎄 Set di bellezza L'Erbolario, tè e tisane Neavita, tazze da regalare, confezioni con miele e tisane… e tante altre in negozio. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Domani siamo aperti in Corso Umberto! Quale sceglieresti? 🎁
+> #olbia #erboristeria #ideeregalo #lerbolario #regalidinatale
+
+**mer 10/12 · Reel Nasoterapia, regalo per la casa**
 [Video](campagne/2026-12-nasoterapia/Nasoterapia_DEFINITIVO.mp4) · [Copertina](campagne/2026-12-nasoterapia/Nasoterapia_COPERTINA.jpg)
 > Un regalo per la casa ✨ Diffusori, lampade ed essenze aromatiche Nasoterapia: Palo Santo, Iris e bacche di vaniglia, Oud e rosa di Damasco, Mirra e caramello salato… e tante altre. Vieni a sentirle in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Qual è il tuo profumo di casa? 🎁
 > #olbia #erboristeria #nasoterapia #profumipercasa #regalidinatale

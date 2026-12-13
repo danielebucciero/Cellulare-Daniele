@@ -145,6 +145,22 @@ def end_frame_negozio(t):
     return fr
 CHIARO = {"presentazione-aldo-moro", "giro-negozio", "dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
 
+# Regola del 13/12: la scritta non deve coprire il prodotto. Per ogni spezzone si sceglie in automatico la fascia
+# (alta o bassa, sempre dentro l'area sicura 150–1600 px) dove l'immagine ha meno dettagli, cioè meno prodotto.
+ALTEZZA_SCHEDA = {False: 145, True: 225}
+FASCE = (150, 1375)   # in basso la scheda finisce al massimo a 1600 px
+def fascia_libera(frames, hh):
+    import numpy as np
+    best, val = FASCE[0], None
+    campioni = frames[::max(1, len(frames) // 8)]
+    for y0 in FASCE:
+        e = 0.0
+        for im in campioni:
+            g = np.asarray(im.convert("L").crop((90, y0, W - 90, y0 + hh)).resize((225, max(1, hh // 4))), dtype=float)
+            e += np.abs(np.diff(g, axis=0)).mean() + np.abs(np.diff(g, axis=1)).mean()
+        if val is None or e < val: best, val = y0, e
+    return best
+
 def testo_chiaro(fr, big, small, pos="basso"):
     """Scheda bianca in basso con scritte verdi; intestazione verde in alto."""
     d = ImageDraw.Draw(fr)
@@ -154,21 +170,22 @@ def testo_chiaro(fr, big, small, pos="basso"):
     fr.alpha_composite(L0); d = ImageDraw.Draw(fr)
     d.text((W // 2, 88), ht, font=hf, fill=GREEN, anchor="mm")
     if not big: return
-    size = 92
-    while d.textlength(big, font=pf(900, size)) > 900 and size > 56: size -= 4
-    bw = d.textlength(big, font=pf(900, size)) + 120
-    if small: bw = max(bw, d.textlength(small, font=it(700, 44)) + 160)
-    hh = 290 if small else 180
-    y0 = 150 if pos == "alto" else H - 720
+    # scheda compatta (13/12): ben leggibile ma più bassa, per coprire meno prodotto
+    size = 80
+    while d.textlength(big, font=pf(900, size)) > 900 and size > 52: size -= 4
+    bw = d.textlength(big, font=pf(900, size)) + 100
+    if small: bw = max(bw, d.textlength(small, font=it(700, 38)) + 130)
+    hh = ALTEZZA_SCHEDA[bool(small)]
+    y0 = pos if isinstance(pos, (int, float)) else (150 if pos == "alto" else H - 720)
     y1 = y0 + hh
     L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(L)
-    g.rounded_rectangle((W / 2 - bw / 2, y0, W / 2 + bw / 2, y1), 50, fill=(255, 255, 255, 232), outline=GREEN2 + (255,), width=5)
+    g.rounded_rectangle((W / 2 - bw / 2, y0, W / 2 + bw / 2, y1), 40, fill=(255, 255, 255, 235), outline=GREEN2 + (255,), width=5)
     fr.alpha_composite(L)
-    d.text((W // 2, y0 + 92), big, font=pf(900, size), fill=GREEN, anchor="mm")
+    d.text((W // 2, y0 + 72), big, font=pf(900, size), fill=GREEN, anchor="mm")
     if small:
-        f = it(700, 44); w = d.textlength(small, font=f) + 70
-        d.rounded_rectangle((W / 2 - w / 2, y0 + 170, W / 2 + w / 2, y0 + 250), 40, fill=GREEN2)
-        d.text((W // 2, y0 + 210), small, font=f, fill=WHITE, anchor="mm")
+        f = it(700, 38); w = d.textlength(small, font=f) + 60
+        d.rounded_rectangle((W / 2 - w / 2, y0 + 135, W / 2 + w / 2, y0 + 200), 33, fill=GREEN2)
+        d.text((W // 2, y0 + 168), small, font=f, fill=WHITE, anchor="mm")
 
 def testo(fr, big, small, yb=None):
     d = ImageDraw.Draw(fr); header(d)
@@ -354,6 +371,8 @@ def main(nome, cartella, out):
         vel = opz[1] if len(opz) > 1 else VELOCITA.get(nome)
         PRE_VF = f"setpts=PTS/{vel}," if vel and vel != 1.0 else ""
         frames = spezzone(os.path.join(cartella, f), ss, du)
+        if chiaro and "SCELTA2:" not in f:
+            pos = fascia_libera(frames, ALTEZZA_SCHEDA[bool(small)])
         out_frames = []
         for im in frames:
             fr = im.convert("RGBA")

@@ -4,7 +4,7 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
-**lun 21/12 · presentazione Viale Aldo Moro (36 s)**
+**ven 18/12 · presentazione Viale Aldo Moro (36 s)**
 [Video](campagne/2026-12-presentazione-aldo-moro/Presentazione_Viale_Aldo_Moro.mp4) · [Copertina](campagne/2026-12-presentazione-aldo-moro/Presentazione_Viale_Aldo_Moro_copertina.jpg)
 > Benvenuti nella nostra erboristeria di Viale Aldo Moro 215 a Olbia 🌿 Novità e confezioni regalo L'Erbolario, tè, tisane e tazze, cosmesi naturale, erbe e infusi, profumi per la casa. Erboristeria dal 1980: ti aspettiamo dal lunedì al sabato, 9.00–13.15 e 15.30–19.30. 📍 Viale Aldo Moro 215 · tel. 0789 51171
 > #olbia #erboristeria #apecosmetica #lerbolario #regalidinatale
@@ -34,7 +34,7 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 > Nettare di Dattero 🌴 Beauty Box Foglie di Palma e Oasi nel Deserto L'Erbolario, nelle loro scatole da regalo. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Quale preferisci? 🎁
 > #olbia #erboristeria #lerbolario #nettarediDattero #regalidinatale
 
-**ven 18/12 · crema-mani**
+**lun 21/12 · crema-mani**
 [Video](campagne/2026-12-settimana-13-18/18-12_crema-mani.mp4) · [Copertina](campagne/2026-12-settimana-13-18/18-12_crema-mani_copertina.jpg)
 > Un pensiero che coccola 🫒 Crema mani e unghie con olio d'oliva e stick labbra al karité L'Erbolario: 19,80 €, già in confezione. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. A chi lo regaleresti? 🎁
 > #olbia #erboristeria #lerbolario #cremamani #regalidinatale

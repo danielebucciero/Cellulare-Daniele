@@ -96,7 +96,7 @@ REEL = {
     ],
 }
 # correzioni video per singolo Reel (luminosità/nitidezza), aggiunte ai filtri di base
-FILTRI = {"wilden-teas": "eq=brightness=-0.07:gamma=0.92:contrast=1.05", "tazza-te": "eq=brightness=0.08:contrast=1.12:saturation=1.10:gamma=1.12,unsharp=7:7:1.6:5:5:0.0"}
+FILTRI = {"presentazione-aldo-moro": "unsharp=5:5:0.7:5:5:0.0", "wilden-teas": "eq=brightness=-0.07:gamma=0.92:contrast=1.05", "tazza-te": "eq=brightness=0.08:contrast=1.12:saturation=1.10:gamma=1.12,unsharp=7:7:1.6:5:5:0.0"}
 EXTRA_VF = ""
 VELOCITA = {"giro-negozio": 1.6, "presentazione-aldo-moro": 1.5}   # accelera i video (filtro setpts prima del ricampionamento)
 PRE_VF = ""
@@ -113,16 +113,15 @@ REEL["giro-negozio"] = [   # video del 13/12: giro nel negozio (IMG_7152, nessun
 REEL["presentazione-aldo-moro"] = [   # presentazione del negozio di Viale Aldo Moro (IMG_7152 intero + scaffali), accelerato 1,5x
     # ingresso, bancone e interno a velocità normale (richiesta del 13/12), poi gli scaffali accelerati
     ("IMG_7152.mp4", 0.0, 7.5, "Benvenuti in Viale Aldo Moro", "Erboristeria Ape Cosmetica · dal 1980", "basso", 1.0),
-    ("IMG_7152.mp4", 7.5, 10.5, "Le novità L'Erbolario", "e le confezioni regalo"),
+    ("IMG_7152.mp4", 7.5, 5.2, "Le novità L'Erbolario", "e le confezioni regalo"),
     ("IMG_7153.mov", 0.3, 2.8, "Le novità L'Erbolario", "e le confezioni regalo"),
     ("IMG_7152.mp4", 18.0, 7.0, "Tè, tisane e tazze", ""),
     ("IMG_7152.mp4", 25.0, 5.0, "Confezioni già pronte", "o preparate da noi su misura"),
     ("IMG_7154.mov", 0.2, 2.0, "Confezioni già pronte", "o preparate da noi su misura"),
-    ("IMG_7152.mp4", 30.0, 8.0, "Cosmesi naturale", ""),
-    ("IMG_7152.mp4", 38.0, 7.0, "Erbe, infusi e teiere", ""),
-    ("IMG_7152.mp4", 45.0, 6.5, "Tazze e profumi per la casa", ""),
+    ("IMG_7152.mp4", 32.0, 6.0, "Cosmesi naturale", ""),
+    ("IMG_7152.mp4", 38.0, 4.0, "Erbe, infusi e teiere", ""),
+    ("IMG_7152.mp4", 45.8, 5.7, "Tazze e profumi per la casa", ""),
     ("IMG_7155.mov", 0.3, 2.6, "Tazze e profumi per la casa", ""),
-    ("IMG_7156.mov", 0.3, 2.5, "Tazze e profumi per la casa", ""),
 ]
 FINALI = {"presentazione-aldo-moro": "aldo-moro"}
 def end_frame_negozio(t):

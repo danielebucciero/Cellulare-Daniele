@@ -39,6 +39,11 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 > Confezioni golose 🍯 Infusi, miele di Sardegna e caramelle nelle confezioni regalo preparate da noi. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Domani siamo aperti in Corso Umberto! Miele o tisana? 🎁
 > #olbia #erboristeria #mieledisardegna #tisane #regalidinatale
 
+**dom 20/12 · giro-negozio**
+[Video](campagne/2026-12-giro-negozio/20-12_giro-negozio.mp4) · [Copertina](campagne/2026-12-giro-negozio/20-12_giro-negozio_copertina.jpg)
+> Entra con noi! 🎄 Tisane, tè e miele, cosmesi L'Erbolario, confezioni regalo, profumi per la casa e tazze: il negozio è pieno di idee per i tuoi regali. Oggi siamo aperti in Corso Umberto 153 a Olbia. Tu cosa cerchi ancora? 🎁
+> #olbia #erboristeria #ideeregalo #natale2026 #regalidinatale
+
 **sab 12/12 · Reel Idee regalo sotto l'albero**
 [Video](campagne/2026-12-idee-regalo/Idee_Regalo_DEFINITIVO.mp4) · [Copertina](campagne/2026-12-idee-regalo/Idee_Regalo_COPERTINA.jpg)
 > Idee regalo sotto l'albero 🎄 Set di bellezza L'Erbolario, tè e tisane Neavita, tazze da regalare, confezioni con miele e tisane… e tante altre in negozio. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Domani siamo aperti in Corso Umberto! Quale sceglieresti? 🎁

@@ -42,6 +42,7 @@ Pubblicare come Reel su Instagram attivando "Condividi su Facebook".
 | gio 17/12 | 19:00 | Reel **dattero-box** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
 | ven 18/12 | 19:00 | Reel **crema-mani** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
 | sab 19/12 | 19:00 | Reel **miele-tisane** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| dom 20/12 | 19:00 | Reel **giro nel negozio** (video del 13/12, accelerato, stile chiaro, 14,2 s) | inviato il 13/12 |
 
 ---
 

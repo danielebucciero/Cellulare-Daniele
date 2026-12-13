@@ -3,6 +3,7 @@
 > **Come rispondere al titolare (deciso l'08/12/2026):** legge dal telefono. Messaggi **brevissimi**: solo il file,
 > il testo da copiare e le domande indispensabili. Non spiegare cosa hai fatto, a meno che lo chieda.
 > Ogni Reel o post pronto va aggiunto in cima a **`PRONTI.md`** (link al file + testo); quando è inviato si sposta in "Già inviati".
+> Il video del giorno e il testo vanno inviati al titolare **entro le 18:00** (promemoria alle 18:00 ora italiana).
 
 Promemoria per le sessioni future di Claude: leggi questa scheda e le campagne in `campagne/`
 prima di preparare spot, post o testi per l'erboristeria.

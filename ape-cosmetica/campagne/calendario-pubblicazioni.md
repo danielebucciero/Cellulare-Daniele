@@ -18,31 +18,31 @@ Pubblicare come Reel su Instagram attivando "Condividi su Facebook".
 | **ven 20/11** | — | **Reel Black Friday** (L'Erbolario -50%, altri prodotti, confezioni -30%): inviato alle 11, programmato dal titolare per la sera | programmato, uscita da confermare |
 | sab 21/11 | 8:30 | Storia "Da oggi è Black Friday" (ricondividere il Reel) | istruzioni inviate il 21/11, pubblicazione da confermare |
 | lun 23/11 | pomeriggio | **Reel Iris Bianco** (confezione -30%, 24,50 → 17,00), musica allegra | da pubblicare |
-| mar 24/11 | 19:00 | **Reel Karité** (confezione -30%, 44,90 → 31,40) | inviato il 24/11 alle 19, pubblicazione da confermare |
-| mer 25/11 | 19:00 | **Reel Bacche Fiori Legni** (confezione -30%, 72,90 → 51,00) | inviato il 25/11 alle 19, pubblicazione da confermare |
-| gio 26/11 | 19:00 | **Reel Aloe Attiva** (confezione -20%, 71,80 → 57,50) | inviato il 26/11 alle 19, pubblicazione da confermare |
+| mar 24/11 | 18:00 | **Reel Karité** (confezione -30%, 44,90 → 31,40) | inviato il 24/11 alle 19, pubblicazione da confermare |
+| mer 25/11 | 18:00 | **Reel Bacche Fiori Legni** (confezione -30%, 72,90 → 51,00) | inviato il 25/11 alle 19, pubblicazione da confermare |
+| gio 26/11 | 18:00 | **Reel Aloe Attiva** (confezione -20%, 71,80 → 57,50) | inviato il 26/11 alle 19, pubblicazione da confermare |
 | ven 27/11 | 8:30 | Storia: "Oggi è il Black Friday" (ricondividere il Reel del 20) | istruzioni inviate il 27/11, pubblicazione da confermare |
 | sab 28/11 | 8:30 | Storia: "Ultimo giorno!" (`2026-black-friday/Storia_Ultimo_Giorno_Black_Friday.jpg`) | immagine inviata il 28/11, pubblicazione da confermare |
-| sab 28/11 | 19:00 | **Inizia a pensare ai regali**: apre la serie "Un'idea regalo al giorno" (deciso il 23/11) | inviato il 28/11 alle 19, pubblicazione da confermare |
+| sab 28/11 | 18:00 | **Inizia a pensare ai regali**: apre la serie "Un'idea regalo al giorno" (deciso il 23/11) | inviato il 28/11 alle 19, pubblicazione da confermare |
 | dom 29/11 – lun 30/11 | — | [DA CONFERMARE] eventuale proroga degli sconti fino a lunedì 30 | da decidere |
-| mar 01/12 | 19:00 | **Inizio serie di Natale** – Angolo tisane | inviato il 01/12 alle 19, pubblicazione da confermare |
+| mar 01/12 | 18:00 | **Inizio serie di Natale** – Angolo tisane | inviato il 01/12 alle 19, pubblicazione da confermare |
 | mer 02/12 | oggi | **Tazze Neavita** Rituali Botanici (26,00 €) – anticipato su richiesta del titolare | inviato il 02/12, pubblicazione da confermare |
 | gio 03/12 | oggi | **Reel tazze da video** (Neavita, 26,00 € tutte le tisaniere): anticipato dal titolare | inviato il 03/12, pubblicazione da confermare |
 | ven 04/12 | — | libero: la versione corta della confezione tisane è stata scartata dal titolare (foto poco chiara) | da decidere |
-| sab 05/12 | 19:00 | Confezione Nettare di Dattero, **versione a tutto schermo** (9 secondi, 57,50 €) | inviato il 05/12 alle 19, pubblicazione da confermare |
-| dom 06/12 | 19:00 | Regali che scaldano, **versione a tutto schermo** (10 secondi) | inviato il 06/12 alle 19, pubblicazione da confermare |
-| mar 09/12 | 19:00 | Nettare di Dattero – confezione L'Erbolario, **stile chiaro bianco e verde** (12,6 s: confezione intera, scelta dallo scaffale di bagnoschiuma e profumo, profumo, confezione, scatola chiusa) | inviato il 09/12 alle 19 |
-| gio 11/12 | 19:00 | Confezione **Giglio** (crema mani + sapone, 23,90 €), stile chiaro, scelta dallo scaffale (11,7 s) | inviato il 09/12, spostato all'11/12 |
-| mer 10/12 | 19:00 | **Nasoterapia** (regalo per la casa, anticipato dal titolare): diffusore Palo Santo (video) + lampade ed essenze scelte dallo scaffale, stile chiaro (11,2 s), senza prezzi | inviato il 10/12, da pubblicare oggi |
-| sab 12/12 | 19:00 | **Idee regalo sotto l'albero**: montaggio di 10 video (set L'Erbolario, Neavita, tazza e tè, miele e tisane), stile chiaro (13,3 s) | inviato il 12/12 |
-| dom 13/12 | 19:00 | Reel **wilden-teas** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
-| lun 14/12 | 19:00 | Reel **tisana-collection** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
-| mar 15/12 | 19:00 | Reel **tazza-te** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
-| mer 16/12 | 19:00 | Reel **giglio-set** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
-| gio 17/12 | 19:00 | Reel **dattero-box** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
-| ven 18/12 | 19:00 | Reel **crema-mani** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
-| sab 19/12 | 19:00 | Reel **miele-tisane** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
-| dom 20/12 | 19:00 | Reel **giro nel negozio** (video del 13/12, accelerato, stile chiaro, 14,2 s) | inviato il 13/12 |
+| sab 05/12 | 18:00 | Confezione Nettare di Dattero, **versione a tutto schermo** (9 secondi, 57,50 €) | inviato il 05/12 alle 19, pubblicazione da confermare |
+| dom 06/12 | 18:00 | Regali che scaldano, **versione a tutto schermo** (10 secondi) | inviato il 06/12 alle 19, pubblicazione da confermare |
+| mar 09/12 | 18:00 | Nettare di Dattero – confezione L'Erbolario, **stile chiaro bianco e verde** (12,6 s: confezione intera, scelta dallo scaffale di bagnoschiuma e profumo, profumo, confezione, scatola chiusa) | inviato il 09/12 alle 19 |
+| gio 11/12 | 18:00 | Confezione **Giglio** (crema mani + sapone, 23,90 €), stile chiaro, scelta dallo scaffale (11,7 s) | inviato il 09/12, spostato all'11/12 |
+| mer 10/12 | 18:00 | **Nasoterapia** (regalo per la casa, anticipato dal titolare): diffusore Palo Santo (video) + lampade ed essenze scelte dallo scaffale, stile chiaro (11,2 s), senza prezzi | inviato il 10/12, da pubblicare oggi |
+| sab 12/12 | 18:00 | **Idee regalo sotto l'albero**: montaggio di 10 video (set L'Erbolario, Neavita, tazza e tè, miele e tisane), stile chiaro (13,3 s) | inviato il 12/12 |
+| dom 13/12 | 18:00 | Reel **wilden-teas** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| lun 14/12 | 18:00 | Reel **tisana-collection** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| mar 15/12 | 18:00 | Reel **tazza-te** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| mer 16/12 | 18:00 | Reel **giglio-set** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| gio 17/12 | 18:00 | Reel **dattero-box** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| ven 18/12 | 18:00 | Reel **crema-mani** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| sab 19/12 | 18:00 | Reel **miele-tisane** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| dom 20/12 | 18:00 | Reel **giro nel negozio** (video del 13/12, accelerato, stile chiaro, 14,2 s) | inviato il 13/12 |
 
 ---
 

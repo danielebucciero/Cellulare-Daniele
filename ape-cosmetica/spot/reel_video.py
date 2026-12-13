@@ -147,7 +147,11 @@ CHIARO = {"presentazione-aldo-moro", "giro-negozio", "dattero-natale", "giglio",
 def testo_chiaro(fr, big, small, pos="basso"):
     """Scheda bianca in basso con scritte verdi; intestazione verde in alto."""
     d = ImageDraw.Draw(fr)
-    d.text((W // 2, 70), "Erboristeria Ape Cosmetica · Olbia", font=it(700, 34), fill=GREEN, anchor="ma")
+    hf = it(700, 32); ht = "Erboristeria Ape Cosmetica · Olbia"; hw = d.textlength(ht, font=hf) + 56
+    L0 = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(L0).rounded_rectangle((W / 2 - hw / 2, 58, W / 2 + hw / 2, 118), 30, fill=(255, 255, 255, 225))
+    fr.alpha_composite(L0); d = ImageDraw.Draw(fr)
+    d.text((W // 2, 88), ht, font=hf, fill=GREEN, anchor="mm")
     if not big: return
     size = 92
     while d.textlength(big, font=pf(900, size)) > 900 and size > 56: size -= 4

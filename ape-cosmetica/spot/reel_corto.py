@@ -104,7 +104,7 @@ def shade_chiaro():
     g = Image.new("L", (1, H))
     for y in range(H):
         a = 0
-        if y < 260: a = int(200 * (1 - y / 260))
+        # 13/12: tolto anche il velo in alto ("sembra nebbia"); l'intestazione ha ora una sua etichetta bianca
         g.putpixel((0, y), a)
     return Image.merge("RGBA", [Image.new("L", (W, H), 255)] * 3 + [g.resize((W, H))])
 SHADE_CHIARO = shade_chiaro()

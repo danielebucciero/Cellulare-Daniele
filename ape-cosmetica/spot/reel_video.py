@@ -98,7 +98,7 @@ REEL = {
 # correzioni video per singolo Reel (luminosità/nitidezza), aggiunte ai filtri di base
 FILTRI = {"wilden-teas": "eq=brightness=-0.07:gamma=0.92:contrast=1.05", "tazza-te": "eq=brightness=0.08:contrast=1.12:saturation=1.10:gamma=1.12,unsharp=7:7:1.6:5:5:0.0"}
 EXTRA_VF = ""
-VELOCITA = {"giro-negozio": 1.6}   # accelera i video (filtro setpts prima del ricampionamento)
+VELOCITA = {"giro-negozio": 1.6, "presentazione-aldo-moro": 1.5}   # accelera i video (filtro setpts prima del ricampionamento)
 PRE_VF = ""
 REEL["giro-negozio"] = [   # video del 13/12: giro nel negozio (IMG_7152, nessuna persona) + scaffali; accelerato 1,6x
     ("IMG_7152.mp4", 0.0, 3.4, "Entra con noi!", "il negozio è pieno di idee regalo"),
@@ -110,7 +110,39 @@ REEL["giro-negozio"] = [   # video del 13/12: giro nel negozio (IMG_7152, nessun
     ("IMG_7156.mov", 0.5, 2.2, "…profumi per la casa…", ""),
     ("IMG_7152.mp4", 45.0, 4.0, "…e tazze da regalare", ""),
 ]
-CHIARO = {"giro-negozio", "dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
+REEL["presentazione-aldo-moro"] = [   # presentazione del negozio di Viale Aldo Moro (IMG_7152 intero + scaffali), accelerato 1,5x
+    ("IMG_7152.mp4", 0.0, 6.0, "Benvenuti in Viale Aldo Moro", "Erboristeria Ape Cosmetica · dal 1980"),
+    ("IMG_7152.mp4", 6.0, 12.0, "Le novità L'Erbolario", "e le confezioni regalo"),
+    ("IMG_7153.mov", 0.3, 2.8, "Le novità L'Erbolario", "e le confezioni regalo"),
+    ("IMG_7152.mp4", 18.0, 7.0, "Tè, tisane e tazze", ""),
+    ("IMG_7152.mp4", 25.0, 5.0, "Confezioni già pronte", "o preparate da noi su misura"),
+    ("IMG_7154.mov", 0.2, 2.0, "Confezioni già pronte", "o preparate da noi su misura"),
+    ("IMG_7152.mp4", 30.0, 8.0, "Cosmesi naturale", ""),
+    ("IMG_7152.mp4", 38.0, 7.0, "Erbe, infusi e teiere", ""),
+    ("IMG_7152.mp4", 45.0, 6.5, "Tazze e profumi per la casa", ""),
+    ("IMG_7155.mov", 0.3, 2.6, "Tazze e profumi per la casa", ""),
+    ("IMG_7156.mov", 0.3, 2.5, "Tazze e profumi per la casa", ""),
+]
+FINALI = {"presentazione-aldo-moro": "aldo-moro"}
+def end_frame_negozio(t):
+    """Finale chiaro con un solo negozio: indirizzo, orari e telefono (Viale Aldo Moro)."""
+    from reel_corto import ds, _lg, WHITE_BG, MINT
+    fr = Image.new("RGB", (W, H), WHITE_BG); d = ImageDraw.Draw(fr)
+    for j, y in enumerate(range(-64, H + 64, 64)):
+        off = 32 if j % 2 else 0
+        for x in range(-64, W + 64, 64): d.ellipse((x + off - 6, y - 6, x + off + 6, y + 6), fill=MINT)
+    d.rounded_rectangle((80, 240, W - 80, 1380), 60, fill=WHITE, outline=GREEN2, width=6)
+    box = Image.new("RGB", (330, 330), WHITE); box.paste(_lg, (15, 15)); fr.paste(box, ((W - 330) // 2, 280))
+    d.text((W // 2, 650), "Ti aspettiamo!", font=ds(116), fill=GREEN2, anchor="ma")
+    d.text((W // 2, 840), "Viale Aldo Moro 215", font=pf(700, 70), fill=GREEN, anchor="ma")
+    d.text((W // 2, 935), "Olbia · tel. 0789 51171", font=it(600, 44), fill=GREEN, anchor="ma")
+    d.text((W // 2, 1050), "lunedì–sabato", font=it(700, 44), fill=GREEN2, anchor="ma")
+    d.text((W // 2, 1115), "9.00–13.15 · 15.30–19.30", font=pf(700, 60), fill=GREEN, anchor="ma")
+    f = it(700, 40); txt = "Erboristeria dal 1980"; w = d.textlength(txt, font=f) + 90
+    d.rounded_rectangle((W / 2 - w / 2, 1230, W / 2 + w / 2, 1306), 38, fill=GREEN2)
+    d.text((W // 2, 1268), txt, font=f, fill=WHITE, anchor="mm")
+    return fr
+CHIARO = {"presentazione-aldo-moro", "giro-negozio", "dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
 
 def testo_chiaro(fr, big, small, pos="basso"):
     """Scheda bianca in basso con scritte verdi; intestazione verde in alto."""
@@ -328,7 +360,8 @@ def main(nome, cartella, out):
                 out_frames[k] = Image.blend(prev[len(prev) - XF + k], out_frames[k], (k + 1) / (XF + 1))
             for im in prev[:-XF]: ff.stdin.write(im.tobytes())
         prev = out_frames
-    endf = [(end_frame_chiaro if chiaro else end_frame)(i / FPS) for i in range(int(FINE * FPS))]
+    if nome in FINALI: endf = [end_frame_negozio(i / FPS) for i in range(int(3.2 * FPS))]
+    else: endf = [(end_frame_chiaro if chiaro else end_frame)(i / FPS) for i in range(int(FINE * FPS))]
     for k in range(XF): endf[k] = Image.blend(prev[len(prev) - XF + k], endf[k], (k + 1) / (XF + 1))
     for im in prev[:-XF] + endf: ff.stdin.write(im.tobytes())
     ff.stdin.close(); ff.wait()

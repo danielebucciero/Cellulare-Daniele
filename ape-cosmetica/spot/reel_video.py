@@ -111,8 +111,9 @@ REEL["giro-negozio"] = [   # video del 13/12: giro nel negozio (IMG_7152, nessun
     ("IMG_7152.mp4", 45.0, 4.0, "…e tazze da regalare", ""),
 ]
 REEL["presentazione-aldo-moro"] = [   # presentazione del negozio di Viale Aldo Moro (IMG_7152 intero + scaffali), accelerato 1,5x
-    ("IMG_7152.mp4", 0.0, 6.0, "Benvenuti in Viale Aldo Moro", "Erboristeria Ape Cosmetica · dal 1980"),
-    ("IMG_7152.mp4", 6.0, 12.0, "Le novità L'Erbolario", "e le confezioni regalo"),
+    # ingresso, bancone e interno a velocità normale (richiesta del 13/12), poi gli scaffali accelerati
+    ("IMG_7152.mp4", 0.0, 7.5, "Benvenuti in Viale Aldo Moro", "Erboristeria Ape Cosmetica · dal 1980", "basso", 1.0),
+    ("IMG_7152.mp4", 7.5, 10.5, "Le novità L'Erbolario", "e le confezioni regalo"),
     ("IMG_7153.mov", 0.3, 2.8, "Le novità L'Erbolario", "e le confezioni regalo"),
     ("IMG_7152.mp4", 18.0, 7.0, "Tè, tisane e tazze", ""),
     ("IMG_7152.mp4", 25.0, 5.0, "Confezioni già pronte", "o preparate da noi su misura"),
@@ -350,6 +351,8 @@ def main(nome, cartella, out):
     prev = None; first = True; XF = 6; chiaro = nome in CHIARO
     for f, ss, du, big, small, *opz in REEL[nome]:
         pos = opz[0] if opz else "basso"
+        vel = opz[1] if len(opz) > 1 else VELOCITA.get(nome)
+        PRE_VF = f"setpts=PTS/{vel}," if vel and vel != 1.0 else ""
         frames = spezzone(os.path.join(cartella, f), ss, du)
         out_frames = []
         for im in frames:

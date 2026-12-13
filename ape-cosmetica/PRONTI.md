@@ -4,7 +4,7 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
-**data da decidere · presentazione Viale Aldo Moro (44 s)**
+**data da decidere · presentazione Viale Aldo Moro (36 s)**
 [Video](campagne/2026-12-presentazione-aldo-moro/Presentazione_Viale_Aldo_Moro.mp4) · [Copertina](campagne/2026-12-presentazione-aldo-moro/Presentazione_Viale_Aldo_Moro_copertina.jpg)
 > Benvenuti nella nostra erboristeria di Viale Aldo Moro 215 a Olbia 🌿 Novità e confezioni regalo L'Erbolario, tè, tisane e tazze, cosmesi naturale, erbe e infusi, profumi per la casa. Erboristeria dal 1980: ti aspettiamo dal lunedì al sabato, 9.00–13.15 e 15.30–19.30. 📍 Viale Aldo Moro 215 · tel. 0789 51171
 > #olbia #erboristeria #apecosmetica #lerbolario #regalidinatale

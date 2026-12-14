@@ -71,7 +71,7 @@ REEL = {
         ("IMG_7140.mov", 3.7, 2.2, "Aprila e scegli…", ""),
     ],
     "tisana-collection": [   # 14/12: Tisana Collection Neavita (tratti senza dita)
-        ("IMG_7141.mov", 0.0, 0.9, "Tisana Collection Neavita", "20 tisane e infusi bio"),
+        ("IMG_7141.mov", 0.0, 0.55, "Tisana Collection Neavita", "20 tisane e infusi bio", "basso", 0.3),   # rallentato (15/12: inizio troppo veloce)
         ("IMG_7141.mov", 3.5, 3.4, "Tisana Collection Neavita", "20 tisane e infusi bio"),
     ],
     "tazza-te": [

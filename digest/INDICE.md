@@ -1,6 +1,7 @@
 # Indice dei digest
 
 <!-- Le nuove righe vanno aggiunte in cima, sotto questo commento -->
+- [2026-12-15](2026/2026-12-15.md) — 3 novità: 5% rinnovi senza una tantum, msg INPS 4123 DL 185/CIGS, accordo interconfederale da confermare
 - [2026-12-14](2026/2026-12-14.md) — 4 novità: firma accordo interconfederale (prevista oggi); Manovra in Aula il 18/12; INPS circ. 121 contributi volontari congedi; Cassazione chat privata
 - [2026-12-11](2026/2026-12-11.md) — 2 novità: INPS circ. 120/2026 figurativi maternità/paternità fuori rapporto; INPS msg 4111/2026 assegno di invalidità e lavoro
 - [2026-12-10](2026/2026-12-10.md) — 2 novità: CCNL Studi professionali parte normativa (maternità al 100%, comporto); INPS circ. 120/2026

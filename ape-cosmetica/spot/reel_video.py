@@ -75,6 +75,11 @@ REEL = {
         ("FOTO:2026-12-confezioni-22/pistacchio-lontano.jpg", 0, 3.0, "Pistacchio", "bagnoschiuma e crema corpo", "alto!"),
         ("FOTO:2026-12-confezioni-22/fico-lontano.jpg", 0, 3.0, "Fico", "bagnocrema e crema corpo", "alto!"),
     ],
+    "tazze-yogi": [   # tazza + Yogi Tea (prezzi dai cartellini), foto del 16/12; prezzo nel primo secondo
+        ("FOTO:2026-12-tazze-yogi/entusiasmo-lontano.jpg", 0, 3.0, "Tazza e tisana a 24,90 €", "Yogi Tea Entusiasmo ed Allegria", "alto!"),
+        ("FOTO:2026-12-tazze-yogi/matcha-lontano.jpg", 0, 2.8, "Matcha al Limone", "tazza Erbamea e Yogi Tea · 24,90 €", "alto!"),
+        ("FOTO:2026-12-tazze-yogi/felicita-lontano.jpg", 0, 2.8, "Tisaniera, Yogi Tea e gommose", "al miele · 24,00 €", "alto!"),
+    ],
     "tisana-collection": [   # 14/12: Tisana Collection Neavita (tratti senza dita)
         ("IMG_7141.mov", 0.0, 0.55, "Tisana Collection Neavita", "20 tisane e infusi bio", "basso", 0.3),   # rallentato (15/12: inizio troppo veloce)
         ("IMG_7141.mov", 3.5, 3.4, "Tisana Collection Neavita", "20 tisane e infusi bio"),
@@ -147,7 +152,7 @@ def end_frame_negozio(t):
     d.rounded_rectangle((W / 2 - w / 2, 1230, W / 2 + w / 2, 1306), 38, fill=GREEN2)
     d.text((W // 2, 1268), txt, font=f, fill=WHITE, anchor="mm")
     return fr
-CHIARO = {"confezioni-22", "presentazione-aldo-moro", "giro-negozio", "dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
+CHIARO = {"tazze-yogi", "confezioni-22", "presentazione-aldo-moro", "giro-negozio", "dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
 
 # Regola del 13/12: la scritta non deve coprire il prodotto. Per ogni spezzone si sceglie in automatico la fascia
 # (alta o bassa, sempre dentro l'area sicura 150–1600 px) dove l'immagine ha meno dettagli, cioè meno prodotto.

@@ -4,6 +4,11 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
+**data da decidere · tazze-yogi**
+[Video](campagne/2026-12-tazze-yogi/tazze-yogi.mp4) · [Copertina](campagne/2026-12-tazze-yogi/tazze-yogi_copertina.jpg)
+> Tazza e tisana da regalare ☕ Confezioni con tazza Erbamea e Yogi Tea a 24,90 €, oppure tisaniera, Yogi Tea Felicità e gommose al miele a 24,00 €. Già pronte da mettere sotto l'albero. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Quale tazza ti piace di più? 🎁
+> #olbia #erboristeria #yogitea #tisane #regalidinatale
+
 **mer 16/12 · confezioni-22**
 [Video](campagne/2026-12-confezioni-22/16-12_confezioni-22.mp4) · [Copertina](campagne/2026-12-confezioni-22/16-12_confezioni-22_copertina.jpg)
 > Idee regalo a 22,90 € 🎁 Le nostre confezioni L'Erbolario: Cocco, Pistacchio e Fico, ognuna con bagnoschiuma o bagnocrema e crema corpo, già pronte da regalare. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Quale profumo scegli? 🎄

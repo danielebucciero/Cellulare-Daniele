@@ -4,7 +4,7 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
-**data da decidere · tazze-yogi**
+**gio 17/12 · tazze-yogi**
 [Video](campagne/2026-12-tazze-yogi/tazze-yogi.mp4) · [Copertina](campagne/2026-12-tazze-yogi/tazze-yogi_copertina.jpg)
 > Tazza e tisana da regalare ☕ Confezioni con tazza Erbamea e Yogi Tea a 24,90 €, oppure tisaniera, Yogi Tea Felicità e gommose al miele a 24,00 €. Già pronte da mettere sotto l'albero. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Quale tazza ti piace di più? 🎁
 > #olbia #erboristeria #yogitea #tisane #regalidinatale
@@ -39,7 +39,7 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 > Il profumo del Giglio 🤍 Beauty Set Purezza e Candore L'Erbolario, pronti da mettere sotto l'albero. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Purezza o Candore? 🎁
 > #olbia #erboristeria #lerbolario #giglio #regalidinatale
 
-**gio 17/12 · dattero-box**
+**mar 22/12 · dattero-box**
 [Video](campagne/2026-12-settimana-13-18/17-12_dattero-box.mp4) · [Copertina](campagne/2026-12-settimana-13-18/17-12_dattero-box_copertina.jpg)
 > Nettare di Dattero 🌴 Beauty Box Foglie di Palma e Oasi nel Deserto L'Erbolario, nelle loro scatole da regalo. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Quale preferisci? 🎁
 > #olbia #erboristeria #lerbolario #nettarediDattero #regalidinatale

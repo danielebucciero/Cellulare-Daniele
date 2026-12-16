@@ -4,6 +4,7 @@
 > il testo da copiare e le domande indispensabili. Non spiegare cosa hai fatto, a meno che lo chieda.
 > Ogni Reel o post pronto va aggiunto in cima a **`PRONTI.md`** (link al file + testo); quando è inviato si sposta in "Già inviati".
 > Il video del giorno e il testo vanno inviati al titolare **entro le 18:00** (promemoria alle 18:00 ora italiana).
+> Dai dati del 16/12: primo secondo con il prodotto più bello o il prezzo e la scritta subito; Reel di 7–12 s; una domanda nel testo. Sponsorizzata della presentazione: per ora no, si valuta più avanti.
 
 Promemoria per le sessioni future di Claude: leggi questa scheda e le campagne in `campagne/`
 prima di preparare spot, post o testi per l'erboristeria.

@@ -70,6 +70,11 @@ REEL = {
         ("FOTO:2026-12-settimana/wilden-teas-chiusa-scura.png", 0, 2.4, "Wilden Teas Neavita", "infusi e tisane bio nella latta regalo"),
         ("IMG_7140.mov", 3.7, 2.2, "Aprila e scegli…", ""),
     ],
+    "confezioni-22": [   # 16/12: confezioni L'Erbolario a 22,90 € (prezzo dal cartellino), scritta in alto per lasciare libero il cartellino
+        ("FOTO:2026-12-confezioni-22/cocco-lontano.jpg", 0, 3.2, "Idee regalo a 22,90 €", "Cocco · bagnocrema e crema corpo", "alto!"),
+        ("FOTO:2026-12-confezioni-22/pistacchio-lontano.jpg", 0, 3.0, "Pistacchio", "bagnoschiuma e crema corpo", "alto!"),
+        ("FOTO:2026-12-confezioni-22/fico-lontano.jpg", 0, 3.0, "Fico", "bagnocrema e crema corpo", "alto!"),
+    ],
     "tisana-collection": [   # 14/12: Tisana Collection Neavita (tratti senza dita)
         ("IMG_7141.mov", 0.0, 0.55, "Tisana Collection Neavita", "20 tisane e infusi bio", "basso", 0.3),   # rallentato (15/12: inizio troppo veloce)
         ("IMG_7141.mov", 3.5, 3.4, "Tisana Collection Neavita", "20 tisane e infusi bio"),
@@ -142,7 +147,7 @@ def end_frame_negozio(t):
     d.rounded_rectangle((W / 2 - w / 2, 1230, W / 2 + w / 2, 1306), 38, fill=GREEN2)
     d.text((W // 2, 1268), txt, font=f, fill=WHITE, anchor="mm")
     return fr
-CHIARO = {"presentazione-aldo-moro", "giro-negozio", "dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
+CHIARO = {"confezioni-22", "presentazione-aldo-moro", "giro-negozio", "dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
 
 # Regola del 13/12: la scritta non deve coprire il prodotto. Per ogni spezzone si sceglie in automatico la fascia
 # (alta o bassa, sempre dentro l'area sicura 150–1600 px) dove l'immagine ha meno dettagli, cioè meno prodotto.
@@ -370,7 +375,9 @@ def main(nome, cartella, out):
         vel = opz[1] if len(opz) > 1 else VELOCITA.get(nome)
         PRE_VF = f"setpts=PTS/{vel}," if vel and vel != 1.0 else ""
         frames = spezzone(os.path.join(cartella, f), ss, du)
-        if chiaro and "SCELTA2:" not in f:
+        if isinstance(pos, str) and pos.endswith("!"):
+            pos = pos[:-1]   # posizione fissa scelta a mano (es. per lasciare libero il cartellino del prezzo)
+        elif chiaro and "SCELTA2:" not in f:
             pos = fascia_libera(frames, ALTEZZA_SCHEDA[bool(small)])
         out_frames = []
         for im in frames:

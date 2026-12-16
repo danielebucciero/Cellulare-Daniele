@@ -38,11 +38,12 @@ Pubblicare come Reel su Instagram attivando "Condividi su Facebook".
 | dom 13/12 | 18:00 | Reel **wilden-teas** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
 | lun 14/12 | 18:00 | Reel **tisana-collection** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
 | mar 15/12 | 18:00 | **Presentazione del negozio di Viale Aldo Moro** (36 s, stile chiaro) al posto di tazza-te (Tea & Tales esaurita) | inviato il 15/12 |
-| mer 16/12 | 18:00 | Reel **giglio-set** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| mer 16/12 | 18:00 | Reel **confezioni a 22,90 €** (Cocco, Pistacchio, Fico; foto del 16/12, stile chiaro, `2026-12-confezioni-22/`) | inviato il 16/12 |
 | gio 17/12 | 18:00 | Reel **dattero-box** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
 | ven 18/12 | 18:00 | Reel **crema-mani** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
 | sab 19/12 | 18:00 | Reel **miele-tisane** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
 | dom 20/12 | 18:00 | Reel **giro nel negozio** (video del 13/12, accelerato, stile chiaro, 14,2 s) | inviato il 13/12 |
+| lun 21/12 | 18:00 | Reel **giglio-set** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
 
 ---
 

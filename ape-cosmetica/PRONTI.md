@@ -4,6 +4,11 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
+**mer 16/12 · confezioni-22**
+[Video](campagne/2026-12-confezioni-22/16-12_confezioni-22.mp4) · [Copertina](campagne/2026-12-confezioni-22/16-12_confezioni-22_copertina.jpg)
+> Idee regalo a 22,90 € 🎁 Le nostre confezioni L'Erbolario: Cocco, Pistacchio e Fico, ognuna con bagnoschiuma o bagnocrema e crema corpo, già pronte da regalare. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Quale profumo scegli? 🎄
+> #olbia #erboristeria #lerbolario #confezioniregalo #regalidinatale
+
 **mar 15/12 · presentazione Viale Aldo Moro (36 s)**
 [Video](campagne/2026-12-presentazione-aldo-moro/Presentazione_Viale_Aldo_Moro.mp4) · [Copertina](campagne/2026-12-presentazione-aldo-moro/Presentazione_Viale_Aldo_Moro_copertina.jpg)
 > Benvenuti nella nostra erboristeria di Viale Aldo Moro 215 a Olbia 🌿 Novità e confezioni regalo L'Erbolario, tè, tisane e tazze, cosmesi naturale, erbe e infusi, profumi per la casa. Erboristeria dal 1980: ti aspettiamo dal lunedì al sabato, 9.00–13.15 e 15.30–19.30. 📍 Viale Aldo Moro 215 · tel. 0789 51171
@@ -24,7 +29,7 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 > Tazza e tè da regalare ☕ La scatola Tea & Tales Neavita con la latta Bosco Incantato. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Tè o tisana? 🎁
 > #olbia #erboristeria #neavita #te #regalidinatale
 
-**mer 16/12 · giglio-set**
+**lun 21/12 · giglio-set**
 [Video](campagne/2026-12-settimana-13-18/16-12_giglio-set.mp4) · [Copertina](campagne/2026-12-settimana-13-18/16-12_giglio-set_copertina.jpg)
 > Il profumo del Giglio 🤍 Beauty Set Purezza e Candore L'Erbolario, pronti da mettere sotto l'albero. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Purezza o Candore? 🎁
 > #olbia #erboristeria #lerbolario #giglio #regalidinatale

@@ -80,6 +80,17 @@ REEL = {
         ("FOTO:2026-12-tazze-yogi/matcha-lontano.jpg", 0, 2.8, "Matcha al Limone", "tazza Erbamea e Yogi Tea · 24,90 €", "alto!"),
         ("FOTO:2026-12-tazze-yogi/felicita-lontano.jpg", 0, 2.8, "Tisaniera, Yogi Tea e gommose", "al miele · 24,00 €", "alto!"),
     ],
+    "presentazione-corso-umberto": [   # 17/12: il negozio di Corso Umberto (vetrina, interno, scaffali); ~22 s
+        ("IMG_7209.mov", 0.0, 3.6, "Benvenuti in Corso Umberto", "nel centro di Olbia"),
+        ("IMG_7210.mov", 0.3, 3.0, "Entra con noi!", "tante idee per i tuoi regali"),
+        ("IMG_7211.mov", 0.0, 2.6, "Entra con noi!", "tante idee per i tuoi regali"),
+        ("FOTO:2026-12-corso-umberto/novita-erbolario.jpg", 0, 2.0, "Novità L'Erbolario", "confezioni già pronte"),
+        ("FOTO:2026-12-corso-umberto/tisane-tazze-yogi.jpg", 0, 2.0, "Tè, tisane e tazze", ""),
+        ("FOTO:2026-12-corso-umberto/neavita-teiere.jpg", 0, 1.8, "Teiere e tisaniere", ""),
+        ("FOTO:2026-12-corso-umberto/fragranze-candele.jpg", 0, 1.8, "Profumi per la casa", "fragranze e candele"),
+        ("FOTO:2026-12-corso-umberto/diffusori.jpg", 0, 1.8, "Diffusori e Palo Santo", ""),
+        ("FOTO:2026-12-corso-umberto/crema-mani-torre.jpg", 0, 1.8, "Crema mani da 12,90 €", "con stick labbra 19,80 €"),
+    ],
     "tisana-collection": [   # 14/12: Tisana Collection Neavita (tratti senza dita)
         ("IMG_7141.mov", 0.0, 0.55, "Tisana Collection Neavita", "20 tisane e infusi bio", "basso", 0.3),   # rallentato (15/12: inizio troppo veloce)
         ("IMG_7141.mov", 3.5, 3.4, "Tisana Collection Neavita", "20 tisane e infusi bio"),
@@ -133,8 +144,13 @@ REEL["presentazione-aldo-moro"] = [   # presentazione del negozio di Viale Aldo 
     ("IMG_7152.mp4", 45.8, 5.7, "Tazze e profumi per la casa", ""),
     ("IMG_7155.mov", 0.3, 2.6, "Tazze e profumi per la casa", ""),
 ]
-FINALI = {"presentazione-aldo-moro": "aldo-moro"}
-def end_frame_negozio(t):
+FINALI = {"presentazione-aldo-moro": "aldo-moro", "presentazione-corso-umberto": "corso-umberto"}
+NEGOZI = {
+    "aldo-moro": ("Viale Aldo Moro 215", "Olbia · tel. 0789 51171", "lunedì–sabato", "9.00–13.15 · 15.30–19.30", "Erboristeria dal 1980"),
+    # orario di dicembre letto sul cartello in vetrina (foto del 17/12)
+    "corso-umberto": ("Corso Umberto 153", "Olbia · tel. 0789 25121", "a dicembre", "9.00–13.15 · 15.30–20.00", "aperti anche domenica 20"),
+}
+def end_frame_negozio(t, negozio="aldo-moro"):
     """Finale chiaro con un solo negozio: indirizzo, orari e telefono (Viale Aldo Moro)."""
     from reel_corto import ds, _lg, WHITE_BG, MINT
     fr = Image.new("RGB", (W, H), WHITE_BG); d = ImageDraw.Draw(fr)
@@ -144,15 +160,16 @@ def end_frame_negozio(t):
     d.rounded_rectangle((80, 240, W - 80, 1380), 60, fill=WHITE, outline=GREEN2, width=6)
     box = Image.new("RGB", (330, 330), WHITE); box.paste(_lg, (15, 15)); fr.paste(box, ((W - 330) // 2, 280))
     d.text((W // 2, 650), "Ti aspettiamo!", font=ds(116), fill=GREEN2, anchor="ma")
-    d.text((W // 2, 840), "Viale Aldo Moro 215", font=pf(700, 70), fill=GREEN, anchor="ma")
-    d.text((W // 2, 935), "Olbia · tel. 0789 51171", font=it(600, 44), fill=GREEN, anchor="ma")
-    d.text((W // 2, 1050), "lunedì–sabato", font=it(700, 44), fill=GREEN2, anchor="ma")
-    d.text((W // 2, 1115), "9.00–13.15 · 15.30–19.30", font=pf(700, 60), fill=GREEN, anchor="ma")
-    f = it(700, 40); txt = "Erboristeria dal 1980"; w = d.textlength(txt, font=f) + 90
+    ind, tel, giorni, ore, txt = NEGOZI[negozio]
+    d.text((W // 2, 840), ind, font=pf(700, 70), fill=GREEN, anchor="ma")
+    d.text((W // 2, 935), tel, font=it(600, 44), fill=GREEN, anchor="ma")
+    d.text((W // 2, 1050), giorni, font=it(700, 44), fill=GREEN2, anchor="ma")
+    d.text((W // 2, 1115), ore, font=pf(700, 60), fill=GREEN, anchor="ma")
+    f = it(700, 40); w = d.textlength(txt, font=f) + 90
     d.rounded_rectangle((W / 2 - w / 2, 1230, W / 2 + w / 2, 1306), 38, fill=GREEN2)
     d.text((W // 2, 1268), txt, font=f, fill=WHITE, anchor="mm")
     return fr
-CHIARO = {"tazze-yogi", "confezioni-22", "presentazione-aldo-moro", "giro-negozio", "dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
+CHIARO = {"presentazione-corso-umberto", "tazze-yogi", "confezioni-22", "presentazione-aldo-moro", "giro-negozio", "dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
 
 # Regola del 13/12: la scritta non deve coprire il prodotto. Per ogni spezzone si sceglie in automatico la fascia
 # (alta o bassa, sempre dentro l'area sicura 150–1600 px) dove l'immagine ha meno dettagli, cioè meno prodotto.
@@ -397,7 +414,7 @@ def main(nome, cartella, out):
                 out_frames[k] = Image.blend(prev[len(prev) - XF + k], out_frames[k], (k + 1) / (XF + 1))
             for im in prev[:-XF]: ff.stdin.write(im.tobytes())
         prev = out_frames
-    if nome in FINALI: endf = [end_frame_negozio(i / FPS) for i in range(int(3.2 * FPS))]
+    if nome in FINALI: endf = [end_frame_negozio(i / FPS, FINALI[nome]) for i in range(int(3.2 * FPS))]
     else: endf = [(end_frame_chiaro if chiaro else end_frame)(i / FPS) for i in range(int(FINE * FPS))]
     for k in range(XF): endf[k] = Image.blend(prev[len(prev) - XF + k], endf[k], (k + 1) / (XF + 1))
     for im in prev[:-XF] + endf: ff.stdin.write(im.tobytes())

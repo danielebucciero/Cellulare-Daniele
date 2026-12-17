@@ -4,7 +4,7 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
-**data da decidere · presentazione Corso Umberto (34 s)**
+**dom 20/12 · presentazione Corso Umberto (34 s)**
 [Video](campagne/2026-12-presentazione-corso-umberto/Presentazione_Corso_Umberto.mp4) · [Copertina](campagne/2026-12-presentazione-corso-umberto/Presentazione_Corso_Umberto_copertina.jpg)
 > Benvenuti nella nostra erboristeria di Corso Umberto 153, nel centro di Olbia 🌿 Novità e confezioni regalo L'Erbolario, profumi, set e cofanetti, crema mani, tè, tisane e tazze, teiere, profumi per la casa e diffusori. Erboristeria dal 1980. A dicembre siamo aperti dalle 9.00 alle 13.15 e dalle 15.30 alle 20.00, anche domenica 20. 📍 Corso Umberto 153 · tel. 0789 25121. Cosa ti manca ancora da regalare? 🎁
 > #olbia #erboristeria #apecosmetica #lerbolario #regalidinatale
@@ -59,9 +59,9 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 > Confezioni golose 🍯 Infusi, miele di Sardegna e caramelle nelle confezioni regalo preparate da noi. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Domani siamo aperti in Corso Umberto! Miele o tisana? 🎁
 > #olbia #erboristeria #mieledisardegna #tisane #regalidinatale
 
-**dom 20/12 · giro-negozio**
+**mer 23/12 · giro-negozio**
 [Video](campagne/2026-12-giro-negozio/20-12_giro-negozio.mp4) · [Copertina](campagne/2026-12-giro-negozio/20-12_giro-negozio_copertina.jpg)
-> Entra con noi! 🎄 Tisane, tè e miele, cosmesi L'Erbolario, confezioni regalo, profumi per la casa e tazze: il nostro negozio di Viale Aldo Moro 215 è pieno di idee per i tuoi regali. Oggi, domenica, ti aspettiamo in Corso Umberto 153 a Olbia (10–13 e 16–19.30). Tu cosa cerchi ancora? 🎁
+> Entra con noi! 🎄 Tisane, tè e miele, cosmesi L'Erbolario, confezioni regalo, profumi per la casa e tazze: il nostro negozio di Viale Aldo Moro 215 è pieno di idee per i tuoi regali. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Tu cosa cerchi ancora? 🎁
 > #olbia #erboristeria #ideeregalo #natale2026 #regalidinatale
 
 **sab 12/12 · Reel Idee regalo sotto l'albero**

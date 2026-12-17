@@ -42,9 +42,10 @@ Pubblicare come Reel su Instagram attivando "Condividi su Facebook".
 | gio 17/12 | 18:00 | Reel **tazze e Yogi Tea** (24,90 € e 24,00 €; foto del 16/12, stile chiaro, `2026-12-tazze-yogi/`) | inviato il 16/12 |
 | ven 18/12 | 18:00 | Reel **crema-mani** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
 | sab 19/12 | 18:00 | Reel **miele-tisane** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
-| dom 20/12 | 18:00 | Reel **giro nel negozio** (video del 13/12, accelerato, stile chiaro, 14,2 s) | inviato il 13/12 |
+| dom 20/12 | 18:00 | **Presentazione del negozio di Corso Umberto** (34 s, stile chiaro, luce calda, `2026-12-presentazione-corso-umberto/`) | inviato il 17/12 |
 | lun 21/12 | 18:00 | Reel **giglio-set** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
 | mar 22/12 | 18:00 | Reel **dattero-box** (video del 12/12, stile chiaro, `2026-12-settimana-13-18/`) | inviato il 12/12 |
+| mer 23/12 | 18:00 | Reel **giro nel negozio** (video del 13/12, accelerato, stile chiaro, 14,2 s) | inviato il 13/12 |
 
 ---
 

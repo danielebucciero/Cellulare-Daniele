@@ -1,6 +1,7 @@
 # Indice dei digest
 
 <!-- Le nuove righe vanno aggiunte in cima, sotto questo commento -->
+- [2026-12-17](2026/2026-12-17.md) — 2 novità: firmato accordo interconfederale di San Martino, Manovra: Quota 64 e Aula il 20/12
 - [2026-12-16](2026/2026-12-16.md) — 2 novità: emendamenti per fringe benefit stabili (proposte), accordo interconfederale ancora da confermare
 - [2026-12-15](2026/2026-12-15.md) — 3 novità: 5% rinnovi senza una tantum, msg INPS 4123 DL 185/CIGS, accordo interconfederale da confermare
 - [2026-12-14](2026/2026-12-14.md) — 4 novità: firma accordo interconfederale (prevista oggi); Manovra in Aula il 18/12; INPS circ. 121 contributi volontari congedi; Cassazione chat privata

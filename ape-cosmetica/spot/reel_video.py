@@ -178,6 +178,13 @@ CHIARO = {"presentazione-corso-umberto", "tazze-yogi", "confezioni-22", "present
 # (alta o bassa, sempre dentro l'area sicura 150–1600 px) dove l'immagine ha meno dettagli, cioè meno prodotto.
 ALTEZZA_SCHEDA = {False: 145, True: 225}
 FASCE = (150, 1375)   # in basso la scheda finisce al massimo a 1600 px
+CALDO = {"presentazione-corso-umberto": (1.10, 1.03, 0.86)}   # 17/12: luce più calda (le luci del negozio sono fredde)
+def luce_calda(im, k=None):
+    """Toni più caldi: più rosso, meno blu."""
+    r, g, b = im.convert("RGB").split()
+    kr, kg, kb = k or (1.10, 1.03, 0.86)
+    return Image.merge("RGB", (r.point(lambda v: min(255, int(v * kr))), g.point(lambda v: min(255, int(v * kg))), b.point(lambda v: int(v * kb))))
+
 def fascia_libera(frames, hh):
     import numpy as np
     best, val = FASCE[0], None
@@ -400,6 +407,7 @@ def main(nome, cartella, out):
         vel = opz[1] if len(opz) > 1 else VELOCITA.get(nome)
         PRE_VF = f"setpts=PTS/{vel}," if vel and vel != 1.0 else ""
         frames = spezzone(os.path.join(cartella, f), ss, du)
+        if nome in CALDO: frames = [luce_calda(im) for im in frames]
         if isinstance(pos, str) and pos.endswith("!"):
             pos = pos[:-1]   # posizione fissa scelta a mano (es. per lasciare libero il cartellino del prezzo)
         elif chiaro and "SCELTA2:" not in f:

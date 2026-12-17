@@ -4,9 +4,9 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
-**data da decidere · presentazione Corso Umberto (22 s)**
+**data da decidere · presentazione Corso Umberto (36 s)**
 [Video](campagne/2026-12-presentazione-corso-umberto/Presentazione_Corso_Umberto.mp4) · [Copertina](campagne/2026-12-presentazione-corso-umberto/Presentazione_Corso_Umberto_copertina.jpg)
-> Benvenuti in Corso Umberto 153, nel centro di Olbia ✨ Novità e confezioni regalo L'Erbolario, tè, tisane e tazze, teiere, profumi per la casa, diffusori e tante idee per i tuoi regali. A dicembre siamo aperti dalle 9.00 alle 13.15 e dalle 15.30 alle 20.00, anche domenica 20. 📍 Corso Umberto 153 · tel. 0789 25121. Cosa ti manca ancora da regalare? 🎁
+> Benvenuti nella nostra erboristeria di Corso Umberto 153, nel centro di Olbia 🌿 Novità e confezioni regalo L'Erbolario, profumi, set e cofanetti, crema mani, tè, tisane e tazze, teiere, profumi per la casa e diffusori. Erboristeria dal 1980. A dicembre siamo aperti dalle 9.00 alle 13.15 e dalle 15.30 alle 20.00, anche domenica 20. 📍 Corso Umberto 153 · tel. 0789 25121. Cosa ti manca ancora da regalare? 🎁
 > #olbia #erboristeria #apecosmetica #lerbolario #regalidinatale
 
 **gio 17/12 · tazze-yogi**

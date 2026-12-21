@@ -95,6 +95,13 @@ REEL = {
         ("FOTO:2026-12-corso-umberto/fragranze-candele.jpg", 0, 2.0, "Profumi per la casa", "fragranze e candele"),
         ("FOTO:2026-12-corso-umberto/diffusori.jpg", 0, 2.0, "Diffusori e Palo Santo", ""),
     ],
+    "sinfonia-profumi": [   # 21/12: Sinfonia di Profumi L'Erbolario, edizione limitata, 39,90 € (cartellino)
+        ("IMG_7228.mov", 0.0, 2.2, "Ogni giorno un profumo diverso", "Sinfonia di Profumi · 39,90 €", "alto!"),
+        ("IMG_7229.mov", 0.2, 1.9, "4 profumi da 10 ml", "nella scatola in latta"),
+        ("IMG_7232.mov", 0.0, 2.2, "Note Fruttate", "Pistacchio, Amarena, Cocco e Fico", "alto!"),
+        ("IMG_7234.mov", 0.5, 2.0, "Fiorite, Agrumate o Legnose", "edizione limitata L'Erbolario"),
+        ("IMG_7231.mov", 0.3, 2.1, "Il regalo per chi", "non sa quale profumo scegliere"),
+    ],
     "tisana-collection": [   # 14/12: Tisana Collection Neavita (tratti senza dita)
         ("IMG_7141.mov", 0.0, 0.55, "Tisana Collection Neavita", "20 tisane e infusi bio", "basso", 0.3),   # rallentato (15/12: inizio troppo veloce)
         ("IMG_7141.mov", 3.5, 3.4, "Tisana Collection Neavita", "20 tisane e infusi bio"),
@@ -173,7 +180,7 @@ def end_frame_negozio(t, negozio="aldo-moro"):
     d.rounded_rectangle((W / 2 - w / 2, 1230, W / 2 + w / 2, 1306), 38, fill=GREEN2)
     d.text((W // 2, 1268), txt, font=f, fill=WHITE, anchor="mm")
     return fr
-CHIARO = {"presentazione-corso-umberto", "tazze-yogi", "confezioni-22", "presentazione-aldo-moro", "giro-negozio", "dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
+CHIARO = {"sinfonia-profumi", "presentazione-corso-umberto", "tazze-yogi", "confezioni-22", "presentazione-aldo-moro", "giro-negozio", "dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
 
 # Regola del 13/12: la scritta non deve coprire il prodotto. Per ogni spezzone si sceglie in automatico la fascia
 # (alta o bassa, sempre dentro l'area sicura 150–1600 px) dove l'immagine ha meno dettagli, cioè meno prodotto.

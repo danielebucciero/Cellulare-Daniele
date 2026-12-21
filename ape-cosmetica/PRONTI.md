@@ -4,6 +4,11 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
+**lun 21/12 · sinfonia-profumi**
+[Video](campagne/2026-12-sinfonia-profumi/21-12_sinfonia-profumi.mp4) · [Copertina](campagne/2026-12-sinfonia-profumi/21-12_sinfonia-profumi_copertina.jpg)
+> Ogni giorno un profumo diverso ✨ Sinfonia di Profumi L'Erbolario, edizione limitata: 4 profumi da 10 ml nella scatola in latta, a 39,90 €. Scegli tra Note Fiorite, Fruttate, Agrumate e Aromatiche o Legnose. Il regalo perfetto per chi non sa quale profumo scegliere! Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Quale collezione regaleresti? 🎁
+> #olbia #erboristeria #lerbolario #profumi #regalidinatale
+
 **dom 20/12 · presentazione Corso Umberto (34 s)**
 [Video](campagne/2026-12-presentazione-corso-umberto/Presentazione_Corso_Umberto.mp4) · [Copertina](campagne/2026-12-presentazione-corso-umberto/Presentazione_Corso_Umberto_copertina.jpg)
 > Benvenuti nella nostra erboristeria di Corso Umberto 153, nel centro di Olbia 🌿 Novità e confezioni regalo L'Erbolario, profumi, set e cofanetti, crema mani, tè, tisane e tazze, teiere, profumi per la casa e diffusori. Erboristeria dal 1980. A dicembre siamo aperti dalle 9.00 alle 13.15 e dalle 15.30 alle 20.00, anche domenica 20. 📍 Corso Umberto 153 · tel. 0789 25121. Cosa ti manca ancora da regalare? 🎁
@@ -39,7 +44,7 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 > Tazza e tè da regalare ☕ La scatola Tea & Tales Neavita con la latta Bosco Incantato. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Tè o tisana? 🎁
 > #olbia #erboristeria #neavita #te #regalidinatale
 
-**lun 21/12 · giglio-set**
+**gio 24/12 · giglio-set**
 [Video](campagne/2026-12-settimana-13-18/16-12_giglio-set.mp4) · [Copertina](campagne/2026-12-settimana-13-18/16-12_giglio-set_copertina.jpg)
 > Il profumo del Giglio 🤍 Beauty Set Purezza e Candore L'Erbolario, pronti da mettere sotto l'albero. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Purezza o Candore? 🎁
 > #olbia #erboristeria #lerbolario #giglio #regalidinatale

@@ -4,6 +4,11 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
+**lun 21/12 · post orario continuato Corso Umberto (2 foto)**
+[Foto 1](campagne/2026-12-orario-continuato/1_vetrina.jpg) · [Foto 2](campagne/2026-12-orario-continuato/2_interno.jpg)
+> Orario continuato in Corso Umberto! 🎄 Dal 21 al 24 dicembre siamo aperti dalle 9.00 alle 20.00, senza pausa pranzo: passa quando vuoi per gli ultimi regali. 📍 Corso Umberto 153, Olbia · tel. 0789 25121. Cosa ti manca ancora da regalare? 🎁
+> #olbia #erboristeria #apecosmetica #regalidinatale #orariocontinuato
+
 **lun 21/12 · sinfonia-profumi**
 [Video](campagne/2026-12-sinfonia-profumi/21-12_sinfonia-profumi.mp4) · [Copertina](campagne/2026-12-sinfonia-profumi/21-12_sinfonia-profumi_copertina.jpg)
 > Ogni giorno un profumo diverso ✨ Sinfonia di Profumi L'Erbolario, edizione limitata: 4 profumi da 10 ml nella scatola in latta, a 39,90 €. Scegli tra Note Fiorite, Fruttate, Agrumate e Aromatiche o Legnose. Il regalo perfetto per chi non sa quale profumo scegliere! Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Quale collezione regaleresti? 🎁

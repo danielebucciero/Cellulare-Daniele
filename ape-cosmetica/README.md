@@ -5,7 +5,7 @@
 > Ogni Reel o post pronto va aggiunto in cima a **`PRONTI.md`** (link al file + testo); quando è inviato si sposta in "Già inviati".
 > Il video del giorno e il testo vanno inviati al titolare **entro le 18:00** (promemoria alle 18:00 ora italiana).
 > Dai dati del 16/12: primo secondo con il prodotto più bello o il prezzo e la scritta subito; Reel di 7–12 s; una domanda nel testo. Sponsorizzata della presentazione: per ora no, si valuta più avanti.
-> Dal 21/12: ogni Reel va consegnato anche **senza musica**, con 1–2 audio di tendenza adatti (natalizi o royalty free, da scegliere nella libreria Instagram) e un gancio "Salva questo Reel" quando c'è un'informazione utile (orari, consigli, prezzi).
+> Dal 21/12: ogni Reel va consegnato **senza musica** con scritto il **nome esatto del brano di tendenza** da scegliere in Instagram (♫ Audio → cerca → scegli; brani natalizi o royalty free usabili da account aziendali), più la versione con la nostra musica come riserva. Gancio "Salva questo Reel" quando c'è un'informazione utile.
 
 Promemoria per le sessioni future di Claude: leggi questa scheda e le campagne in `campagne/`
 prima di preparare spot, post o testi per l'erboristeria.

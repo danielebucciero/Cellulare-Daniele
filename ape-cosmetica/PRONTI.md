@@ -5,7 +5,7 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 ## Da pubblicare
 
 **PROVA · Corso Umberto senza musica (Reel di prova + audio di tendenza)**
-[Video](campagne/2026-12-presentazione-corso-umberto/Corso_Umberto_PROVA_senza_musica.mp4)
+[Video con musica](campagne/2026-12-presentazione-corso-umberto/Corso_Umberto_PROVA_con_musica.mp4) · [Senza musica](campagne/2026-12-presentazione-corso-umberto/Corso_Umberto_PROVA_senza_musica.mp4)
 Quando pubblichi: "Reel di prova" attivo · musica dalla libreria Instagram ("Hot Cocoa Swing" o "December Magic" di Peaceful Reveries) · posizione Olbia.
 > Ultimi regali? 🎄 Salva questo Reel: dal 21 al 24 dicembre in Corso Umberto 153 siamo aperti con orario continuato, dalle 9.00 alle 20.00. Confezioni regalo L'Erbolario, tè, tisane, tazze e profumi per la casa nel centro di Olbia. 📍 Corso Umberto 153 · tel. 0789 25121. Cosa ti manca ancora da regalare? 🎁
 > #olbia #erboristeria #apecosmetica #regalidinatale #ultimominuto

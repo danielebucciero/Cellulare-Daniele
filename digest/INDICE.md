@@ -1,6 +1,7 @@
 # Indice dei digest
 
 <!-- Le nuove righe vanno aggiunte in cima, sotto questo commento -->
+- [2026-12-21](2026/2026-12-21.md) — 4 novità: fiducia sulla Manovra, stipendio solo su conto intestato al lavoratore, Quota 64 approvata in commissione, interessi legali 3,40% (circ. INPS 126)
 - [2026-12-18](2026/2026-12-18.md) — 1 novità: Quota 64, requisiti e decorrenza da maggio 2027 (emendamento non ancora votato)
 - [2026-12-17](2026/2026-12-17.md) — 2 novità: firmato accordo interconfederale di San Martino, Manovra: Quota 64 e Aula il 20/12
 - [2026-12-16](2026/2026-12-16.md) — 2 novità: emendamenti per fringe benefit stabili (proposte), accordo interconfederale ancora da confermare

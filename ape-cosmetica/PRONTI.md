@@ -61,7 +61,7 @@ Quando pubblichi: "Reel di prova" attivo · musica dalla libreria Instagram ("Ho
 > #olbia #erboristeria #lerbolario #giglio #regalidinatale
 
 **mar 22/12 · dattero-box**
-[Video](campagne/2026-12-settimana-13-18/17-12_dattero-box.mp4) · [Copertina](campagne/2026-12-settimana-13-18/17-12_dattero-box_copertina.jpg)
+[Video](campagne/2026-12-settimana-13-18/17-12_dattero-box.mp4) · [Copertina](campagne/2026-12-settimana-13-18/17-12_dattero-box_copertina.jpg) · [Senza musica](campagne/2026-12-settimana-13-18/22-12_dattero-box_senza_musica.mp4) · brano: "December Magic" (Peaceful Reveries)
 > Nettare di Dattero 🌴 Beauty Box Foglie di Palma e Oasi nel Deserto L'Erbolario, nelle loro scatole da regalo. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Quale preferisci? 🎁
 > #olbia #erboristeria #lerbolario #nettarediDattero #regalidinatale
 

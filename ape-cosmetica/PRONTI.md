@@ -76,7 +76,7 @@ Quando pubblichi: "Reel di prova" attivo · musica dalla libreria Instagram ("Ho
 > #olbia #erboristeria #mieledisardegna #tisane #regalidinatale
 
 **mer 23/12 · giro-negozio**
-[Video](campagne/2026-12-giro-negozio/20-12_giro-negozio.mp4) · [Copertina](campagne/2026-12-giro-negozio/20-12_giro-negozio_copertina.jpg)
+[Video](campagne/2026-12-giro-negozio/20-12_giro-negozio.mp4) · [Copertina](campagne/2026-12-giro-negozio/20-12_giro-negozio_copertina.jpg) · [Senza musica](campagne/2026-12-giro-negozio/23-12_giro-negozio_senza_musica.mp4) · brano: "Hot Cocoa Swing" (Peaceful Reveries)
 > Entra con noi! 🎄 Tisane, tè e miele, cosmesi L'Erbolario, confezioni regalo, profumi per la casa e tazze: il nostro negozio di Viale Aldo Moro 215 è pieno di idee per i tuoi regali. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Tu cosa cerchi ancora? 🎁
 > #olbia #erboristeria #ideeregalo #natale2026 #regalidinatale
 

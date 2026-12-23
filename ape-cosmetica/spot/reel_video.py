@@ -155,13 +155,40 @@ REEL["presentazione-aldo-moro"] = [   # presentazione del negozio di Viale Aldo 
     ("IMG_7152.mp4", 45.8, 5.7, "Tazze e profumi per la casa", ""),
     ("IMG_7155.mov", 0.3, 2.6, "Tazze e profumi per la casa", ""),
 ]
-FINALI = {"presentazione-aldo-moro": "aldo-moro", "presentazione-corso-umberto": "corso-umberto"}
+REEL["ritardatari"] = [   # 23/12: per chi non ha ancora fatto i regali (Corso Umberto, nessuna persona)
+    ("IMG_7257.mov", 0.0, 3.0, "Ancora senza regali?", "niente panico!", "alto!"),
+    ("IMG_7258.mov", 1.5, 3.0, "Domani 24 siamo aperti", "nei nostri due negozi"),
+    ("IMG_7259.mov", 0.0, 2.8, "Tè, tisane e tazze", "idee pronte da regalare"),
+    ("IMG_7260.mov", 2.0, 3.2, "Profumi per la casa", "e il pacchetto lo facciamo noi"),
+]
+FINALI = {"presentazione-aldo-moro": "aldo-moro", "presentazione-corso-umberto": "corso-umberto", "ritardatari": "vigilia"}
 NEGOZI = {
     "aldo-moro": ("Viale Aldo Moro 215", "Olbia · tel. 0789 51171", "lunedì–sabato", "9.00–13.15 · 15.30–19.30", "Erboristeria dal 1980"),
     # orario di dicembre letto sul cartello in vetrina (foto del 17/12)
     "corso-umberto": ("Corso Umberto 153", "Olbia · tel. 0789 25121", "a dicembre", "9.00–13.15 · 15.30–20.00", "aperti anche domenica 20"),
 }
+def end_frame_vigilia(t):
+    """Finale della Vigilia: tutti e due i negozi aperti il 24/12."""
+    from reel_corto import ds, _lg, WHITE_BG, MINT
+    fr = Image.new("RGB", (W, H), WHITE_BG); d = ImageDraw.Draw(fr)
+    for j, y in enumerate(range(-64, H + 64, 64)):
+        off = 32 if j % 2 else 0
+        for x in range(-64, W + 64, 64): d.ellipse((x + off - 6, y - 6, x + off + 6, y + 6), fill=MINT)
+    d.rounded_rectangle((80, 240, W - 80, 1420), 60, fill=WHITE, outline=GREEN2, width=6)
+    box = Image.new("RGB", (330, 330), WHITE); box.paste(_lg, (15, 15)); fr.paste(box, ((W - 330) // 2, 280))
+    d.text((W // 2, 640), "Ti aspettiamo domani!", font=ds(100), fill=GREEN2, anchor="ma")
+    d.text((W // 2, 800), "giovedì 24 dicembre", font=it(700, 46), fill=GREEN2, anchor="ma")
+    d.text((W // 2, 900), "Viale Aldo Moro 215", font=pf(700, 62), fill=GREEN, anchor="ma")
+    d.text((W // 2, 980), "tel. 0789 51171", font=it(600, 40), fill=GREEN, anchor="ma")
+    d.text((W // 2, 1080), "Corso Umberto 153", font=pf(700, 62), fill=GREEN, anchor="ma")
+    d.text((W // 2, 1160), "tel. 0789 25121", font=it(600, 40), fill=GREEN, anchor="ma")
+    txt = "Corso Umberto: orario continuato 9.00–20.00"
+    f = it(700, 36); w = d.textlength(txt, font=f) + 80
+    d.rounded_rectangle((W / 2 - w / 2, 1260, W / 2 + w / 2, 1334), 37, fill=GREEN2)
+    d.text((W // 2, 1297), txt, font=f, fill=WHITE, anchor="mm")
+    return fr
 def end_frame_negozio(t, negozio="aldo-moro"):
+    if negozio == "vigilia": return end_frame_vigilia(t)
     """Finale chiaro con un solo negozio: indirizzo, orari e telefono (Viale Aldo Moro)."""
     from reel_corto import ds, _lg, WHITE_BG, MINT
     fr = Image.new("RGB", (W, H), WHITE_BG); d = ImageDraw.Draw(fr)
@@ -180,13 +207,13 @@ def end_frame_negozio(t, negozio="aldo-moro"):
     d.rounded_rectangle((W / 2 - w / 2, 1230, W / 2 + w / 2, 1306), 38, fill=GREEN2)
     d.text((W // 2, 1268), txt, font=f, fill=WHITE, anchor="mm")
     return fr
-CHIARO = {"sinfonia-profumi", "presentazione-corso-umberto", "tazze-yogi", "confezioni-22", "presentazione-aldo-moro", "giro-negozio", "dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
+CHIARO = {"ritardatari", "sinfonia-profumi", "presentazione-corso-umberto", "tazze-yogi", "confezioni-22", "presentazione-aldo-moro", "giro-negozio", "dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
 
 # Regola del 13/12: la scritta non deve coprire il prodotto. Per ogni spezzone si sceglie in automatico la fascia
 # (alta o bassa, sempre dentro l'area sicura 150–1600 px) dove l'immagine ha meno dettagli, cioè meno prodotto.
 ALTEZZA_SCHEDA = {False: 145, True: 225}
 FASCE = (150, 1375)   # in basso la scheda finisce al massimo a 1600 px
-CALDO = {"presentazione-corso-umberto": (1.10, 1.03, 0.86)}   # 17/12: luce più calda (le luci del negozio sono fredde)
+CALDO = {"presentazione-corso-umberto": (1.10, 1.03, 0.86), "ritardatari": (1.08, 1.02, 0.90)}   # 17/12: luce più calda (le luci del negozio sono fredde)
 def luce_calda(im, k=None):
     """Toni più caldi: più rosso, meno blu."""
     r, g, b = im.convert("RGB").split()

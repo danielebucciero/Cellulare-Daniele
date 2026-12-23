@@ -4,6 +4,11 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
+**mer 23/12 sera · ritardatari (vigilia)**
+[Senza musica](campagne/2026-12-ritardatari/23-12_ritardatari_senza_musica.mp4) · brano: "Jingle Bell Rock" (Bobby Helms), se manca "Hot Cocoa Swing" (Peaceful Reveries) · [Con musica](campagne/2026-12-ritardatari/23-12_ritardatari.mp4) · [Copertina](campagne/2026-12-ritardatari/23-12_ritardatari_copertina.jpg)
+> Ancora senza regali? Niente panico! 😅🎄 Domani, giovedì 24, ti aspettiamo nei nostri due negozi: tè, tisane, tazze, profumi per la casa, cosmesi L'Erbolario… e il pacchetto lo facciamo noi. 📍 Viale Aldo Moro 215 · tel. 0789 51171 📍 Corso Umberto 153, orario continuato 9.00–20.00 · tel. 0789 25121. Chi è il tuo ritardatario preferito? Taggalo! 🎁
+> #olbia #erboristeria #apecosmetica #regaliultimominuto #vigiliadinatale
+
 **PROVA · Corso Umberto senza musica (Reel di prova + audio di tendenza)**
 [Video con musica](campagne/2026-12-presentazione-corso-umberto/Corso_Umberto_PROVA_con_musica.mp4) · [Senza musica](campagne/2026-12-presentazione-corso-umberto/Corso_Umberto_PROVA_senza_musica.mp4)
 Quando pubblichi: "Reel di prova" attivo · musica dalla libreria Instagram ("Hot Cocoa Swing" o "December Magic" di Peaceful Reveries) · posizione Olbia.

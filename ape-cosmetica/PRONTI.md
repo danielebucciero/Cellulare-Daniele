@@ -4,6 +4,11 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
+**gio 24/12 · post auguri di Natale**
+[Foto](campagne/2026-12-auguri/Auguri_Natale.jpg)
+> Buon Natale! 🎄✨ A tutti voi che anche quest'anno avete scelto di passare da noi: grazie di cuore. Vi auguriamo giorni sereni, profumati e pieni di calore. Ci vediamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Buone feste! 🌿
+> #olbia #erboristeria #apecosmetica #buonnatale #buonefeste
+
 **mer 23/12 sera · ritardatari (vigilia)**
 [Senza musica](campagne/2026-12-ritardatari/23-12_ritardatari_senza_musica.mp4) · brano: "Jingle Bell Rock" (Bobby Helms), se manca "Hot Cocoa Swing" (Peaceful Reveries) · [Con musica](campagne/2026-12-ritardatari/23-12_ritardatari.mp4) · [Copertina](campagne/2026-12-ritardatari/23-12_ritardatari_copertina.jpg)
 > Ancora senza regali? Niente panico! 😅🎄 Domani, giovedì 24, ti aspettiamo nei nostri due negozi: tè, tisane, tazze, profumi per la casa, cosmesi L'Erbolario… e il pacchetto lo facciamo noi. 📍 Viale Aldo Moro 215 · tel. 0789 51171 📍 Corso Umberto 153, orario continuato 9.00–20.00 · tel. 0789 25121. Chi è il tuo ritardatario preferito? Taggalo! 🎁

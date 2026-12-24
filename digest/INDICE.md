@@ -1,6 +1,7 @@
 # Indice dei digest
 
 <!-- Le nuove righe vanno aggiunte in cima, sotto questo commento -->
+- [2026-12-24](2026/2026-12-24.md) — 3 novità: circ. INPS 127 (dilazione 4,90% dal 23/12), Milleproroghe non ancora in GU, Manovra al Senato il 29/12
 - [2026-12-23](2026/2026-12-23.md) — 3 novità: Manovra approvata alla Camera, Milleproroghe (causali contratti a termine al 31/12/2027), circ. INPS 127 tassi (da verificare)
 - [2026-12-22](2026/2026-12-22.md) — 3 novità: fiducia sulla Manovra alla Camera (voto finale oggi), detassazioni da verificare, circ. INPS 128 e msg 4258 (marginali)
 - [2026-12-21](2026/2026-12-21.md) — 4 novità: fiducia sulla Manovra, stipendio solo su conto intestato al lavoratore, Quota 64 approvata in commissione, interessi legali 3,40% (circ. INPS 126)

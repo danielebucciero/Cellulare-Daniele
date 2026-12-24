@@ -19,17 +19,17 @@ def stella(x, y, s, col):
     t = s * 0.6; d.line((x - t, y - t, x + t, y + t), fill=col, width=2); d.line((x - t, y + t, x + t, y - t), fill=col, width=2)
 for _ in range(38):
     x, y = random.randint(40, W - 40), random.randint(40, H - 40)
-    if 140 < x < W - 140 and 200 < y < H - 160: continue
+    if 120 < x < W - 120 and 90 < y < H - 90: continue
     stella(x, y, random.choice([8, 10, 14]), (200, 120, 110))
 # cornice dorata doppia
 d.rounded_rectangle((40, 40, W - 40, H - 40), 40, outline=GOLD, width=4)
 d.rounded_rectangle((56, 56, W - 56, H - 56), 30, outline=GOLD, width=1)
 # logo in cerchio bianco
-m = Image.new("L", (260, 260), 0); ImageDraw.Draw(m).ellipse((0, 0, 259, 259), fill=255)
-circ = Image.new("RGB", (260, 260), (255, 255, 255)); circ.paste(_lg.resize((230, 230)), (15, 15))
-d.ellipse((W / 2 - 138, 162, W / 2 + 138, 438), fill=GOLD)
-c.paste(circ, ((W - 260) // 2, 170), m); d = ImageDraw.Draw(c)
-d.text((W // 2, 500), "Buon Natale!", font=ds(170), fill=CREAM, anchor="ma")
+m = Image.new("L", (350, 350), 0); ImageDraw.Draw(m).ellipse((0, 0, 349, 349), fill=255)
+circ = Image.new("RGB", (350, 350), (255, 255, 255)); circ.paste(_lg.resize((316, 316)), (17, 17))
+d.ellipse((W / 2 - 184, 101, W / 2 + 184, 469), fill=GOLD)
+c.paste(circ, ((W - 350) // 2, 110), m); d = ImageDraw.Draw(c)
+d.text((W // 2, 510), "Buon Natale!", font=ds(170), fill=CREAM, anchor="ma")
 d.line((W / 2 - 170, 735, W / 2 + 170, 735), fill=GOLD, width=3); stella(W / 2, 735, 16, GOLD)
 d.text((W // 2, 790), "e un sereno anno nuovo", font=pf(700, 60), fill=CREAM, anchor="ma")
 d.text((W // 2, 905), "Grazie per averci scelto", font=it(600, 40), fill=CREAM, anchor="ma")

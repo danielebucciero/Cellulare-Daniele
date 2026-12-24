@@ -1,24 +1,41 @@
-"""Post 4:5 auguri di Natale (24/12): vetrina di Corso Umberto + scheda chiara."""
-import sys; sys.argv=[sys.argv[0]]
-from PIL import Image, ImageOps, ImageDraw, ImageEnhance
-from reel_corto import pf, it, ds, GREEN, WHITE, _lg, WHITE_BG, GREEN2, MINT
+"""Post 4:5 auguri di Natale (24/12): sfondo rosso, senza foto."""
+import sys, math, random; sys.argv=[sys.argv[0]]
+from PIL import Image, ImageDraw, ImageFilter
+from reel_corto import pf, it, ds, _lg
 W, H = 1080, 1350
-im = ImageOps.exif_transpose(Image.open("foto/2026-12-corso-umberto/vetrina-giorno.jpg")).convert("RGB")
-im = ImageEnhance.Color(ImageEnhance.Brightness(im).enhance(1.04)).enhance(1.08)
-im = im.resize((W, round(im.height * W / im.width)))          # 1080 x 988
-ph = 760; y0 = 30                                               # tiene ghirlanda e vetrina
-c = Image.new("RGB", (W, H), WHITE_BG); d = ImageDraw.Draw(c)
-for j, y in enumerate(range(ph + 32, H + 64, 64)):
-    off = 32 if j % 2 else 0
-    for x in range(-64, W + 64, 64): d.ellipse((x + off - 5, y - 5, x + off + 5, y + 5), fill=MINT)
-c.paste(im.crop((0, y0, W, y0 + ph)), (0, 0))
-d.rectangle((0, ph, W, ph + 8), fill=GREEN2)
-d.rounded_rectangle((70, ph - 70, W - 70, H - 40), 50, fill=WHITE, outline=GREEN2, width=6)
-lg = _lg.resize((170, 170)); c.paste(lg, ((W - 170) // 2, ph - 50))
-d.text((W // 2, ph + 125), "Buon Natale!", font=ds(130), fill=GREEN2, anchor="ma")
-d.text((W // 2, ph + 290), "e un sereno anno nuovo", font=pf(700, 52), fill=GREEN, anchor="ma")
-d.text((W // 2, ph + 370), "Grazie per averci scelto anche quest'anno", font=it(600, 36), fill=GREEN, anchor="ma")
-t = "Erboristeria Ape Cosmetica · Olbia · dal 1980"; f = it(700, 32); w = d.textlength(t, font=f) + 70
-d.rounded_rectangle((W / 2 - w / 2, ph + 440, W / 2 + w / 2, ph + 504), 32, fill=GREEN2)
-d.text((W // 2, ph + 472), t, font=f, fill=WHITE, anchor="mm")
-c.save("../campagne/2026-12-auguri/Auguri_Natale.jpg", quality=93)
+RED, RED2, CREAM, GOLD = (150, 22, 32), (172, 38, 46), (255, 246, 232), (226, 186, 110)
+# sfondo rosso con sfumatura radiale
+c = Image.new("RGB", (W, H), RED); px = c.load()
+for y in range(H):
+    for x in range(0, W):
+        r = math.hypot(x - W / 2, y - H * 0.42) / 900
+        k = max(0, 1 - r)
+        px[x, y] = tuple(int(a + (b - a) * k) for a, b in zip((120, 12, 22), RED2))
+d = ImageDraw.Draw(c)
+# fiocchi/stelline dorate leggere
+random.seed(7)
+def stella(x, y, s, col):
+    d.line((x - s, y, x + s, y), fill=col, width=3); d.line((x, y - s, x, y + s), fill=col, width=3)
+    t = s * 0.6; d.line((x - t, y - t, x + t, y + t), fill=col, width=2); d.line((x - t, y + t, x + t, y - t), fill=col, width=2)
+for _ in range(38):
+    x, y = random.randint(40, W - 40), random.randint(40, H - 40)
+    if 140 < x < W - 140 and 200 < y < H - 160: continue
+    stella(x, y, random.choice([8, 10, 14]), (200, 120, 110))
+# cornice dorata doppia
+d.rounded_rectangle((40, 40, W - 40, H - 40), 40, outline=GOLD, width=4)
+d.rounded_rectangle((56, 56, W - 56, H - 56), 30, outline=GOLD, width=1)
+# logo in cerchio bianco
+m = Image.new("L", (260, 260), 0); ImageDraw.Draw(m).ellipse((0, 0, 259, 259), fill=255)
+circ = Image.new("RGB", (260, 260), (255, 255, 255)); circ.paste(_lg.resize((230, 230)), (15, 15))
+d.ellipse((W / 2 - 138, 162, W / 2 + 138, 438), fill=GOLD)
+c.paste(circ, ((W - 260) // 2, 170), m); d = ImageDraw.Draw(c)
+d.text((W // 2, 500), "Buon Natale!", font=ds(170), fill=CREAM, anchor="ma")
+d.line((W / 2 - 170, 735, W / 2 + 170, 735), fill=GOLD, width=3); stella(W / 2, 735, 16, GOLD)
+d.text((W // 2, 790), "e un sereno anno nuovo", font=pf(700, 60), fill=CREAM, anchor="ma")
+d.text((W // 2, 905), "Grazie per averci scelto", font=it(600, 40), fill=CREAM, anchor="ma")
+d.text((W // 2, 958), "anche quest'anno", font=it(600, 40), fill=CREAM, anchor="ma")
+t = "Erboristeria Ape Cosmetica · Olbia · dal 1980"; f = it(700, 34); w = d.textlength(t, font=f) + 80
+d.rounded_rectangle((W / 2 - w / 2, 1090, W / 2 + w / 2, 1160), 35, fill=CREAM)
+d.text((W // 2, 1125), t, font=f, fill=RED, anchor="mm")
+d.text((W // 2, 1205), "Viale Aldo Moro 215  ·  Corso Umberto 153", font=it(600, 32), fill=GOLD, anchor="ma")
+c.save("../campagne/2026-12-auguri/Auguri_Natale.jpg", quality=94)

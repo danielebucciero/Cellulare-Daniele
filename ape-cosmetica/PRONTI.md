@@ -6,7 +6,7 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 **gio 24/12 · post auguri di Natale**
 [Foto](campagne/2026-12-auguri/Auguri_Natale.jpg)
-> Buon Natale! 🎄✨ A tutti voi che anche quest'anno avete scelto di passare da noi: grazie di cuore. Vi auguriamo giorni sereni, profumati e pieni di calore. Ci vediamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Buone feste! 🌿
+> Buon Natale! 🎄✨ A tutti voi che anche quest'anno avete scelto di passare da noi: grazie di cuore. Vi auguriamo giorni sereni, profumati e pieni di calore. I nostri negozi riaprono lunedì 28 dicembre: vi aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. 🌿
 > #olbia #erboristeria #apecosmetica #buonnatale #buonefeste
 
 **mer 23/12 sera · ritardatari (vigilia)**

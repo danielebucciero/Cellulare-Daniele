@@ -31,7 +31,7 @@ d.ellipse((W / 2 - 184, 101, W / 2 + 184, 469), fill=GOLD)
 c.paste(circ, ((W - 350) // 2, 110), m); d = ImageDraw.Draw(c)
 d.text((W // 2, 510), "Buon Natale!", font=ds(170), fill=CREAM, anchor="ma")
 d.line((W / 2 - 170, 735, W / 2 + 170, 735), fill=GOLD, width=3); stella(W / 2, 735, 16, GOLD)
-d.text((W // 2, 790), "e un sereno anno nuovo", font=pf(700, 60), fill=CREAM, anchor="ma")
+d.text((W // 2, 790), "Riapriamo lunedì 28 dicembre", font=pf(700, 58), fill=CREAM, anchor="ma")
 d.text((W // 2, 905), "Grazie per averci scelto", font=it(600, 40), fill=CREAM, anchor="ma")
 d.text((W // 2, 958), "anche quest'anno", font=it(600, 40), fill=CREAM, anchor="ma")
 t = "Erboristeria Ape Cosmetica · Olbia · dal 1980"; f = it(700, 34); w = d.textlength(t, font=f) + 80

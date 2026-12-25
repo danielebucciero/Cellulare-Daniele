@@ -1,6 +1,7 @@
 # Indice dei digest
 
 <!-- Le nuove righe vanno aggiunte in cima, sotto questo commento -->
+- [2026-12-25](2026/2026-12-25.md) — 2 novità: circ. INPS 133 conguaglio contributivo 2026, Milleproroghe non ancora in GU
 - [2026-12-24](2026/2026-12-24.md) — 3 novità: circ. INPS 127 (dilazione 4,90% dal 23/12), Milleproroghe non ancora in GU, Manovra al Senato il 29/12
 - [2026-12-23](2026/2026-12-23.md) — 3 novità: Manovra approvata alla Camera, Milleproroghe (causali contratti a termine al 31/12/2027), circ. INPS 127 tassi (da verificare)
 - [2026-12-22](2026/2026-12-22.md) — 3 novità: fiducia sulla Manovra alla Camera (voto finale oggi), detassazioni da verificare, circ. INPS 128 e msg 4258 (marginali)

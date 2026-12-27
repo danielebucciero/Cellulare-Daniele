@@ -87,7 +87,7 @@ MELODY = [  # (nota MIDI, durata in battiti), 4 battiti per battuta
     [(86, 4)],
 ]
 
-if STILE == "allegro":
+if STILE in ("allegro", "fresco"):   # fresco: stessa melodia senza sonagli natalizi (dopo le feste)
     MELODY = [
         [(78, .5), (81, .5), (86, .5), (81, .5), (83, 1), (81, 1)],
         [(78, .5), (83, .5), (86, .5), (83, .5), (85, 2)],
@@ -159,10 +159,10 @@ def componi(durata):
     for k, m in enumerate([98, 93, 90, 86, 81, 78]):
         sig = bell(hz(m), 2.5); add(Lb, sig, tf + k * 0.09, 0.13); add(Rb, sig, tf + k * 0.09, 0.13)
 
-    if STILE == "dolce": bells_sl = bells_sl * 0.0
+    if STILE in ("dolce", "fresco"): bells_sl = bells_sl * 0.0
     if STILE == "festa": bells_sl = bells_sl * 1.7
     if STILE == "carillon": bells_sl = bells_sl * 1.3   # sonagli da slitta più presenti
-    if STILE == "allegro": bassm = bassm * 1.25
+    if STILE in ("allegro", "fresco"): bassm = bassm * 1.25
     L = Lb + padm * 0.9 + bassm + bells_sl * 0.55
     R = Rb + padm * 0.9 + bassm + bells_sl * 0.4
     L = 0.78 * L + 0.32 * reverb(L, seed=1)

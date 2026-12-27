@@ -4,6 +4,12 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
+**data da decidere · diur-mech**
+[Senza musica](campagne/2026-12-diur-mech/diur-mech_senza_musica.mp4) · brano: "Levitating" (Dua Lipa); se non c'è, versione con musica · [Con musica](campagne/2026-12-diur-mech/diur-mech.mp4) · [Copertina](campagne/2026-12-diur-mech/diur-mech_copertina.jpg)
+> Dopo le feste… leggerezza! 💧 Diur-Mech Extraforte Decottopia di Gianluca Mech, nuova formula con shiitake e hericium: equiseto per il drenaggio dei liquidi corporei, asparago per la funzionalità delle vie urinarie, shiitake per le naturali difese dell'organismo e karkadè antiossidante. Senza alcol, zuccheri, conservanti e glutine. Fino a 60 ml al giorno diluiti in acqua: chiedici come usarlo. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Tu come riparti dopo le feste? 💙
+> Gli integratori non sostituiscono una dieta varia ed equilibrata e uno stile di vita sano. Leggere le avvertenze.
+> #olbia #erboristeria #drenante #dopolefeste #gianlucamech #decottopia
+
 **lun 28/12 · depurativo-antartico**
 [Senza musica](campagne/2026-12-depurativo-antartico/depurativo-antartico_senza_musica.mp4) · brano: "Feel It Still" (Portugal. The Man); se non c'è, versione con musica · [Con musica](campagne/2026-12-depurativo-antartico/depurativo-antartico.mp4) · [Copertina](campagne/2026-12-depurativo-antartico/depurativo-antartico_copertina.jpg)
 > Dopo le feste… si riparte! 🌿 Depurativo Antartico con Shiitake Decottopia di Gianluca Mech, 500 ml, in offerta a 22,90 €: alga antartica (Durvillea), shiitake e marrubio in un estratto di erbe amare. Senza alcol, zuccheri, conservanti e glutine. Si usa 30–60 ml al giorno in mezzo bicchiere d'acqua, al mattino a digiuno e dopo i pasti. Da lunedì 28 ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia per un consiglio. Tu come riparti dopo le feste? 💚

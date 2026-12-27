@@ -161,6 +161,12 @@ REEL["ritardatari"] = [   # 23/12: per chi non ha ancora fatto i regali (Corso U
     ("IMG_7259.mov", 0.0, 2.8, "Tè, tisane e tazze", "idee pronte da regalare"),
     ("IMG_7260.mov", 2.0, 3.2, "Profumi per la casa", "e il pacchetto lo facciamo noi"),
 ]
+REEL["depurativo-antartico"] = [   # 27/12: Depurativo Antartico Decottopia (Gianluca Mech), foto ufficiale del prodotto
+    ("FOTO:2026-12-depurativo-antartico/prodotto.jpg", 0, 2.3, "Dopo le feste?", "Depurativo Antartico · Decottopia", "alto!"),
+    ("FOTO:2026-12-depurativo-antartico/flacone.jpg", 0, 2.1, "Tarassaco e carciofo", "per le funzioni depurative e digestive", "alto!"),
+    ("FOTO:2026-12-depurativo-antartico/scatola.jpg", 0, 2.0, "Senza alcol e zuccheri", "né conservanti e glutine", "alto!"),
+    ("FOTO:2026-12-depurativo-antartico/prodotto.jpg", 0, 2.3, "30–60 ml al giorno", "in mezzo bicchiere d'acqua", "alto!"),
+]
 FINALI = {"presentazione-aldo-moro": "aldo-moro", "presentazione-corso-umberto": "corso-umberto", "ritardatari": "vigilia"}
 NEGOZI = {
     "aldo-moro": ("Viale Aldo Moro 215", "Olbia · tel. 0789 51171", "lunedì–sabato", "9.00–13.15 · 15.30–19.30", "Erboristeria dal 1980"),
@@ -207,7 +213,7 @@ def end_frame_negozio(t, negozio="aldo-moro"):
     d.rounded_rectangle((W / 2 - w / 2, 1230, W / 2 + w / 2, 1306), 38, fill=GREEN2)
     d.text((W // 2, 1268), txt, font=f, fill=WHITE, anchor="mm")
     return fr
-CHIARO = {"ritardatari", "sinfonia-profumi", "presentazione-corso-umberto", "tazze-yogi", "confezioni-22", "presentazione-aldo-moro", "giro-negozio", "dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
+CHIARO = {"depurativo-antartico", "ritardatari", "sinfonia-profumi", "presentazione-corso-umberto", "tazze-yogi", "confezioni-22", "presentazione-aldo-moro", "giro-negozio", "dattero-natale", "giglio", "nasoterapia", "idee-regalo", "wilden-teas", "tisana-collection", "tazza-te", "giglio-set", "dattero-box", "crema-mani", "miele-tisane"}   # Reel in stile chiaro (bianco e verde)
 
 # Regola del 13/12: la scritta non deve coprire il prodotto. Per ogni spezzone si sceglie in automatico la fascia
 # (alta o bassa, sempre dentro l'area sicura 150–1600 px) dove l'immagine ha meno dettagli, cioè meno prodotto.

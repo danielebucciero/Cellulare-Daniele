@@ -6,9 +6,9 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 **lun 28/12 · depurativo-antartico**
 [Senza musica](campagne/2026-12-depurativo-antartico/depurativo-antartico_senza_musica.mp4) · brano: "Feel It Still" (Portugal. The Man); se non c'è, versione con musica · [Con musica](campagne/2026-12-depurativo-antartico/depurativo-antartico.mp4) · [Copertina](campagne/2026-12-depurativo-antartico/depurativo-antartico_copertina.jpg)
-> Dopo le feste… si riparte! 🌿 Depurativo Antartico Decottopia di Gianluca Mech, in offerta a 22,90 €: con tarassaco e carciofo, che favoriscono le funzioni depurative e digestive dell'organismo, e il tarassaco aiuta anche il drenaggio dei liquidi. Senza alcol, zuccheri, conservanti e glutine. Si usa 30–60 ml al giorno in mezzo bicchiere d'acqua, al mattino a digiuno o dopo i pasti. Da lunedì 28 ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia per un consiglio. Tu come riparti dopo le feste? 💚
-> Gli integratori non sostituiscono una dieta varia ed equilibrata e uno stile di vita sano. Leggere le avvertenze.
-> #olbia #erboristeria #depurativo #dopolefeste #gianlucamech
+> Dopo le feste… si riparte! 🌿 Depurativo Antartico con Shiitake Decottopia di Gianluca Mech, 500 ml, in offerta a 22,90 €: alga antartica (Durvillea), shiitake e marrubio in un estratto di erbe amare. Senza alcol, zuccheri, conservanti e glutine. Si usa 30–60 ml al giorno in mezzo bicchiere d'acqua, al mattino a digiuno e dopo i pasti. Da lunedì 28 ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia per un consiglio. Tu come riparti dopo le feste? 💚
+> Gli integratori non sostituiscono una dieta varia ed equilibrata e uno stile di vita sano. Leggere le avvertenze: non adatto sotto i 12 anni; in gravidanza e allattamento sentire il medico.
+> #olbia #erboristeria #depurativo #dopolefeste #gianlucamech #decottopia
 
 **gio 24/12 · post auguri di Natale**
 [Foto](campagne/2026-12-auguri/Auguri_Natale.jpg)

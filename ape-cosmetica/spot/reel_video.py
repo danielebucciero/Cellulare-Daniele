@@ -161,11 +161,11 @@ REEL["ritardatari"] = [   # 23/12: per chi non ha ancora fatto i regali (Corso U
     ("IMG_7259.mov", 0.0, 2.8, "Tè, tisane e tazze", "idee pronte da regalare"),
     ("IMG_7260.mov", 2.0, 3.2, "Profumi per la casa", "e il pacchetto lo facciamo noi"),
 ]
-REEL["depurativo-antartico"] = [   # 27/12: Depurativo Antartico con Shiitake Decottopia (Gianluca Mech), foto ufficiale del prodotto
-    ("FOTO:2026-12-depurativo-antartico/prodotto.jpg", 0, 2.3, "Dopo le feste?", "con Shiitake · in offerta 22,90 €", "alto!"),
-    ("FOTO:2026-12-depurativo-antartico/flacone.jpg", 0, 2.1, "Alga antartica e shiitake", "in un estratto di erbe amare", "alto!"),
-    ("FOTO:2026-12-depurativo-antartico/scatola.jpg", 0, 2.0, "Senza alcol e zuccheri", "né conservanti e glutine", "alto!"),
-    ("FOTO:2026-12-depurativo-antartico/prodotto.jpg", 0, 2.3, "30–60 ml al giorno", "in mezzo bicchiere d'acqua", "alto!"),
+REEL["depurativo-antartico"] = [   # 27/12: Depurativo Antartico Extraforte nuova formula (con chaga e reishi), Decottopia; diciture dalla confezione
+    ("FOTO:2026-12-depurativo-antartico/prodotto.jpg", 0, 2.3, "Dopo le feste?", "Depurativo Antartico · in offerta 22,90 €", "alto!"),
+    ("FOTO:2026-12-depurativo-antartico/scatola.jpg", 0, 2.1, "Tarassaco e carciofo", "funzioni depurative ed epatica", "alto!"),
+    ("FOTO:2026-12-depurativo-antartico/scatola.jpg", 0, 2.0, "Funzione digestiva", "e difese naturali con il reishi", "alto!"),
+    ("FOTO:2026-12-depurativo-antartico/prodotto.jpg", 0, 2.3, "Extraforte, nuova formula", "con chaga e reishi", "alto!"),
 ]
 REEL["diur-mech"] = [   # 27/12: Diur-Mech Extraforte Decottopia (Gianluca Mech), foto ufficiale; indicazioni dalla confezione
     ("FOTO:2026-12-diur-mech/prodotto.jpg", 0, 2.3, "Dopo le feste?", "Diur-Mech Extraforte · Decottopia", "alto!"),

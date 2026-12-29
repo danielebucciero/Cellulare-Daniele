@@ -27,3 +27,4 @@
 |---|---|
 | 31 dicembre 2026 | Ultimo giorno per le assunzioni con i bonus del Decreto Lavoro 2026 (da verificare per singola misura) |
 | 1 gennaio 2027 | Avvio dell'anticipazione del 50% IPCA-NEI per i CCNL privati già scaduti prima del D.L. 62/2026 (art. 10; da verificare sul testo) |
+| 15 aprile 2027 | Domande Rid-Edil per la riduzione contributiva edilizia 2026 (circ. INPS 131/2026) |

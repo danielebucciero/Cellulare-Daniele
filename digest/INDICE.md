@@ -1,6 +1,7 @@
 # Indice dei digest
 
 <!-- Le nuove righe vanno aggiunte in cima, sotto questo commento -->
+- [2026-12-30](2026/2026-12-30.md) — 3 novità: Manovra 2027 approvata definitivamente (107 sì), Milleproroghe non ancora in GU, msg INPS 4354 codici sindacati T.U. rappresentanza
 - [2026-12-29](2026/2026-12-29.md) — 4 novità: Manovra al voto finale con fiducia, circ. INPS 131 Rid-Edil (domande entro 15/04/2027), circ. INPS 132 SANI.S.P., Milleproroghe non ancora in GU
 - [2026-12-28](2026/2026-12-28.md) — 3 novità: conguaglio contributivo 2026 (circ. INPS 133, scadenze 18/01 e 16/02), Manovra al voto finale il 29/12, Milleproroghe non ancora in GU
 - [2026-12-25](2026/2026-12-25.md) — 2 novità: circ. INPS 133 conguaglio contributivo 2026, Milleproroghe non ancora in GU

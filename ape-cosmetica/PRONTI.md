@@ -4,6 +4,11 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 
 ## Da pubblicare
 
+**gio 31/12 · post buon anno**
+[Foto](campagne/2026-12-buon-anno/Buon_Anno_2027.jpg)
+> Buon 2027! ✨ Grazie di cuore a tutti voi che in questo 2026 ci avete scelto, siete passati a trovarci, ci avete chiesto un consiglio o un regalo da confezionare. È anche grazie a voi se ogni giorno apriamo le porte con il sorriso. Vi aspettiamo nel nuovo anno in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Con affetto, Rosanna, Milli, Maria Grazia e Roberto 💚 Qual è il vostro buon proposito per il 2027?
+> #olbia #erboristeria #apecosmetica #buonanno #buon2027
+
 **diur-mech — NON PUBBLICARE (foto sbagliata, sostituito dal Depurativo Antartico Extraforte)**
 [Senza musica](campagne/2026-12-diur-mech/diur-mech_senza_musica.mp4) · brano: "Levitating" (Dua Lipa); se non c'è, versione con musica · [Con musica](campagne/2026-12-diur-mech/diur-mech.mp4) · [Copertina](campagne/2026-12-diur-mech/diur-mech_copertina.jpg)
 > Dopo le feste… leggerezza! 💧 Diur-Mech Extraforte Decottopia di Gianluca Mech, nuova formula con shiitake e hericium: equiseto per il drenaggio dei liquidi corporei, asparago per la funzionalità delle vie urinarie, shiitake per le naturali difese dell'organismo e karkadè antiossidante. Senza alcol, zuccheri, conservanti e glutine. Fino a 60 ml al giorno diluiti in acqua: chiedici come usarlo. Ti aspettiamo in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Tu come riparti dopo le feste? 💙

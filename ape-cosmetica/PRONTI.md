@@ -5,7 +5,7 @@ Tocca il nome del file per aprirlo. Il testo da copiare è sotto ogni file.
 ## Da pubblicare
 
 **gio 31/12 · post buon anno**
-[Foto](campagne/2026-12-buon-anno/Buon_Anno_2027.jpg)
+[Foto](campagne/2026-12-buon-anno/Buon_Anno_2027.jpg) · [Reel](campagne/2026-12-buon-anno/Buon_Anno_2027_reel.mp4) · [Reel senza musica](campagne/2026-12-buon-anno/Buon_Anno_2027_reel_senza_musica.mp4) · brano: "Happy New Year" (ABBA); se non c'è, Reel con musica
 > Buon 2027! ✨ Grazie di cuore a tutti voi che in questo 2026 ci avete scelto, siete passati a trovarci, ci avete chiesto un consiglio o un regalo da confezionare. È anche grazie a voi se ogni giorno apriamo le porte con il sorriso. Vi aspettiamo nel nuovo anno in Viale Aldo Moro 215 e in Corso Umberto 153 a Olbia. Con affetto, Rosanna, Milli, Maria Grazia e Roberto 💚 Qual è il vostro buon proposito per il 2027?
 > #olbia #erboristeria #apecosmetica #buonanno #buon2027
 

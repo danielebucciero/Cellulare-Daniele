@@ -17,7 +17,7 @@ def fuoco(cx, cy, r, col, n=22):
         for t in (0.35, 0.55, 0.75, 0.92):
             x, y = cx + r * t * math.cos(a), cy + r * t * math.sin(a); s = 3 + 3 * t
             g.ellipse((x - s, y - s, x + s, y + s), fill=col)
-fuoco(190, 210, 150, GOLD); fuoco(900, 170, 120, GOLD2); fuoco(960, 1240, 75, GOLD, 18); fuoco(120, 1240, 70, GOLD2, 16)
+fuoco(190, 210, 150, GOLD); fuoco(900, 170, 120, GOLD2); fuoco(975, 1250, 58, GOLD, 16); fuoco(105, 1250, 55, GOLD2, 14)
 for _ in range(70):
     x, y, r = random.randint(60, W - 60), random.randint(60, H - 60), random.choice([2, 2, 3])
     if 90 < x < W - 90 and 400 < y < H - 90: continue
@@ -33,13 +33,14 @@ d.ellipse((W / 2 - 133, 122, W / 2 + 133, 388), fill=GOLD); c.paste(circ, ((W - 
 d.text((W // 2, 420), "Buon 2027!", font=ds(170), fill=GOLD2, anchor="ma")
 d.text((W // 2, 612), "Che sia un anno sereno, in salute", font=pf(700, 50), fill=GOLD2, anchor="ma")
 d.text((W // 2, 670), "e pieno di cose belle!", font=pf(700, 50), fill=GOLD2, anchor="ma")
-d.line((W / 2 - 170, 855, W / 2 + 170, 855), fill=GOLD, width=3)
-d.text((W // 2, 875), "Grazie per averci scelto", font=pf(700, 50), fill=CREAM, anchor="ma")
-d.text((W // 2, 935), "in questo 2026", font=pf(700, 50), fill=CREAM, anchor="ma")
-d.text((W // 2, 1022), "Vi aspettiamo nel nuovo anno con lo stesso sorriso", font=it(600, 34), fill=CREAM, anchor="ma")
-d.text((W // 2, 752), "Rosanna, Milli, Maria Grazia e Roberto", font=ds(64), fill=GOLD2, anchor="ma")
+d.line((W / 2 - 170, 912, W / 2 + 170, 912), fill=GOLD, width=3)
+d.text((W // 2, 928), "Grazie per averci scelto", font=pf(700, 50), fill=CREAM, anchor="ma")
+d.text((W // 2, 985), "in questo 2026", font=pf(700, 50), fill=CREAM, anchor="ma")
+d.text((W // 2, 1065), "Vi aspettiamo nel nuovo anno con lo stesso sorriso", font=it(600, 34), fill=CREAM, anchor="ma")
+d.text((W // 2, 745), "Rosanna, Milli, Maria Grazia", font=ds(64), fill=GOLD2, anchor="ma")
+d.text((W // 2, 815), "e Roberto", font=ds(64), fill=GOLD2, anchor="ma")
 t = "Erboristeria Ape Cosmetica · Olbia · dal 1980"; f = it(700, 32); w = d.textlength(t, font=f) + 80
-d.rounded_rectangle((W / 2 - w / 2, 1110, W / 2 + w / 2, 1178), 34, fill=CREAM)
-d.text((W // 2, 1144), t, font=f, fill=DARK, anchor="mm")
-d.text((W // 2, 1212), "Viale Aldo Moro 215  ·  Corso Umberto 153", font=it(600, 30), fill=GOLD, anchor="ma")
+d.rounded_rectangle((W / 2 - w / 2, 1130, W / 2 + w / 2, 1196), 34, fill=CREAM)
+d.text((W // 2, 1163), t, font=f, fill=DARK, anchor="mm")
+d.text((W // 2, 1222), "Viale Aldo Moro 215  ·  Corso Umberto 153", font=it(600, 30), fill=GOLD, anchor="ma")
 c.save("../campagne/2026-12-buon-anno/Buon_Anno_2027.jpg", quality=94)

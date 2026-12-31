@@ -45,6 +45,7 @@ for t0 in [0.0, 0.5, 1.3, 2.1, 2.9, 3.8, 4.6, 5.5, 6.4, 7.2, 8.0, 8.8]:
     BURST.append((t0, side[0], side[1], random.randint(110, 170), random.choice([GOLD, GOLD2, (255, 236, 200)]), random.randint(18, 26)))
 STARS = [(random.randint(70, W - 70), random.randint(70, H - 70), random.random() * 6.28) for _ in range(60)]
 from PIL import ImageOps
+INTRO_OFF = True
 INTRO = ["2026-12-corso-umberto/vetrina.jpg", "2026-12-corso-umberto/interno-giorno.jpg", "2026-12-confezioni-22/cocco-lontano.jpg",
          "2026-12-corso-umberto/novita-erbolario.jpg", "2026-11-angolo-tisane/angolo-tisane.jpg"]
 T_IMG, XF = 1.05, 0.25
@@ -72,7 +73,8 @@ def intro_frame(t):
     fr = fr.convert("RGBA"); a = min(1, t / 0.4)
     C = CARD.copy(); C.putalpha(CARD.getchannel("A").point(lambda v: int(v * a))); fr.alpha_composite(C)
     return fr.convert("RGB")
-T_INTRO = T_IMG * len(INTRO_IMG)
+T_INTRO = 0 if INTRO_OFF else T_IMG * len(INTRO_IMG)
+last_intro = None
 ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                        "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
 for i in range(int(T_INTRO * FPS)):
@@ -107,6 +109,6 @@ for i in range(int(DUR * FPS)):
             dy = int(30 * (1 - a) ** 2); fr.alpha_composite(La, (0, dy))
         else: fr.alpha_composite(L)
     out = fr.convert("RGB")
-    if t < 0.4: out = Image.blend(last_intro, out, t / 0.4)
+    if last_intro is not None and t < 0.4: out = Image.blend(last_intro, out, t / 0.4)
     ff.stdin.write(out.tobytes())
 ff.stdin.close(); ff.wait(); print("ok", OUT)

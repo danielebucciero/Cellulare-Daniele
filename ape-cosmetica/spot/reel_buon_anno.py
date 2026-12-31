@@ -36,7 +36,7 @@ def t_fine(d, L):
     d.rounded_rectangle((W / 2 - w / 2, 1520, W / 2 + w / 2, 1592), 36, fill=CREAM)
     d.text((W // 2, 1556), t, font=f, fill=DARK, anchor="mm")
     d.text((W // 2, 1630), "Viale Aldo Moro 215  ·  Corso Umberto 153", font=it(600, 34), fill=GOLD, anchor="ma")
-ELEM = [(layer(logo), 0.2), (layer(t_anno), 1.0), (layer(t_aug), 2.0), (layer(t_nomi), 3.1), (layer(t_grazie), 4.2), (layer(t_fine), 5.3)]
+ELEM = [(layer(f), -1) for f in (logo, t_anno, t_aug, t_nomi, t_grazie, t_fine)]   # tutto visibile dal primo fotogramma
 random.seed(9)
 BURST = []   # (t0, cx, cy, raggio, colore, n)
 for t0 in [0.0, 0.5, 1.3, 2.1, 2.9, 3.8, 4.6, 5.5, 6.4, 7.2, 8.0, 8.8]:

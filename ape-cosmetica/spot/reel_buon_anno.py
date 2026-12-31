@@ -44,8 +44,41 @@ for t0 in [0.0, 0.5, 1.3, 2.1, 2.9, 3.8, 4.6, 5.5, 6.4, 7.2, 8.0, 8.8]:
                           (random.randint(120, 260), random.randint(1700, 1800)), (random.randint(820, 960), random.randint(1700, 1800))])
     BURST.append((t0, side[0], side[1], random.randint(110, 170), random.choice([GOLD, GOLD2, (255, 236, 200)]), random.randint(18, 26)))
 STARS = [(random.randint(70, W - 70), random.randint(70, H - 70), random.random() * 6.28) for _ in range(60)]
+from PIL import ImageOps
+INTRO = ["2026-12-corso-umberto/vetrina.jpg", "2026-12-corso-umberto/interno-giorno.jpg", "2026-12-confezioni-22/cocco-lontano.jpg",
+         "2026-12-corso-umberto/novita-erbolario.jpg", "2026-11-angolo-tisane/angolo-tisane.jpg"]
+T_IMG, XF = 1.05, 0.25
+def cover(path):
+    im = ImageOps.exif_transpose(Image.open("foto/" + path)).convert("RGB")
+    sc = max(W / im.width, H / im.height) * 1.08; im = im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
+    return im
+INTRO_IMG = [cover(p) for p in INTRO]
+def card():
+    L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.rounded_rectangle((150, 150, W - 150, 330), 36, fill=(255, 255, 255, 240), outline=MID, width=5)
+    d.text((W // 2, 205), "Un anno insieme a voi", font=pf(700, 62), fill=DARK, anchor="mm")
+    d.text((W // 2, 280), "grazie di cuore!", font=it(700, 40), fill=MID, anchor="mm")
+    return L
+CARD = card()
+def intro_frame(t):
+    k = min(len(INTRO_IMG) - 1, int(t / T_IMG)); u = (t - k * T_IMG) / T_IMG
+    def view(im, u):
+        z = 1 + 0.06 * u; cw, ch = W / z * 1.0, H / z * 1.0
+        cx, cy = im.width / 2, im.height / 2
+        return im.crop((int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))).resize((W, H), Image.BILINEAR)
+    fr = view(INTRO_IMG[k], u)
+    if k + 1 < len(INTRO_IMG) and u > 1 - XF / T_IMG:
+        a = (u - (1 - XF / T_IMG)) / (XF / T_IMG); fr = Image.blend(fr, view(INTRO_IMG[k + 1], 0), a)
+    fr = fr.convert("RGBA"); a = min(1, t / 0.4)
+    C = CARD.copy(); C.putalpha(CARD.getchannel("A").point(lambda v: int(v * a))); fr.alpha_composite(C)
+    return fr.convert("RGB")
+T_INTRO = T_IMG * len(INTRO_IMG)
 ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                        "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
+for i in range(int(T_INTRO * FPS)):
+    fr_i = intro_frame(i / FPS)
+    if i / FPS > T_INTRO - 0.35: last_intro = fr_i
+    ff.stdin.write(fr_i.tobytes())
 for i in range(int(DUR * FPS)):
     t = i / FPS
     fx = Image.new("RGB", (W, H)); g = ImageDraw.Draw(fx)
@@ -73,5 +106,7 @@ for i in range(int(DUR * FPS)):
             La = L.copy(); La.putalpha(L.getchannel("A").point(lambda v, a=a: int(v * a)))
             dy = int(30 * (1 - a) ** 2); fr.alpha_composite(La, (0, dy))
         else: fr.alpha_composite(L)
-    ff.stdin.write(fr.convert("RGB").tobytes())
+    out = fr.convert("RGB")
+    if t < 0.4: out = Image.blend(last_intro, out, t / 0.4)
+    ff.stdin.write(out.tobytes())
 ff.stdin.close(); ff.wait(); print("ok", OUT)

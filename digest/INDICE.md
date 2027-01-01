@@ -1,6 +1,7 @@
 # Indice dei digest
 
 <!-- Le nuove righe vanno aggiunte in cima, sotto questo commento -->
+- [2027-01-01](2027/2027-01-01.md) — 2 novità: Milleproroghe in GU (D.L. 244/2026, causali contratti a termine al 31/12/2027), circolari INPS 134 e 135 da verificare
 - [2026-12-31](2026/2026-12-31.md) — 4 novità: legge di Bilancio 2027 pubblicata (L. 242/2026, in vigore 1/1), circ. INPS 134 lavoratori licenziati, circ. INPS 130 congedo parentale, Milleproroghe non ancora in GU
 - [2026-12-30](2026/2026-12-30.md) — 3 novità: Manovra 2027 approvata definitivamente (107 sì), Milleproroghe non ancora in GU, msg INPS 4354 codici sindacati T.U. rappresentanza
 - [2026-12-29](2026/2026-12-29.md) — 4 novità: Manovra al voto finale con fiducia, circ. INPS 131 Rid-Edil (domande entro 15/04/2027), circ. INPS 132 SANI.S.P., Milleproroghe non ancora in GU
